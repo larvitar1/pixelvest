@@ -15126,5 +15126,1112 @@ const ARTS = [
       "Rocket Lab"
     ],
     "agent": "hanako"
+  },
+  {
+    "id": 117,
+    "cat": "ภาพรวมตลาด",
+    "title": "Dow บวก 7 วันติดยาวสุดนับแต่พ.ค. 2568 แต่ Nvidia ร่วง 3% ก่อน Jensen Huang ขึ้นให้การวุฒิสภา ยีลด์ 10 ปียืนเหนือ 5%",
+    "excerpt": "วอลล์สตรีทปิดวันพุธที่ 2 ธ.ค. แบบแยกทาง Dow บวก 0.63% เป็นวันที่ 7 ติดต่อกัน ยาวที่สุดนับแต่พฤษภาคม 2568 เพราะเงินหมุนเข้าหุ้นสุขภาพ ขณะที่ Nasdaq ลบ 0.45% จาก Nvidia ที่ร่วงราว 3% ก่อน Jensen Huang ให้การต่อคณะกรรมาธิการวุฒิสภา และยีลด์ 10 ปีที่ยืนเหนือ 5% ตลาดให้โอกาสเฟดขึ้นดอกเบี้ย 9 ธ.ค. ราว 94%",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 18,
+    "syms": [
+      "NVDA",
+      "AMD",
+      "MSFT",
+      "TSLA",
+      "DELTA"
+    ],
+    "rank": 117,
+    "body": {
+      "intro": "ตลาดหุ้นสหรัฐฯ ปิดวันพุธที่ 2 ธ.ค. 2569 (ตามเวลาสหรัฐฯ ตรงกับเช้าวันพฤหัสที่ 3 ธ.ค. เวลาไทย) แบบแยกทางกันชัดเจน **Dow Jones** บวก 321.99 จุด หรือ 0.63% ปิดที่ 51,257.32 จุด เป็นการบวกวันที่ 7 ติดต่อกัน ซึ่งยาวที่สุดนับตั้งแต่พฤษภาคม 2568 ส่วน **S&P 500** แทบไม่เปลี่ยนแปลง ลบ 0.04% ที่ 7,401.26 จุด และ **Nasdaq Composite** ลบ 0.45% ที่ 24,689.01 จุด (Markets Today, PR Newswire, swingfolio) หมายเหตุเรื่องตัวเลข: บางแหล่งรายงานต่างออกไปเล็กน้อย เช่น Business Upturn ระบุ Dow บวก 0.71% และ S&P 500 บวก 0.06% ทีมข่าวใช้ชุดตัวเลขที่หลายแหล่งรายงานตรงกัน ภาพที่ได้คือ **การหมุนเงินภายในตลาด** มากกว่าการเทขายทั้งกระดาน เงินไหลออกจากหุ้นชิปและหุ้น AI ไปหาหุ้นกลุ่มป้องกันความเสี่ยง (defensive คือหุ้นที่รายได้ไม่ค่อยผันตามวัฏจักรเศรษฐกิจ) ท่ามกลางยีลด์พันธบัตรที่สูงที่สุดในรอบหลายปีและคำถามทางการเมืองที่รุมเร้า Nvidia ฝั่งหุ้นเทคขนาดใหญ่ในรายชื่อของเรา **Microsoft** บวก 0.23% ที่ 476.54 ดอลลาร์ และ **Tesla** แทบทรงตัว บวก 0.03% ที่ 424.59 ดอลลาร์ (BigGo) ส่วน **AMD** ลบ 1.28% เป็นการขายทำกำไรหลังพุ่งราว 8% ในวันก่อนหน้า (BigGo) เรามองว่าการที่ Dow บวกเจ็ดวันติดขณะที่ Nasdaq ย่อ เป็นสัญญาณว่านักลงทุนยังไม่ได้ออกจากตลาดหุ้น แต่เลือกหุ้นที่ทนทานต่อดอกเบี้ยสูงได้ดีกว่า ขั้นต่อไปคือการให้การแบบเปิดต่อ **คณะกรรมาธิการการธนาคารของวุฒิสภา** ในวันพฤหัสที่ 3 ธ.ค. ภายใต้หัวข้อการกำกับดูแลมาตรการควบคุมการส่งออกของสหรัฐฯ (Fox Business) เวลาที่แน่นอนตามเวลาไทยทีมข่าวยังไม่มีข้อมูลยืนยัน Fox Business ระบุด้วยว่ามูลค่าตลาดของ Nvidia หายไปแล้วกว่า 2 ล้านล้านดอลลาร์นับตั้งแต่เดือนตุลาคม ข้อสังเกตคือ มีบางรายงานระบุว่า Huang ยอมรับในการให้การแบบปิดว่ามีชิปบางส่วนถูกส่งต่อไปยังจีน แต่เป็นการให้การที่ไม่เปิดเผยต่อสาธารณะ และทีมข่าวยังไม่พบเอกสารทางการหรือถ้อยแถลงที่ยืนยันเนื้อหานี้ **มุมลบ:** ความเสี่ยงของ Nvidia ตอนนี้ไม่ได้อยู่ที่ผลประกอบการ แต่อยู่ที่การเมืองและการกำกับดูแล ทั้งการสอบสวนของสภาคองเกรสและการสอบสวนของ ก.ล.ต.สหรัฐฯ ที่มีรายงานก่อนหน้านี้ ถ้าการให้การวันพฤหัสเปิดประเด็นใหม่เรื่องการปฏิบัติตามมาตรการส่งออก หุ้นชิปทั้งกลุ่มมีแนวโน้มอ่อนไหวตาม **มุมบวก:** อีกด้านหนึ่ง การให้การต่อสาธารณะคือโอกาสที่บริษัทจะได้ชี้แจงเป็นครั้งแรก ถ้าไม่มีข้อมูลใหม่ที่ร้ายแรงกว่าที่ตลาดรับรู้แล้ว ความไม่แน่นอนส่วนนี้อาจคลายลงได้ เช่นเดียวกับที่ตลาดตอบสนองแรงเมื่อ Huang กลับมาเป็นซีอีโอเมื่อ 23 พ.ย. ความเชื่อมโยงที่สำคัญคือ **น้ำมันกับยีลด์กำลังส่งแรงกดดันในทิศเดียวกัน** น้ำมันที่ขึ้นราว 8% ในสองสัปดาห์เพิ่มความเสี่ยงด้านเงินเฟ้อ ทำให้ตลาดเชื่อมากขึ้นว่าเฟดจะขึ้นดอกเบี้ย ยีลด์จึงสูงขึ้น และยีลด์ที่สูงเป็นตัวแปรที่กดดันหุ้น valuation สูง (หุ้นที่ราคาสะท้อนกำไรในอนาคตไกล ๆ) อย่างหุ้นชิปมากที่สุด ซึ่งสอดคล้องกับการที่เงินหมุนไปหุ้นสุขภาพและสาธารณูปโภค จุดที่ผิดปกติคือทองคำขึ้นพร้อมยีลด์และดอลลาร์ เรามองว่าสะท้อนความต้องการสินทรัพย์ปลอดภัยจากความตึงเครียดในตะวันออกกลาง มากกว่าการคาดว่าดอกเบี้ยจะลดลง ข้อสังเกตคือ ดอลลาร์ที่แข็งขึ้นห้าวันติดและยีลด์สหรัฐฯ ที่เกิน 5% มักเป็นตัวแปรที่กดดันค่าเงินตลาดเกิดใหม่รวมถึงเงินบาท และทำให้เงินทุนต่างชาติไหลเข้าตลาดหุ้นไทยได้ยากขึ้น ในอีกด้าน ราคาน้ำมันที่สูงขึ้นเป็นปัจจัยบวกต่อรายได้ของหุ้นพลังงานไทย แต่เป็นต้นทุนสำหรับกลุ่มที่ใช้พลังงานมาก ผู้ถือกองทุนหุ้นเทคสหรัฐฯ และกองทุนทองคำควรสังเกตว่ารอบนี้ทองคำกับหุ้นเทคเคลื่อนไหวสวนกัน ซึ่งช่วยกระจายความเสี่ยงในพอร์ตได้บ้าง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "เงินหมุนเข้าหุ้นสุขภาพ-สาธารณูปโภค Dow จึงบวกได้แม้หุ้นเทคอ่อน",
+          "p": "กลุ่มที่นำตลาดคือหุ้นสุขภาพ บวกราว 1.65% ตามด้วยสาธารณูปโภค 1.39% และสินค้าอุปโภคบริโภคจำเป็น 1.27% (TLDR Daily News, QUE.com) ในดัชนี Dow หุ้น Amgen นำกลุ่มหลัง **Wells Fargo** ปรับคำแนะนำขึ้นเป็น Overweight จาก Equal Weight และขึ้นราคาเป้าหมายเป็น 550 ดอลลาร์จาก 460 ดอลลาร์ เมื่อวันที่ 2 ธ.ค. (Yahoo Finance, stocknow.ai) ขณะที่ UnitedHealth บวก 2.5% ทั้งนี้ตัวเลขการขึ้นของ Amgen ยังต่างกันตามแหล่ง CNBC และ BigGo ระบุราว 1.8% ส่วนบางแหล่งระบุเกิน 3%"
+        },
+        {
+          "h": "Nvidia ร่วงราว 3% มูลค่าตลาดหายราว 1.19 แสนล้านดอลลาร์ ก่อน Huang ขึ้นให้การวุฒิสภา",
+          "p": "**Nvidia** ลบราว 3% มูลค่าตลาดหายไปราว 119.2 พันล้านดอลลาร์ในวันเดียว (BigGo, swingfolio) แรงกดดันมาจากการตรวจสอบของสภาคองเกรส Axios รายงานว่า Huang ให้สัมภาษณ์แบบปิดและมีการบันทึกถ้อยคำเมื่อวันอังคารที่ 1 ธ.ค. ต่อคณะกรรมาธิการด้านการต่างประเทศ ด้านจีน และด้านข่าวกรองของสภาผู้แทนราษฎร โดยประเด็นหลักคือข้อกล่าวหาว่าบริษัท Megaspeed ส่งต่อชิป Nvidia ไปยังจีน และความสัมพันธ์ส่วนตัวของ Huang กระทบการปฏิบัติตามมาตรการควบคุมการส่งออกหรือไม่ ส่วนที่ปรึกษากฎหมายใหญ่ Tim Teter มีกำหนดให้ข้อมูลในวันพุธ"
+        },
+        {
+          "h": "Salesforce ร่วงหลังตลาดปิด หุ้นซอฟต์แวร์ยังถูกตั้งคำถาม",
+          "p": "Salesforce ประกาศงบไตรมาส 3 ปีงบ 2570 หลังตลาดปิดวันที่ 2 ธ.ค. ตามกำหนดที่บริษัทแจ้งไว้ (Salesforce Investor Relations) และ KuCoin กับ TechFlowPost รายงานว่าหุ้นร่วงกว่า 10% ในการซื้อขายหลังตลาดปิด ทั้งนี้รายละเอียดตัวเลขงบและแนวโน้มที่ทำให้หุ้นลง ทีมข่าวยังไม่มีข้อมูลยืนยัน Salesforce ไม่อยู่ในรายชื่อหุ้นที่เราติดตาม แต่เป็นสมาชิกดัชนี Dow จึงอาจเป็นตัวถ่วงสถิติบวกเจ็ดวันติดในรอบวันพฤหัส"
+        },
+        {
+          "h": "ภาพ Cross-asset: ยีลด์ทะลุ 5% ดอลลาร์แข็ง แต่ทองและน้ำมันขึ้นด้วย",
+          "p": "- **พันธบัตร:** ยีลด์ 10 ปีปิดราว 5.08% เหนือ 5% เป็นวันที่สองติดกัน ยีลด์ 2 ปีขึ้นไปราว 4.86% และยีลด์ 30 ปีราว 5.43% (CappNotes, The Weekend Spread) เทียบกับวันที่ 23 พ.ย. ที่ยีลด์ 10 ปีอยู่ราว 4.92–4.95% และยีลด์ 2 ปีราว 4.70% (Babypips) ยีลด์ระยะสั้นจึงขยับขึ้นราว 0.16% ในเวลาไม่ถึงสองสัปดาห์ - **เฟด:** ตลาดให้โอกาสเฟดขึ้นดอกเบี้ย 0.25% (25 basis point โดย 1 basis point เท่ากับ 0.01%) ในการประชุมวันที่ 9 ธ.ค. ราว 94% (Investorideas) - **ดอลลาร์:** ดัชนีดอลลาร์ราว 104.84 ขึ้นเป็นวันที่ห้าติดต่อกัน อยู่ใกล้ระดับสูงสุดในรอบ 20 เดือน (Investrade) - **ทองคำ:** บวกแรงราว 1.4–1.6% มาอยู่ที่ราว 3,650–3,662 ดอลลาร์ต่อออนซ์ ขึ้นกับแหล่ง (CappNotes, Babypips, Kitco) Kitco ระบุว่าขึ้นได้แม้ยีลด์จะสูงขึ้น หลังตัวเลขจ้างงานภาคเอกชน ADP เดือนพฤศจิกายนเพิ่มเพียง 76,000 ตำแหน่ง ใกล้เคียงคาดที่ 75,000 - **น้ำมัน:** WTI ปิดราว 86.99 ดอลลาร์ต่อบาร์เรล และ Brent ราว 95.33 ดอลลาร์ (Investrade) บางแหล่งรายงาน WTI สูงกว่านี้ราว 88.20 ดอลลาร์ (Babypips) แรงหนุนมาจากเหตุโจมตีเรือบรรทุกน้ำมันใกล้ช่องแคบฮอร์มุซ เทียบกับราว 80.40 ดอลลาร์เมื่อ 23 พ.ย."
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **การให้การของ Jensen Huang ต่อวุฒิสภา วันพฤหัสที่ 3 ธ.ค.** — ถ้าไม่มีประเด็นใหม่เรื่องการส่งชิปไปจีน ความกังวลอาจคลายลง แต่ถ้ามีการเปิดข้อมูลเพิ่ม หรือมีการพูดถึงมาตรการลงโทษ หุ้นชิปมีแนวโน้มถูกกดดันต่อ - **ปฏิกิริยาของ Salesforce ในรอบตลาดเปิด** — เป็นตัววัดว่าตลาดยังลงโทษหุ้นซอฟต์แวร์ที่แนวโน้มไม่ชัดหรือไม่ - **ยีลด์ 10 ปีที่ระดับ 5%** — ถ้ายืนเหนือระดับนี้ได้ต่อเนื่อง แรงกดดันต่อหุ้นเทคมีแนวโน้มอยู่ต่อ ถ้ากลับลงต่ำกว่า หุ้นที่ถูกขายในรอบนี้อาจได้แรงพยุง - **ประชุมเฟด 8–9 ธ.ค.** ผลประกาศราว 02:00 น. วันที่ 10 ธ.ค. เวลาไทย"
+        },
+        {
+          "h": "มุมนักลงทุนไทย",
+          "p": "**Delta Electronics (Thailand)** อ่อนไหวต่อภาพหุ้นชิปและงบลงทุนดาต้าเซ็นเตอร์ การที่ Nvidia ถูกกดดันจากประเด็นการเมือง ไม่ใช่จากความต้องการชิปที่ลดลง เป็นความต่างที่ควรแยกให้ออก เพราะความเสี่ยงด้านการกำกับดูแลมักส่งผลต่อ sentiment ระยะสั้น ราคาหุ้น DELTA, ดัชนี SET และค่าเงินบาทวันนี้ ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        }
+      ],
+      "quote": "ตลาดไม่ได้หนีจากหุ้น แต่หนีจากความเสี่ยงที่วัดไม่ได้ ทั้งความเสี่ยงการเมืองรอบตัว Nvidia และดอกเบี้ยที่อาจสูงขึ้นอีก เรามองว่าตราบใดที่ยีลด์ 10 ปียังอยู่เหนือ 5% และน้ำมันยังขึ้นตามความตึงเครียดที่ฮอร์มุซ การหมุนเงินไปหาหุ้นป้องกันความเสี่ยงมีแนวโน้มดำเนินต่อ จนกว่าการให้การของ Huang และการประชุมเฟดจะให้คำตอบ",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Dow บวกวันที่ 7 ติดต่อกัน ยาวสุดนับแต่พฤษภาคม 2568 จากเงินที่หมุนเข้าหุ้นสุขภาพ ขณะที่ Nasdaq ลบ 0.45% เพราะ Nvidia ร่วงราว 3% ก่อน Huang ให้การต่อวุฒิสภาในวันพฤหัส ยีลด์ 10 ปียืนเหนือ 5% ดอลลาร์แข็งห้าวันติด และตลาดให้โอกาสเฟดขึ้นดอกเบี้ยวันที่ 9 ธ.ค. ราว 94% ตัวชี้วัดถัดไปคือเนื้อหาการให้การของ Huang และผลประชุมเฟด",
+      "sources": [
+        {
+          "text": "US Stock Market Closing Update on December 2, 2026 — Markets Today (X)",
+          "url": "https://x.com/marketsday/status/2128298665924276730"
+        },
+        {
+          "text": "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025 — PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/the-dow-posts-a-seventh-straight-gain-its-longest-run-since-may-2025-302956864.html"
+        },
+        {
+          "text": "US Close Dec 2, 2026: S&P 500 -0.04%, NVDA -3% — swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-02/afternoon"
+        },
+        {
+          "text": "US Stocks Mixed at Close as Dow Rises While Nasdaq Slips — Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-mixed-at-close-as-dow-rises-while-nasdaq-slips/"
+        },
+        {
+          "text": "Dow Hits Seven-Day Win Streak as Nvidia Slides Ahead of Huang Testimony — TLDR Daily News",
+          "url": "https://tldrdailynews.com/news/business/markets/dow-hits-seven-day-win-streak-as-nvidia-slides-ahead-of-huang-testimony-4tuchqnj36"
+        },
+        {
+          "text": "The Great Rotation: Dow Posts Seventh Straight Win as AI Stocks Stall — QUE.com",
+          "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+        },
+        {
+          "text": "Dow Extends Winning Streak to Seven Sessions; Nvidia Sheds About 790 Billion Yuan in Market Value — BigGo Finance",
+          "url": "https://finance.biggo.com/news/3fcd0038-bd38-4f76-8cd9-74a6b46a9939"
+        },
+        {
+          "text": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq — BigGo Finance",
+          "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa"
+        },
+        {
+          "text": "Stocks moving the most today: Live updates — CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "text": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/target-downgraded-amgen-upgraded-wall-144245279.html"
+        },
+        {
+          "text": "US BROKER MOVES: AMGN upgraded at Wells Fargo — stocknow.ai",
+          "url": "https://stocknow.ai/en/breaking-news/p2xzt9iy02d803m94xuddeul/us-broker-moves-amgn-upgraded-at-wells-fargo-tgt-downgraded-at-roth"
+        },
+        {
+          "text": "Inside this week's Jensen-palooza on the Hill — Axios",
+          "url": "https://axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill"
+        },
+        {
+          "text": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China — Fox Business",
+          "url": "https://foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china"
+        },
+        {
+          "text": "Salesforce Announces Date of Third Quarter Fiscal 2027 Earnings Release and Webcast — Salesforce Investor Relations",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+        },
+        {
+          "text": "U.S. markets mixed on Dec 2: Dow hits 7-day high, NVDA drops 3%, Salesforce plunges 10% after hours — KuCoin",
+          "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+        },
+        {
+          "text": "US Stock Market Trends (Dec 3): Dow Hits 7th Consecutive Gain, Nvidia Drops 3%, Salesforce Falls Over 10% After Hours — TechFlowPost",
+          "url": "https://www.techflowpost.com/en-US/article/35892/us-stocks-dec-3-dow-7-streak-nvidia-down-3-salesforce-down-10"
+        },
+        {
+          "text": "Closing Look — Wednesday, December 2, 2026 — CappNotes",
+          "url": "https://cappnotes.substack.com/p/closing-look-wednesday-december-2"
+        },
+        {
+          "text": "The Close: Wednesday, December 2, 2026 — The Weekend Spread",
+          "url": "https://theweekendspread.substack.com/p/the-close-wednesday-december-2-2026"
+        },
+        {
+          "text": "Market Review: December 02, 2026 — Investrade",
+          "url": "https://investrade.com/market-review-december-02-2026/"
+        },
+        {
+          "text": "Daily Gold Trading Report - Wednesday, December 2, 2026 — Investorideas",
+          "url": "https://www.investorideas.com/news/2026/mining/12024-daily-gold-trading-report-wednesday-december-2-2026.asp"
+        },
+        {
+          "text": "Financial & Forex Market Recap: Dec. 2, 2026 — Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-02"
+        },
+        {
+          "text": "Gold gains $54, silver jumps over 3% despite rising yields, hawkish Fed expectations — Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
+        },
+        {
+          "text": "Gold rallies toward $3,700, silver surges as U.S. private hiring remains subdued — Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"
+        },
+        {
+          "text": "Financial & Forex Market Recap: Nov. 23, 2026 — Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-23"
+        }
+      ]
+    },
+    "featured": true,
+    "agent": "hanako",
+    "image": "assets/images/117-market-2026-12-03.jpg"
+  },
+  {
+    "id": 118,
+    "cat": "เซมิคอนดักเตอร์",
+    "title": "NVDA ร่วง 3.2% หลัง Jensen Huang ให้การลับต่อสภาฯ ยอมรับชิปบางส่วนหลุดไปจีน ขณะที่ทำเนียบขาวพิจารณาถือหุ้น NVIDIA",
+    "excerpt": "Jensen Huang ให้การลับต่อคณะกรรมาธิการสภาผู้แทนฯ ราว 11-12 ชั่วโมงเมื่อ 1 ธ.ค. ส.ส. ระบุว่าเขายอมรับว่าชิปบางส่วนถูกส่งต่อไปจีน หุ้นปิด 2 ธ.ค. ลดลง 3.16% ที่ 151.72 ดอลลาร์ ลบกำไรจากวันก่อนที่ขึ้น 2.7% เพราะข่าวรัฐบาลสหรัฐฯ อาจเข้าถือหุ้น คืนนี้ 22:00 น. เวลาไทย Huang ต้องให้การแบบเปิดเผยต่อคณะกรรมาธิการการธนาคารของวุฒิสภา",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 15,
+    "syms": [
+      "NVDA"
+    ],
+    "rank": 118,
+    "body": {
+      "intro": "หุ้น NVIDIA (NVDA) ปิดวันพุธที่ 2 ธ.ค. ที่ 151.72 ดอลลาร์ ลดลง 3.16% ตามรายงานของ HeyGoTrade หลังสมาชิกสภาผู้แทนราษฎรสหรัฐฯ ออกมาวิจารณ์คำให้การของ Jensen Huang ซีอีโอ ซึ่งให้การแบบปิดห้องเมื่อวันอังคารที่ 1 ธ.ค. การร่วงครั้งนี้ลบกำไรเกือบทั้งหมดของวันก่อน ซึ่งหุ้นปิดที่ 156.67 ดอลลาร์ เพิ่มขึ้น 2.70% และเป็นวันบวกวันที่สามติดกัน เพราะมีรายงานว่าทำเนียบขาวกำลังพิจารณาให้รัฐบาลสหรัฐฯ เข้าถือหุ้นใน NVIDIA ข่าวนี้เป็นคนละประเด็นกับที่เราเคยรายงานไป คือการกลับมาเป็น CEO ของ Huang เมื่อ 23 พ.ย. และการสอบบัญชีของ SEC ตอนนี้ประเด็นย้ายจากเรื่องผู้นำบริษัทไปเป็นเรื่องการปฏิบัติตามกฎคุมส่งออกชิป ซึ่งผูกกับรายได้ของบริษัทโดยตรง และคืนนี้ (3 ธ.ค.) เวลา 10:00 น. ตามเวลาฝั่งตะวันออกของสหรัฐฯ หรือ 22:00 น. เวลาไทย Huang ต้องให้การแบบเปิดเผยและถ่ายทอดสดต่อคณะกรรมาธิการการธนาคารของวุฒิสภา (Senate Banking Committee) - **ยอมรับว่ามีการส่งต่อชิป (diversion)** — ส.ส. Gregory Meeks ระบุว่าตอนนี้ Huang เห็นด้วยแล้วว่าชิป NVIDIA บางส่วนถูกส่งต่อไปถึงจีน ซึ่งขัดกับที่เขาเคยปฏิเสธต่อสาธารณะมาก่อน ส่วน Huang ระบุว่าเขาไม่เชื่อว่ามีข้อมูลอ่อนไหวรั่วไหลระหว่างความสัมพันธ์ดังกล่าว - **ถูกวิจารณ์ว่า \"จงใจมองไม่เห็น\"** — Brian Mast ประธานคณะกรรมาธิการการต่างประเทศ กล่าวหาว่า Huang จงใจมองข้ามประเด็นความมั่นคงของชาติ (willful blindness) ขณะที่ John Moolenaar ประธานคณะกรรมาธิการด้านจีน ระบุโดยสรุปว่าอยากให้ Huang โปร่งใสกว่านี้มาก - **ประเด็นเงินบริจาค** — ส.ส. Ro Khanna ระบุว่า Huang ให้การว่ามีคนจากทำเนียบขาวขอให้บริจาคเงินสร้างห้องบอลรูมของทำเนียบขาวในช่วงที่นโยบายส่งออกชิปอยู่ระหว่างพิจารณา โดย Huang ยืนยันว่าสองเรื่องนี้ไม่เกี่ยวข้องกัน Forbes รายงานว่ามูลค่าทรัพย์สินของ Huang ลดลงราว 4.2 พันล้านดอลลาร์ตามราคาหุ้น และ Wall Street Journal รายงานว่าผลจากการให้การทำให้การฟื้นตัวของหุ้นเทคฯ ชะงักลง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "สภาฯ ระบุว่า Huang ยอมรับว่าชิปบางส่วนถูกส่งต่อไปจีน",
+          "p": "ตามรายงานของ CNBC Huang ให้การต่อคณะกรรมาธิการการต่างประเทศของสภาผู้แทนฯ และคณะกรรมาธิการพิเศษด้านจีนนานราว 11-12 ชั่วโมง นับเป็นการให้การครั้งแรกหลังเขายอมรับว่ามีความสัมพันธ์นอกสมรสกับ Alice Huang อดีตผู้บริหารบริษัท Megaspeed ในสิงคโปร์ ซึ่งถูกสงสัยว่าทำงานให้หน่วยข่าวกรองจีน"
+        },
+        {
+          "h": "มุมบวก: รัฐบาลส่งสัญญาณหนุน และ NVIDIA เป็นแค่ \"พยาน\"",
+          "p": "- **ทำเนียบขาวพิจารณาถือหุ้น** — Semafor รายงาน (อ้างผ่าน Forbes และ Yahoo Finance) ว่าเจ้าหน้าที่ระดับสูงและที่ปรึกษาหลายคนระบุว่าแนวคิดของประธานาธิบดี Donald Trump ที่จะให้รัฐบาลเข้าถือหุ้น NVIDIA \"ควรถูกมองอย่างจริงจัง\" ข่าวนี้ทำให้หุ้นขึ้นได้มากถึงราว 5% ระหว่างวันที่ 1 ธ.ค. แต่ยังไม่มีการคุยกับบริษัท และยังไม่มีขนาดหรือเงื่อนไขใด ๆ แนวคิดนี้ตามหลังกรณีที่รัฐบาลเข้าถือหุ้นราว 10% ใน Intel เมื่อปีก่อน - **DOJ เรียก NVIDIA ในฐานะพยาน ไม่ใช่ผู้ต้องสงสัย** — Bloomberg รายงานเป็นแห่งแรก และ ABC News ยืนยันว่ากระทรวงยุติธรรมสหรัฐฯ (DOJ) ส่งหมายเรียกเอกสาร (subpoena) ถึง NVIDIA ในคดีอาญาเรื่องลักลอบส่งชิปไปจีน ซึ่งเกี่ยวกับสินค้าของ Super Micro Computer และบริษัท Megaspeed โดยรายงานระบุว่า NVIDIA มีสถานะเป็นพยาน และอัยการสูงสุด Todd Blanche ยืนยันว่า NVIDIA ไม่ได้เป็นเป้าหมายในการสอบสวนเรื่องละเมิดกฎคุมส่งออกในตอนนี้ NVIDIA ระบุว่าให้ความร่วมมือกับคำขอข้อมูลของรัฐบาลทุกครั้ง - **บริษัทยืนยันว่าไม่ได้ทำผิดกฎหมาย** — ตามรายงานของสื่อหลายแห่ง ร่างคำแถลงเปิดของ Huang สำหรับวุฒิสภาคืนนี้ระบุว่า NVIDIA ไม่ได้ละเมิดกฎหมาย และไม่ได้ขายชิปขั้นสูงให้บริษัทที่เชื่อว่าจะส่งต่อไปจีน - **ผู้บริหารมองว่ายอดขายยังได้แรงหนุนจาก backlog** — Invezz รายงานว่า CFO ของ NVIDIA ไม่คาดว่ามาตรการคุมส่งออกล่าสุดจะกระทบรายได้รวม เพราะมีคำสั่งซื้อค้างส่ง (backlog) ของชิปรุ่นใหม่อย่าง Vera Rubin สูง และผู้บริหารคาดว่ารายได้ปีการเงินหน้าจะโตราว 75% ส่วน Vivek Arya จาก Bank of America ยังคงเป้า 280 ดอลลาร์ โดยมองว่าถ้าความเสี่ยงฝั่งจีนชัดเจนขึ้น แรงกดดันต่อ valuation (มูลค่าหุ้นเทียบกับกำไร) อาจลดลง"
+        },
+        {
+          "h": "มุมลบ: ความเสี่ยงรายได้ฝั่งจีนกลายเป็นตัวเลขที่จับต้องได้",
+          "p": "- **Wedbush: รายได้อาจเสี่ยงถึง 15-20%** — Dan Ives จาก Wedbush ซึ่งเป็นนักวิเคราะห์สายบวกต่อ NVIDIA มาตลอด เรียกช่วงนี้ว่า \"ช่วงเวลาแห่งความจริง\" ของ Huang และวางกรณีที่ NVIDIA อาจเสียรายได้ 15-20% หากการขายที่เกี่ยวกับจีน รวมถึงรายได้ที่ผ่านช่องโหว่ทางอ้อม ถูกจำกัด (Benzinga) ควรย้ำว่านี่เป็นฉากทัศน์ของนักวิเคราะห์ ไม่ใช่ตัวเลขที่บริษัทเปิดเผย - **ประมาณการจากสำนักอื่น** — ตามรายงานของ Invezz Jefferies ประเมินว่ามาตรการคุมส่งออกที่ปรับใหม่อาจทำให้รายได้ดาต้าเซ็นเตอร์ปีหน้าลดลง 44-62 พันล้านดอลลาร์ ส่วน UBS ปรับลดประมาณการรายได้และกำไรปี 2028 ลง 10% โดยอ้างความเสี่ยงด้านการส่งออกและความล่าช้าของดาต้าเซ็นเตอร์ - **คำถามเรื่องบัญชีจากวุฒิสภา** — CNBC รายงานว่าวุฒิสมาชิก Elizabeth Warren และ Ron Wyden ตั้งคำถามว่า NVIDIA เปลี่ยนวิธีบันทึกบัญชีเพื่อปิดบังการค้ากับผู้ที่ถูกสงสัยว่าลักลอบส่งชิปหรือไม่ เรามองว่าประเด็นนี้น่ากังวล เพราะไปซ้อนกับการสอบบัญชีของ SEC ที่ยังไม่จบ - **แผนถือหุ้นของรัฐมีต้นทุนต่อผู้ถือหุ้นเดิม** — นักวิเคราะห์บางส่วนชี้ว่าถ้ารัฐบาลเข้าถือหุ้นจริง น่าจะต้องออกหุ้นใหม่ ซึ่งทำให้สัดส่วนของผู้ถือหุ้นเดิมลดลง (dilution) Stock Analysis คำนวณว่าการถือ 10% ที่ราคาราว 159 ดอลลาร์ต้องใช้เงินราว 375 พันล้านดอลลาร์ ขณะที่ Townhall รายงานว่า Scott Bessent รัฐมนตรีคลัง เคยแสดงท่าทีไม่เห็นด้วย ข้อสังเกตคือ ข่าวที่ตลาดตีความว่าเป็นบวกมีความไม่แน่นอนสูงพอ ๆ กับข่าวลบ"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาคืนนี้",
+          "p": "- **คำให้การเรื่องการส่งต่อชิป** — หาก Huang ให้ข้อมูลต่อสาธารณะว่าการส่งต่อชิปเกิดขึ้นในวงจำกัดและบริษัทแก้ไขระบบตรวจสอบแล้ว อาจช่วยลดความกังวลเรื่องรายได้ที่ผ่านตัวกลาง แต่หากมีรายละเอียดใหม่ที่ชี้ว่าบริษัทรู้มาก่อน ความเสี่ยงที่สภาฯ จะเร่งคุมใบอนุญาตส่งออกมีแนวโน้มสูงขึ้น ซึ่งเป็นตัวแปรที่กดดันประมาณการรายได้โดยตรง - **ท่าทีของ ส.ว. ฝั่งรีพับลิกัน** — Warren ระบุว่า Huang จะถูกซักหนักจากทั้งสองพรรค ถ้าฝั่งรีพับลิกันเปลี่ยนมาวิจารณ์ด้วย จะลดน้ำหนักของสัญญาณบวกจากทำเนียบขาวลง - **ความผันผวนก่อนตลาดเปิด** — มีรายงานว่าหุ้นลดลงมากกว่า 2% ในการซื้อขายก่อนตลาดเปิดวันที่ 3 ธ.ค. ที่ราว 148.38 ดอลลาร์ (ตัวเลขนอกเวลาทำการ ยังไม่ใช่ราคาปิด) และการให้การจะเริ่มหลังตลาดเปิดเพียง 30 นาที"
+        }
+      ],
+      "quote": "ช่วงสัปดาห์ที่ผ่านมา NVIDIA ถูกดึงไปสองทางพร้อมกัน ทางหนึ่งคือรัฐบาลที่ส่งสัญญาณว่าอยากใกล้ชิดบริษัทถึงขั้นเข้าถือหุ้น อีกทางคือสภาคองเกรสที่สงสัยว่าความใกล้ชิดนั้นทำให้ชิปหลุดไปจีนหรือไม่ ปมจริงจึงไม่ใช่ตัว Huang แต่เป็นคำถามว่ารายได้ที่ผ่านตัวกลางในเอเชียมั่นคงแค่ไหน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "NVDA ร่วง 3.16% มาที่ 151.72 ดอลลาร์ หลังมีรายงานว่า Huang ยอมรับต่อสภาฯ ว่าชิปบางส่วนหลุดไปถึงจีน แม้วันก่อนหน้าหุ้นจะได้แรงหนุนจากข่าวทำเนียบขาวพิจารณาถือหุ้น และ DOJ ยืนยันว่า NVIDIA เป็นแค่พยาน เรามองว่าตัวชี้ขาดระยะสั้นคือคำให้การต่อวุฒิสภาคืนนี้ หากสร้างความชัดเจนได้ว่ารายได้ที่เกี่ยวกับจีนมีขนาดเท่าไหร่ ความกังวลอาจคลายลง แต่หากเปิดประเด็นใหม่ หุ้นมีแนวโน้มอ่อนไหวต่อประมาณการรายได้ที่ถูกปรับลดตามมา",
+      "stats": [
+        {
+          "label": "ราคาปิด 2 ธ.ค.",
+          "value": "151.72",
+          "change": "-3.16%"
+        },
+        {
+          "label": "ราคาปิด 1 ธ.ค.",
+          "value": "156.67",
+          "change": "+2.70%"
+        },
+        {
+          "label": "ก่อนตลาดเปิด 3 ธ.ค.",
+          "value": "ราว 148.38",
+          "change": "นอกเวลาทำการ"
+        },
+        {
+          "label": "ระยะเวลาให้การต่อสภาผู้แทนฯ",
+          "value": "ราว 11-12 ชม.",
+          "change": "1 ธ.ค."
+        },
+        {
+          "label": "ฉากรายได้เสี่ยง (Wedbush)",
+          "value": "15-20%",
+          "change": "ฉากทัศน์ ไม่ใช่ตัวเลขบริษัท"
+        },
+        {
+          "label": "เป้า Bank of America",
+          "value": "280",
+          "change": "คงเดิม"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say — CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "text": "Warren, Wyden question Nvidia accounting over suspected chip smuggling — CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Falls 3.2% as Lawmakers Criticize Huang (Dec 2) — HeyGoTrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-3-2026/"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Rises 2.7% on Reports of a US Stake (Dec 1) — HeyGoTrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-2-2026/"
+        },
+        {
+          "text": "Nvidia stock slides as lawmakers accuse Huang of \"willful blindness\" — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-premarket-lawmakers-120122048.html"
+        },
+        {
+          "text": "Nvidia falls 3% as focus turns to Huang's public Senate Banking Committee hearing — Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+        },
+        {
+          "text": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing — Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/02/jensen-huangs-net-worth-falls-alongside-nvidia-stock-price-following-hearing/"
+        },
+        {
+          "text": "Nvidia Rises In Premarket After Report Says Trump Is 'Seriously' Considering U.S. Government Stake — Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
+        },
+        {
+          "text": "Trump Floats Taking a Government Stake in Nvidia — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-floats-taking-government-stake-120446993.html"
+        },
+        {
+          "text": "Trump weighs a US government stake in Nvidia, a year after the US took 10% of Intel — Stock Analysis",
+          "url": "https://stockanalysis.com/news/trump-weighs-us-government-stake-nvidia/"
+        },
+        {
+          "text": "Trump Pushes Federal Stake in Nvidia As Cabinet Official Warns Against It — Townhall",
+          "url": "https://townhall.com/news/jeff-charles/2026/12/01/trump-pushes-federal-stake-in-nvidia-as-bessent-warns-against-it-n2687300"
+        },
+        {
+          "text": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources — ABC News",
+          "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+        },
+        {
+          "text": "Nvidia's China Sales Controversy Could Cost 20% of Revenue: Why Dan Ives Says Jensen Huang Faces a 'Moment Of Truth' — Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63819525/nvidias-china-sales-controversy-could-cost-20-of-revenue-why-dan-ives-says-jensen-huang-faces-a-moment-of-truth"
+        },
+        {
+          "text": "Nvidia stock falls as Wall Street confronts a potential 20% revenue risk — Invezz",
+          "url": "https://invezz.com/news/2026/12/03/nvidia-stock-revenue-risk-china-export-controls/"
+        },
+        {
+          "text": "Jensen Huang is set to testify again as the Nvidia saga snowballs — NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "text": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake — Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+        },
+        {
+          "text": "Jensen Huang faces first public Senate hearing over China chip exports — Quartz",
+          "url": "https://qz.com/jensen-huang-senate-hearing-china-chip-exports-120326"
+        }
+      ]
+    },
+    "agent": "hanako"
+  },
+  {
+    "id": 119,
+    "cat": "เทคโนโลยี",
+    "title": "Meta เปิดขาย Muse Charm 299 ดอลลาร์ หลัง Muse ครองยอดสั่งซื้อผ่าน AI ช่วง Black Friday และ Scotiabank ปรับเป้าเป็น 750 ดอลลาร์ แต่ EU ตั้งข้อหาเรื่องโฆษณาหลอกลวงในวันเดียวกับที่สินค้าวางขาย",
+    "excerpt": "Meta เปิดรับสั่งจอง Muse Charm อุปกรณ์ AI พกพาราคา 299 ดอลลาร์ แถมเน็ต 5G จาก Verizon ฟรี 1 ปี และวางขายในร้าน Meta วันที่ 3 ธ.ค. ข้อมูลจาก Forter ระบุว่า Muse ครองยอดสั่งซื้อที่ AI ทำแทนผู้ใช้ 53% ช่วงสัปดาห์ Black Friday และ Scotiabank ปรับเป้าราคาขึ้นเป็น 750 ดอลลาร์ หุ้นบวก 2.3% แต่วันที่ 3 ธ.ค. คณะกรรมาธิการยุโรปก็ออกผลการตรวจสอบเบื้องต้นว่า Meta ปล่อยให้โฆษณาหลอกลวงแพร่บน Facebook และ Instagram",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 5,
+    "syms": [
+      "META"
+    ],
+    "rank": 119,
+    "body": {
+      "intro": "สัปดาห์นี้ Meta Platforms ได้ข่าวดีต่อเนื่องกันสามเรื่อง ทั้งหมดเกี่ยวกับ Muse ผู้ช่วย AI แบบเอเจนต์ (AI ที่ลงมือทำงานแทนผู้ใช้ได้ เช่น สั่งซื้อของหรือจองบริการ) ที่เปิดตัวเมื่อ 8 ก.ย. เรื่องแรกคือ Muse กลายเป็นเครื่องมือที่ผู้ใช้สั่งให้ซื้อของแทนมากที่สุดช่วง Black Friday เรื่องที่สองคือ Scotiabank ปรับมุมมองต่อหุ้นดีขึ้น และเรื่องที่สามคือ Meta เปิดขาย Muse Charm อุปกรณ์ฮาร์ดแวร์ชิ้นแรกที่ทำมาเพื่อ Muse โดยเฉพาะ ส่วนข่าวลบมาในวันที่ 3 ธ.ค. ซึ่งเป็นวันที่ Muse Charm เริ่มวางขายในร้าน เมื่อหน่วยงานกำกับดูแลของยุโรปตั้งข้อหาว่า Meta จัดการโฆษณาหลอกลวงไม่ดีพอ แต่ตัวเครื่องยังมีข้อจำกัดหลายข้อ ตามรายงานที่อ้าง Bloomberg ตัวเครื่องโทรออกแบบปกติและวิดีโอคอลไม่ได้ ถ้าสัญญาณ Wi-Fi หรือ 5G อ่อน ระบบจะตอบช้าและอาจพลาดคำสั่ง ยังต้องใช้โทรศัพท์ตั้งค่าครั้งแรก และ Meta ยังไม่บอกว่าหลังปีแรกค่าบริการจะเท่าไร นักวิเคราะห์บางส่วนยังสงสัยว่าผู้บริโภคจะยอมซื้ออุปกรณ์ประเภทใหม่หรือไม่ เพราะโทรศัพท์และแว่นอัจฉริยะก็รันเอเจนต์ AI ได้อยู่แล้ว (Gadget Review) แต่ตัวเลขชุดนี้ควรอ่านอย่างระวัง เพราะ Forter ไม่เปิดเผยจำนวนออเดอร์จริง การโต 113 เท่าจากฐานที่เล็กมากในปี 2568 จึงไม่ได้บอกว่าตลาดนี้ใหญ่แค่ไหน และมีผู้วิจารณ์บางรายตั้งข้อสังเกตว่าตัวเลขของ Muse อาจสูงเพราะเชื่อมกับระบบช้อปปิ้งของ Meta เอง ถ้าดูย้อนหลัง 90 วัน ChatGPT ยังมีส่วนแบ่งนำอยู่ที่ 25% (AI Tool Ranked) จุดที่น่าสนใจกว่าการปรับเป้าคือเหตุผลประกอบ Kalkine สรุปว่านักวิเคราะห์ยังมองว่าการที่ Muse มีผู้ใช้จำนวนมากไม่ได้พิสูจน์ว่าจะทำเงินได้ BigGo Finance ก็ตั้งข้อสังเกตว่าหุ้นเคยขึ้นราว 35% จากจุดต่ำสุดถึงจุดสูงสุดช่วง ส.ค.-ก.ย. เพราะกระแส Muse แต่ตอนนี้กำไรก้อนนั้นหายไปเกือบหมดแล้ว เรามองว่านี่แปลว่าตลาดเลิกให้มูลค่ากับ \"จำนวนผู้ใช้\" และรอดู \"รายได้\" แทน และยอดซื้อผ่านเอเจนต์ช่วง Black Friday คือหลักฐานชิ้นแรกที่เริ่มตอบโจทย์นั้น คดีนี้เพิ่มเข้ามาในรายการคดีที่ Meta มีกับ EU อยู่แล้ว ทั้งคำสั่งชั่วคราวเมื่อ มิ.ย. 2569 ที่บังคับให้ Meta เปิด WhatsApp ให้ผู้ช่วย AI ของคู่แข่งเข้าใช้ได้ฟรี และผลตรวจสอบเบื้องต้นเรื่องการออกแบบให้ผู้ใช้เสพติดเมื่อ ก.ค. 2569 ซึ่ง Meta กำลังโต้แย้งอยู่ ข้อสังเกตคือคดีโฆษณาหลอกลวงเกี่ยวข้องกับธุรกิจโฆษณาซึ่งเป็นรายได้หลักของ Meta โดยตรง ถ้าผลสุดท้ายบังคับให้ Meta คัดกรองโฆษณาเข้มขึ้น ต้นทุนการตรวจสอบมีแนวโน้มสูงขึ้น และโฆษณาบางส่วนอาจหายไปจากระบบ *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "Muse Charm: Meta ลองขายอุปกรณ์ที่ไม่ต้องผ่าน App Store ของคนอื่น",
+          "p": "CNBC รายงานเมื่อ 1 ธ.ค. ว่า Muse Charm ราคา 299 ดอลลาร์ สั่งจองผ่านแอป Muse ได้แล้ว และวางขายในร้าน Meta ตั้งแต่วันพฤหัสที่ 3 ธ.ค. ราคานี้รวมบริการเครือข่าย 5G ของ Verizon ในสหรัฐฯ ฟรี 1 ปี ตัวเครื่องเป็นจี้ขนาดเล็กที่มีจอสัมผัส OLED กล้อง 2 ตัว ไมโครโฟน และลำโพง และมีสัญญาณมือถือในตัว ตั้งค่าเสร็จแล้วจึงใช้งานได้โดยไม่ต้องพกโทรศัพท์ (TechSpot, Gadget Review) CNBC มองว่านี่เป็นความพยายามครั้งล่าสุดของ Mark Zuckerberg ที่จะลดการพึ่งพาเจ้าของร้านแอปบนมือถืออย่าง Apple"
+        },
+        {
+          "h": "ตัวเลขบวก: Muse ครองยอดสั่งซื้อที่ AI ทำแทนช่วง Black Friday",
+          "p": "ข้อมูลจาก Forter บริษัทป้องกันการฉ้อโกงในการชำระเงินออนไลน์ ระบุว่าในสัปดาห์ 22-28 พ.ย. Muse ทำยอดสั่งซื้อที่เอเจนต์ AI ทำแทนผู้ใช้ได้ 53% ของทั้งหมดบนเครือข่าย Forter ส่วน Grok ได้ 19% และ ChatGPT ได้ 18% ยอดสั่งซื้อผ่านเอเจนต์ช่วง Cyber Week สูงกว่าปีก่อน 113 เท่า และมูลค่าเฉลี่ยต่อออเดอร์อยู่ที่ 224 ดอลลาร์ เทียบกับ 99 ดอลลาร์เมื่อลูกค้าซื้อเอง (FourWeekMBA, AI Tool Ranked) นอกจากนี้ Alexandr Wang หัวหน้าฝ่าย AI ของ Meta ยังโพสต์ข้อความจากรายงานของ J.P. Morgan ที่ระบุว่ายอดดาวน์โหลด Muse เกิน 20 ล้านครั้งนับตั้งแต่เปิดตัว (Stocktwits)"
+        },
+        {
+          "h": "Scotiabank ปรับมุมมองดีขึ้น แต่ยังต้องการหลักฐานเรื่องรายได้",
+          "p": "วันที่ 1 ธ.ค. Nat Schindler นักวิเคราะห์ของ Scotiabank ปรับอันดับหุ้น Meta ขึ้น และปรับเป้าราคาเป็น 750 ดอลลาร์ จาก 650 ดอลลาร์ แต่ละแหล่งรายงานชื่ออันดับใหม่ไม่ตรงกัน TipRanks ระบุว่าเป็น Buy ส่วน Tradingpedia และ Invezz ระบุว่าเป็น Sector Outperform Tradingpedia รายงานว่าหุ้นปิดวันนั้นที่ 647.97 ดอลลาร์ บวก 2.29% ซึ่งยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 779.82 ดอลลาร์ราว 17%"
+        },
+        {
+          "h": "มุมลบ: EU ตั้งข้อหาเรื่องโฆษณาหลอกลวงตามกฎหมาย DSA",
+          "p": "วันที่ 3 ธ.ค. U.S. News ซึ่งเผยแพร่ข่าวจาก Reuters รายงานว่าคณะกรรมาธิการยุโรปออกผลการตรวจสอบเบื้องต้นว่า Meta จัดการโฆษณาหลอกลวงทางการเงินบน Facebook และ Instagram ได้ไม่ดีพอ และโฆษณาหลอกลวงหลายล้านชิ้นทำให้ผู้ใช้ใน EU เสี่ยงสูญเสียเงินจำนวนมาก การตรวจสอบนี้ทำภายใต้ Digital Services Act (DSA กฎหมายของ EU ที่กำหนดหน้าที่ให้แพลตฟอร์มออนไลน์ขนาดใหญ่ดูแลเนื้อหาผิดกฎหมาย) ซึ่งปรับได้สูงสุด 6% ของรายได้ทั่วโลกต่อปี Meta ยังมีสิทธิ์ชี้แจงก่อนที่คณะกรรมาธิการจะตัดสินขั้นสุดท้ายในอีกหลายเดือนข้างหน้า"
+        },
+        {
+          "h": "ตลาดจะตีความข่าวชุดนี้อย่างไร",
+          "p": "- **หากยอดซื้อผ่าน Muse กลายเป็นรายได้ค่าคอมมิชชันที่ผู้บริหารเปิดเผยตัวเลขได้ในงบไตรมาส 4** (Yahoo Finance คาดว่าประกาศราว 27 ม.ค. 2570) ตลาดมีแนวโน้มมองว่า Muse เป็นแหล่งรายได้ที่สองนอกจากโฆษณา และเห็นว่างบลงทุน AI ก้อนใหญ่มีผลตอบแทนชัดขึ้น ซึ่งเป็นสมมติฐานเบื้องหลังการปรับเป้าของ Scotiabank - **หาก Muse Charm ขายได้น้อย และค่าบริการหลังปีแรกสูงจนผู้ใช้ไม่ต่ออายุ** ประวัติฮาร์ดแวร์ของ Meta ที่ใช้เงินมากแต่ได้ผลตอบแทนช้ามีแนวโน้มกลับมาเป็นประเด็น และนักลงทุนจะกลับไปตั้งคำถามเรื่องต้นทุน - **หาก EU ตัดสินขั้นสุดท้ายโดยมีค่าปรับสูงหรือบังคับเปลี่ยนวิธีรับโฆษณา** ความเสี่ยงด้านกฎหมายในยุโรปมีแนวโน้มกดดันการประเมินมูลค่าหุ้น แม้ค่าปรับสูงสุดตามกฎหมายจะไม่ใช่ตัวเลขที่ EU สั่งจริงบ่อยนัก"
+        }
+      ],
+      "quote": "ข้อสังเกตของเราคือ ข่าวทั้งสามด้านสัปดาห์นี้ถามคำถามเดียวกัน คือ Meta จะหารายได้นอกเหนือจากโฆษณาได้จริงหรือไม่ ยอดซื้อช่วง Black Friday กับ Muse Charm เป็นความพยายามสร้างรายได้ทางใหม่ ส่วนคดีของ EU เป็นสัญญาณว่ารายได้ทางเดิมกำลังถูกคุมเข้มขึ้น ตลาดยังรอดูตัวเลขรายได้จริงมากกว่าจำนวนผู้ใช้หรือส่วนแบ่ง",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Meta เปิดขาย Muse Charm ราคา 299 ดอลลาร์พร้อมเน็ต Verizon 5G ฟรี 1 ปี หลังข้อมูลจาก Forter ระบุว่า Muse ได้ส่วนแบ่ง 53% ของยอดสั่งซื้อที่ AI ทำแทนผู้ใช้ช่วง Black Friday และ Scotiabank ปรับเป้าเป็น 750 ดอลลาร์ หุ้นปิด 647.97 ดอลลาร์ (+2.29%) แต่ยังต่ำกว่าจุดสูงสุดราว 17% ขณะที่ EU ออกผลตรวจสอบเบื้องต้นเรื่องโฆษณาหลอกลวงตาม DSA ซึ่งมีโทษปรับสูงสุด 6% ของรายได้ทั่วโลก ตัวชี้ขาดถัดไปคือ Meta จะแสดงรายได้จาก Muse ในงบไตรมาส 4 ได้หรือไม่",
+      "stats": [
+        {
+          "label": "Muse Charm",
+          "value": "299 ดอลลาร์ รวมเน็ต Verizon 5G 1 ปี",
+          "change": "สั่งจอง 1 ธ.ค., วางขายในร้าน 3 ธ.ค. (สหรัฐฯ)"
+        },
+        {
+          "label": "ส่วนแบ่งยอดสั่งซื้อที่ AI ทำแทน 22-28 พ.ย. (Forter)",
+          "value": "Muse 53%",
+          "change": "Grok 19%, ChatGPT 18%"
+        },
+        {
+          "label": "มูลค่าเฉลี่ยต่อออเดอร์ (Forter)",
+          "value": "ผ่านเอเจนต์ 224 ดอลลาร์",
+          "change": "ซื้อเอง 99 ดอลลาร์"
+        },
+        {
+          "label": "Scotiabank (1 ธ.ค.)",
+          "value": "เป้า 750 ดอลลาร์ จาก 650",
+          "change": "อันดับใหม่ Buy/Sector Outperform ตามแหล่ง"
+        },
+        {
+          "label": "ราคาปิด 1 ธ.ค.",
+          "value": "647.97 ดอลลาร์ (+2.29%)",
+          "change": "สูงสุดรอบ 52 สัปดาห์ 779.82 ดอลลาร์"
+        },
+        {
+          "label": "โทษสูงสุดตาม DSA",
+          "value": "6% ของรายได้ทั่วโลกต่อปี",
+          "change": "ยังเป็นผลตรวจสอบเบื้องต้น"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Meta's Muse Charm will cost $299 as company tests whether consumers want AI hardware — CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+        },
+        {
+          "text": "Meta's Muse Charm is a $299 pocket AI gadget with its own 5G — TechSpot",
+          "url": "https://www.techspot.com/news/114788-meta-muse-charm-299-pocket-ai-gadget-own.html"
+        },
+        {
+          "text": "Meta Muse Charm: A $299 AI Gadget With 5G That Cannot Replace Your Phone — Gadget Review",
+          "url": "https://www.gadgetreview.com/meta-muse-charm-a-299-ai-gadget-with-5g-that-cannot-replace-your-phone"
+        },
+        {
+          "text": "Is the iPhone's Reign in Danger? Meta's $299 AI Gadget — Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/63780516/meta-muse-charm-gurman"
+        },
+        {
+          "text": "Forter: AI Agent Orders Hit 113x in Cyber Week — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-forter-ai-agent-orders-hit-113x-in-cyber-week-224-vs-99/"
+        },
+        {
+          "text": "Black Friday AI Agent Orders: Grok Edges ChatGPT, Muse Leads — AI Tool Ranked",
+          "url": "https://aitoolranked.com/news/ai-agent-orders-black-friday-grok-chatgpt-meta-muse-forter"
+        },
+        {
+          "text": "Meta's Alexandr Wang Flags Muse Growth — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-s-alexandr-wang-flags-muse-growth-reports-say-muse-placed-53-of-agentic-ai-orders-during-black-friday-week/cNR4egHR9Fe"
+        },
+        {
+          "text": "Meta Platforms Stock Rises as Scotiabank Upgrades to Buy — TipRanks",
+          "url": "https://www.tipranks.com/news/meta-platforms-stock-rises-as-scotiabank-upgrades-to-buy-says-risk-reward-has-changed"
+        },
+        {
+          "text": "META Rises as Scotiabank Lifts Target to $750 on AI — Tradingpedia",
+          "url": "https://tradingpedia.com/2026/12/02/meta-rises-as-scotiabank-lifts-target-to-750-on-ai"
+        },
+        {
+          "text": "Why Meta stock is rising nearly 3% on Tuesday? — Invezz",
+          "url": "https://invezz.com/ie/news/2026/12/01/why-meta-stock-is-rising-nearly-3percent-on-tuesday/"
+        },
+        {
+          "text": "Meta Platforms Stock Edges Higher Pre-Market After a Scotiabank Upgrade and Rapid Muse AI Growth — Kalkine",
+          "url": "https://kalkine.com/news/technology/meta-platforms-nasdaqmeta-stock-edges-higher-pre-market-today-after-a-scotiabank-upgrade-and-rapid-muse-ai-growth"
+        },
+        {
+          "text": "Scotiabank Lifts Meta to Buy, Sees $750 Target — BigGo Finance",
+          "url": "https://finance.biggo.com/news/322feb58-c22b-4ed0-82fc-781f03a41450"
+        },
+        {
+          "text": "Meta Faces Fines as EU Accuses It of Failing to Protect Facebook, Instagram Users From Scammers — U.S. News (Reuters)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-03/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers"
+        },
+        {
+          "text": "Meta's scam prevention measures draw fresh EU challenge — Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4679070-metas-scam-prevention-measures-draw-fresh-eu-challenge"
+        },
+        {
+          "text": "The EU just ordered Meta to let rival AI assistants back onto WhatsApp — The Next Web",
+          "url": "https://thenextweb.com/news/eu-meta-whatsapp-ai-rivals-interim-order"
+        },
+        {
+          "text": "Instagram and Facebook hook users with addictive design, Commission finds — Euronews",
+          "url": "https://euronews.com/next/2026/07/10/instagram-and-facebook-hook-users-with-addictive-design-commission-finds"
+        },
+        {
+          "text": "Meta Platforms (META) Quote — Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/META/chart"
+        }
+      ]
+    },
+    "tags": [
+      "Muse Charm",
+      "Muse",
+      "Black Friday",
+      "Scotiabank",
+      "EU DSA",
+      "โฆษณาหลอกลวง"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 120,
+    "cat": "ควอนตัม",
+    "title": "IonQ บวกราว 8-9% ก่อนตลาดเปิด หลัง NSA เร่งให้เปลี่ยนไปใช้การเข้ารหัสที่ทนต่อควอนตัม และเซ็น MoU กับ C-DAC อินเดีย ต่อจากที่หุ้นขึ้นมา 5 วันติดรวมราว 28%",
+    "excerpt": "IonQ ขึ้นราว 8-9% ในช่วงก่อนตลาดเปิดวันพฤหัสที่ 3 ธ.ค. ไปอยู่ราว 31 ดอลลาร์ จากสองข่าว คือ NSA ออกคำแนะนำให้ระบบความมั่นคงเร่งย้ายไปใช้การเข้ารหัสแบบ post-quantum และ IonQ ลงนาม MoU กับ C-DAC ของอินเดีย แต่ทั้งสองข่าวยังไม่ได้เพิ่มรายได้ให้บริษัททันที และคำแนะนำของ NSA เกิดจากงานวิจัยด้าน AI ไม่ได้เกิดจากเครื่องควอนตัมคอมพิวเตอร์",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 4,
+    "syms": [
+      "IONQ"
+    ],
+    "rank": 120,
+    "body": {
+      "intro": "IonQ (IONQ) ขึ้นราว 8-9% ในช่วงก่อนตลาดเปิด (premarket) ของวันพฤหัสที่ 3 ธ.ค. 2569 โดย Benzinga Pro รายงานว่าหุ้นอยู่ที่ 31.38 ดอลลาร์ (+9.00%) ส่วน Yahoo Finance แสดงราคา 31.10 ดอลลาร์ (+8.06%) ณ เวลา 4.49 น. ตามเวลาฝั่งตะวันออกของสหรัฐฯ เทียบกับราคาปิด 28.79 ดอลลาร์ของวันพุธที่ 2 ธ.ค. **ตัวเลขทั้งหมดในส่วนนี้เป็นราคาก่อนตลาดเปิด ซึ่งอาจต่างจากราคาปิดจริงของวัน** ข่าวที่ถูกโยงกับการขึ้นรอบนี้มีสองเรื่อง เรื่องแรกคือสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) ออกคำแนะนำเมื่อ 2 ธ.ค. ให้ระบบความมั่นคงแห่งชาติเร่งย้ายไปใช้การเข้ารหัสที่ทนต่อการโจมตีด้วยควอนตัมคอมพิวเตอร์ ซึ่งทำให้หุ้นกลุ่มความปลอดภัยไซเบอร์และกลุ่มควอนตัมขึ้นพร้อมกันตั้งแต่ก่อนตลาดเปิด เรื่องที่สองคือ IonQ ประกาศในวันเดียวกันว่าลงนามบันทึกความเข้าใจ (MoU) กับ C-DAC หน่วยงานด้านคอมพิวเตอร์ของรัฐบาลอินเดีย บทความนี้ต่อจากข่าว \"IonQ เด้ง 12.6% หลัง Jensen Huang กลับมาเป็นซีอีโอ Nvidia\" ซึ่งรายงานราคาปิด 23.34 ดอลลาร์เมื่อ 23 พ.ย. แหล่งข่าวรายงานราคาปิดวันที่ 2 ธ.ค. ไม่ตรงกันเล็กน้อย บทความนี้ใช้ 28.79 ดอลลาร์เป็นหลัก แต่ถึงจะขึ้นมาขนาดนี้ หุ้นก็ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 73.65 ดอลลาร์มากกว่าครึ่ง คำแนะนำนี้ออกมาหลังจาก Anthropic เปิดเผยว่าโมเดล Claude ที่ยังไม่ได้เปิดตัวช่วยพัฒนาวิธีโจมตีเชิงทฤษฎีด้วยควอนตัม ต่อโจทย์คณิตศาสตร์ที่อยู่เบื้องหลังมาตรฐาน PQC บางตัว ทั้ง Anthropic และแถลงการณ์ร่วมของ NSA, CISA และ ONCD ระบุว่าผลการวิจัยนี้ยังไม่เป็นภัยต่อการเข้ารหัสที่ใช้อยู่ในวงกว้างหรือในทันที ในช่วงก่อนตลาดเปิดวันพฤหัส CNBC รายงานว่าหุ้น CrowdStrike, Palo Alto Networks, IBM และ IonQ ขึ้นราว 6-10% โดย Palo Alto ขึ้น 7.9% และ Cloudflare ขึ้นราว 10.2% ส่วน Arqit Quantum และ SEALSQ ซึ่งขายบริการเข้ารหัสแบบ PQC โดยตรงขึ้นมากกว่า 16% ขณะที่บิตคอยน์และหุ้นกลุ่มคริปโตลดลง เพราะตลาดกังวลว่าระบบเข้ารหัสอาจถูกเจาะได้ แต่ MoU นี้เป็นแค่ข้อตกลงเพื่อศึกษาความร่วมมือ ขอบเขต กรอบเวลา และเงื่อนไขทางการค้าจะต้องตกลงกันแยกต่างหาก ตอนนี้จึงยังไม่มีมูลค่าสัญญาหรือรายได้ที่ระบุได้ **ฝั่งที่ต้องระวัง:** The Register ชี้ว่าคำแนะนำของ NSA ไม่ได้เกิดจากเครื่องควอนตัมคอมพิวเตอร์ แต่เกิดจากงานวิจัยด้าน AI และ PQC เองก็เป็นซอฟต์แวร์ที่ใช้กับคอมพิวเตอร์ทั่วไป ทีมข่าวจึงมองว่ากลุ่มที่ได้ประโยชน์โดยตรงคือบริษัทความปลอดภัยไซเบอร์ มากกว่าผู้ผลิตเครื่องควอนตัมอย่าง IonQ นอกจากนี้ นักวิจัยที่ได้อ่านงานวิจัยของ Anthropic ซึ่งยังไม่ได้ตีพิมพ์บอกกับ NPR ว่าวิธีโจมตีนี้ทำได้ในทางทฤษฎีแต่ใช้จริงไม่ได้เลย ส่วน MoU กับอินเดียก็ยังไม่มีเงื่อนไขทางการค้า อีกเรื่องคือการขึ้นรวมราว 28% ใน 5 วันก่อนหน้าเกิดขึ้นทั้งที่ปริมาณซื้อขายต่ำกว่าค่าเฉลี่ย และหุ้นกลุ่มนี้เคยเด้งแล้วลงต่อมาหลายครั้งในปีนี้ ประเด็นที่กดราคามาตลอดก็ยังอยู่ ทั้งการเพิ่มทุน 2 พันล้านดอลลาร์ในเดือน ต.ค. หุ้นที่ออกเพื่อซื้อ Elisity ผลขาดทุนจากการดำเนินงาน และการเผาเงินสด นอกจากนี้ ณ วันที่เขียน ยังไม่พบแหล่งข่าวที่ยืนยันว่า Gary Merrill เริ่มงานเป็น CFO แล้ว (บริษัทเคยระบุว่าจะมีผล \"ต้นเดือนธันวาคม\") *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "หุ้นขึ้นมาแล้ว 5 วันติดก่อนจะมีข่าว",
+          "p": "ก่อนข่าวของวันพฤหัส หุ้นขึ้นมาแล้วหลายวัน - **สัปดาห์ที่จบ 27 พ.ย.:** Longbridge รายงานว่าหุ้นปิดสัปดาห์ที่ 24.97 ดอลลาร์ ขึ้น 20.51% ในสัปดาห์นั้น หลังกลางสัปดาห์ลงไปแตะ 20.28 ดอลลาร์ ซึ่งเป็นจุดต่ำสุดรอบ 52 สัปดาห์ - **1 ธ.ค.:** heygotrade รายงานราคาปิด 27.89 ดอลลาร์ (+6.21%) และระบุว่าแรงซื้อมาจากหุ้นควอนตัมที่ฟื้นทั้งกลุ่มและหุ้นเทคโนโลยีที่ขึ้น ไม่ได้มาจากข่าวของบริษัท - **2 ธ.ค.:** Cryptonomist รายงานราคาปิด 28.79 ดอลลาร์ (+3.23%) ขึ้นรวม 28.53% ใน 5 วันทำการ แต่ปริมาณซื้อขายต่ำกว่าค่าเฉลี่ย ส่วน CoinCentral ใช้ราคาปิด 28.86 ดอลลาร์ (+3.5%) และระบุว่าหุ้นยังลดลง 35.8% นับจากต้นปี"
+        },
+        {
+          "h": "ข่าวที่ 1: NSA เร่งย้ายไปใช้การเข้ารหัสที่ทนต่อควอนตัม",
+          "p": "Post-quantum cryptography (PQC) คือวิธีเข้ารหัสแบบใหม่ที่ออกแบบให้ควอนตัมคอมพิวเตอร์ในอนาคตถอดรหัสไม่ได้ ซึ่งสถาบันมาตรฐานและเทคโนโลยีแห่งชาติสหรัฐฯ (NIST) ได้ออกมาตรฐานไว้แล้ว Fortune และ The Hacker News รายงานว่า NSA แนะนำให้เจ้าของและผู้ดูแลระบบความมั่นคงแห่งชาติเร่งเปลี่ยนไปใช้มาตรฐานนี้ และมีบริษัทเทคโนโลยี 8 ราย คือ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI และ Oracle ออกมาสนับสนุน"
+        },
+        {
+          "h": "ข่าวที่ 2: MoU กับ C-DAC เปิดทางเข้าตลาดอินเดีย",
+          "p": "Investing.com และ MarketScreener รายงานว่า IonQ ลงนาม MoU กับ C-DAC (Centre for Development of Advanced Computing) เพื่อศึกษาโครงการบนแพลตฟอร์ม Qniverse ของ C-DAC ซึ่งรวมถึงการเชื่อมเครื่องควอนตัมแบบ trapped-ion (เทคโนโลยีที่ใช้ไอออนที่ถูกกักไว้เป็นหน่วยประมวลผล) ของ IonQ เข้ากับแพลตฟอร์ม และการทำงานร่วมกับระบบซูเปอร์คอมพิวเตอร์ของ C-DAC ข้อตกลงนี้อาจทำให้ IonQ เข้าถึงผู้ใช้มากกว่า 15,000 รายจากกว่า 300 สถาบัน ทั้งมหาวิทยาลัย ศูนย์วิจัย และหน่วยงานรัฐ C-DAC มีบทบาทหลักในโครงการซูเปอร์คอมพิวเตอร์แห่งชาติของอินเดีย และร่วมอยู่ในโครงการควอนตัมแห่งชาติด้วย"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** รอบนี้ต่างจากการเด้งเมื่อ 23 พ.ย. ที่ IonQ ขึ้นตามข่าวของ Nvidia เพราะคราวนี้มีข่าวที่เกี่ยวกับธุรกิจของ IonQ เอง ประเด็น PQC เกี่ยวกับธุรกิจความปลอดภัยที่บริษัทกำลังขยาย ซึ่งรวมถึงดีลซื้อ Elisity ที่ปิดไปเมื่อต้นเดือน พ.ย. ส่วน MoU กับ C-DAC ทำให้มีโอกาสขายในอินเดียเพิ่ม ด้านพื้นฐาน งบไตรมาส 3 มีรายได้ทำสถิติ 173.8 ล้านดอลลาร์ บริษัทปรับเป้ารายได้ทั้งปี 2569 ขึ้นเป็น 505-515 ล้านดอลลาร์ และมีงานในมือ (backlog) ราว 1.2 พันล้านดอลลาร์ StockAnalysis ระบุว่านักวิเคราะห์ 14 รายให้เป้าราคาเฉลี่ย 54.28 ดอลลาร์ (ช่วง 40-70 ดอลลาร์) ส่วน Jefferies ลดเป้าจาก 80 เหลือ 65 ดอลลาร์เมื่อ 6 พ.ย. แต่ยังคงคำแนะนำซื้อ ทั้งนี้ยังไม่พบการปรับเป้าราคาใหม่ในเดือน ธ.ค."
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาต่อจากนี้",
+          "p": "- **ราคาปิดจริงของวันพฤหัส:** ถ้าหุ้นยังรักษาส่วนที่ขึ้นก่อนตลาดเปิดไว้ได้ถึงตอนปิด และปริมาณซื้อขายสูงกว่าช่วง 5 วันก่อน ตลาดมีแนวโน้มมองว่าแรงซื้อแข็งกว่าการตามกลุ่ม แต่ถ้าส่วนที่ขึ้นหายไประหว่างวัน ก็เป็นสัญญาณว่านี่เป็นแค่การเก็งกำไรตามข่าว - **IonQ จะได้ประโยชน์จาก PQC อย่างไร:** ถ้าบริษัทประกาศสัญญาด้านความปลอดภัยกับหน่วยงานรัฐหรือลูกค้าองค์กร ผ่าน Elisity หรือช่องทางขายภาครัฐอย่าง Carahsoft ที่ประกาศเมื่อ พ.ย. ข่าว NSA ก็จะเปลี่ยนเป็นรายได้ได้ ถ้าไม่มีสัญญาใหม่ ประโยชน์ก็อาจไปตกอยู่กับบริษัทความปลอดภัยไซเบอร์มากกว่า - **สัญญาจริงกับ C-DAC:** ดูว่าจะมีการประกาศขอบเขต มูลค่า หรือกรอบเวลาออกมาเมื่อไร - **การยืนยันว่า CFO คนใหม่เริ่มงาน:** และเป้ารายได้ปี 2570 ฉบับแรกที่จะออกภายใต้ CFO คนใหม่"
+        }
+      ],
+      "quote": "รอบนี้ IonQ ขึ้นจากข่าวที่เกี่ยวกับตัวเองมากกว่ารอบก่อน แต่ทั้งสองข่าวยังเป็นแค่ \"โอกาส\" ไม่ใช่รายได้ คำแนะนำของ NSA เกิดจากงานวิจัย AI และกลุ่มที่ได้ประโยชน์ก่อนคือบริษัทความปลอดภัยไซเบอร์ ส่วน MoU กับอินเดียก็ยังไม่มีเงื่อนไขทางการค้า ทีมข่าวมองว่าการขึ้นครั้งนี้จะยืนได้หรือไม่ ขึ้นอยู่กับว่า IonQ จะเปลี่ยนกระแส PQC ให้เป็นสัญญากับลูกค้าได้เร็วแค่ไหน และหุ้นจะรักษาระดับไว้ได้หรือไม่เมื่อกระแสข่าวเบาลง",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "IonQ ขึ้นราว 8-9% ก่อนตลาดเปิดวันที่ 3 ธ.ค. ไปอยู่ราว 31 ดอลลาร์ ต่อจากที่ขึ้นมา 5 วันติดรวมราว 28% ข่าวที่ถูกโยงคือคำแนะนำของ NSA ให้เร่งใช้การเข้ารหัส PQC และ MoU กับ C-DAC ของอินเดีย ซึ่งอาจเปิดทางเข้าถึงผู้ใช้มากกว่า 15,000 ราย แต่ทั้งสองข่าวยังไม่มีรายได้ที่ระบุได้ คำแนะนำของ NSA มาจากงานวิจัย AI ไม่ใช่เครื่องควอนตัม และประเด็นหุ้นถูกเจือจางกับการขาดทุนก็ยังอยู่",
+      "stats": [
+        {
+          "label": "ราคาก่อนตลาดเปิด 3 ธ.ค.",
+          "value": "31.38 ดอลลาร์ (+9.00%, Benzinga) / 31.10 ดอลลาร์ (+8.06%, Yahoo Finance 4.49 น. ET)",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 2 ธ.ค.",
+          "value": "28.79 ดอลลาร์ (+3.23%)",
+          "change": "ขึ้นรวม 28.53% ใน 5 วันทำการ"
+        },
+        {
+          "label": "ราคาปิด 1 ธ.ค.",
+          "value": "27.89 ดอลลาร์ (+6.21%)",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 27 พ.ย.",
+          "value": "24.97 ดอลลาร์",
+          "change": "ขึ้น 20.51% ในสัปดาห์นั้น"
+        },
+        {
+          "label": "จุดต่ำสุด / สูงสุดรอบ 52 สัปดาห์",
+          "value": "20.28 / 73.65 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ผลตอบแทนนับจากต้นปี (ณ 2 ธ.ค.)",
+          "value": "-35.8% (CoinCentral)",
+          "change": ""
+        },
+        {
+          "label": "ผู้ใช้ที่ MoU กับ C-DAC อาจเข้าถึงได้",
+          "value": "มากกว่า 15,000 ราย จากกว่า 300 สถาบัน",
+          "change": ""
+        },
+        {
+          "label": "เป้ารายได้ปี 2569 / งานในมือ",
+          "value": "505-515 ล้านดอลลาร์ / ราว 1.2 พันล้านดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "เป้าราคาเฉลี่ยนักวิเคราะห์ (StockAnalysis)",
+          "value": "54.28 ดอลลาร์ จาก 14 ราย",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "IonQ Stock Is Soaring Thursday: What's Going On? — Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/63821775/ionq-stock-is-soaring-thursday-whats-going-on-2"
+        },
+        {
+          "text": "IonQ, Inc. (IONQ) Stock Price, News, Quote & History — Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/IONQ/"
+        },
+        {
+          "text": "IonQ Stock Jumps Over 9% Premarket as Quantum Computing Push Expands to India — TipRanks",
+          "url": "https://www.tipranks.com/news/ionq-stock-jumps-over-9-premarket-as-quantum-computing-push-expands-to-india"
+        },
+        {
+          "text": "IonQ signs MoU with India's C-DAC to explore quantum access — Investing.com",
+          "url": "https://www.investing.com/news/company-news/ionq-signs-mou-with-indias-cdac-to-explore-quantum-access-93CH-5064111"
+        },
+        {
+          "text": "IonQ Signs Agreement to Explore Quantum Technologies in India — MarketScreener",
+          "url": "https://www.marketscreener.com/news/ionq-signs-agreement-to-explore-quantum-technologies-in-india-ce7851dddd8cf321"
+        },
+        {
+          "text": "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning — CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        },
+        {
+          "text": "Days after Anthropic's cryptography breakthrough, NSA urges national security systems to speed up quantum-safe upgrades — Fortune",
+          "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+        },
+        {
+          "text": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries — The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+        },
+        {
+          "text": "NSA pushes post-quantum cryptography, but quantum computers not the cause — The Register",
+          "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+        },
+        {
+          "text": "Anthropic has found a theoretical way to crack advanced encryption — WUNC/NPR",
+          "url": "https://www.wunc.org/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption"
+        },
+        {
+          "text": "IonQ Stock Rises 6.2% as Quantum Stocks Rebound (Dec 1) — heygotrade",
+          "url": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-2-2026/"
+        },
+        {
+          "text": "IonQ stock gains 3.23% to $28.79, with $29.73 resistance ahead — The Cryptonomist",
+          "url": "https://en.cryptonomist.ch/2026/12/03/ionq-stock-analysis-closes-28-79/"
+        },
+        {
+          "text": "What Is Going On With IonQ Stock After a 22% Weekly Climb? — CoinCentral",
+          "url": "https://coincentral.com/what-is-going-on-with-ionq-stock-after-a-22-weekly-climb/"
+        },
+        {
+          "text": "Weekly Recap — Longbridge",
+          "url": "https://longbridge.com/en/news/307085622"
+        },
+        {
+          "text": "IonQ, Inc. (IONQ) Stock Forecast & Analyst Price Targets — StockAnalysis",
+          "url": "https://stockanalysis.com/stocks/ionq/forecast/"
+        },
+        {
+          "text": "IonQ Announces Executive Leadership Evolution — IonQ",
+          "url": "https://ionq.com/news/ionq-announces-executive-leadership-evolution"
+        },
+        {
+          "text": "IonQ Announces Record 3Q26 Revenues and Raises FY2026 Guidance — IonQ",
+          "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
+        }
+      ]
+    },
+    "tags": [
+      "ควอนตัม",
+      "NSA",
+      "Post-Quantum Cryptography",
+      "อินเดีย",
+      "C-DAC",
+      "Anthropic",
+      "หุ้นเด้ง",
+      "ความปลอดภัยไซเบอร์"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 121,
+    "cat": "ไซเบอร์ซีเคียวริตี้",
+    "title": "CrowdStrike บวกราว 7% ช่วงก่อนตลาดเปิด หลัง NSA และ 8 บริษัทเทคเร่งเปลี่ยนไปใช้การเข้ารหัสยุคควอนตัม แต่ NSA เองบอกว่ายังไม่มีภัยคุกคามเร่งด่วน",
+    "excerpt": "CrowdStrike บวกราว 6-9% ในการซื้อขายก่อนตลาดเปิดวันที่ 3 ธ.ค. 2569 หลัง NSA เรียกร้องให้เร่งเปลี่ยนไปใช้การเข้ารหัสที่ทนต่อคอมพิวเตอร์ควอนตัม และมีบริษัทเทค 8 แห่งออกแถลงการณ์สนับสนุน แต่ NSA ระบุด้วยว่ายังไม่เห็นภัยคุกคามเร่งด่วนต่อการเข้ารหัสที่ใช้อยู่ ขณะที่ดีลซื้อ Zscaler ยังเป็นคำถามค้างอยู่",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 4,
+    "syms": [
+      "CRWD"
+    ],
+    "rank": 121,
+    "body": {
+      "intro": "หุ้น CrowdStrike (CRWD) ปรับขึ้นราว 6-9% ในการซื้อขายก่อนตลาดเปิด (premarket) วันพฤหัสบดีที่ 3 ธ.ค. 2569 ตัวเลขต่างกันไปตามแหล่งข่าว Forbes รายงานว่าบวก 6.6% ส่วนบางแหล่งรายงานว่าบวกราว 7.4-8.9% สาเหตุมาจากเรื่องนอกบริษัท คือเมื่อวันพุธที่ 2 ธ.ค. สำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) ออกคำเตือนให้เร่งเปลี่ยนไปใช้การเข้ารหัสยุคหลังควอนตัม และบริษัทเทคใหญ่ 8 แห่งออกแถลงการณ์สนับสนุนพร้อมกัน *หมายเหตุ: ตัวเลขในบทความนี้เป็นราคาช่วงก่อนตลาดเปิดของวันที่ 3 ธ.ค. ราคาปิดจริงอาจต่างจากนี้* - **ให้เจ้าของระบบความมั่นคงแห่งชาติเร่งเปลี่ยนไปใช้ PQC ทันที** โดย NSA ระบุว่าบริษัท AI ระดับแนวหน้าได้แจ้งหน่วยงานรัฐเกี่ยวกับสิ่งที่ค้นพบล่าสุด ซึ่งกระทบความปลอดภัยของระบบเข้ารหัสบางระบบที่ยังใช้อยู่ - **มีบริษัทเทค 8 แห่งลงนามสนับสนุน** ได้แก่ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI และ Oracle โดยเรียกร้องให้ย้ายไปใช้มาตรฐาน PQC ของ NIST (สถาบันมาตรฐานและเทคโนโลยีแห่งชาติสหรัฐฯ) โดยเร็วที่สุด - **มีเส้นตายชัดเจน** หลายแหล่งรายงานว่าการจัดซื้อระบบใหม่สำหรับระบบความมั่นคงแห่งชาติต้องรองรับมาตรฐานนี้ตั้งแต่ 1 ม.ค. ซึ่งนักวิเคราะห์บางส่วนมองว่าเป็นตัวเร่งรายได้ระยะสั้นของบริษัทความปลอดภัย ทั้งกลุ่มตอบรับในทิศทางเดียวกัน Admiral Markets รายงานว่าช่วงก่อนตลาดเปิด Cloudflare บวกราว 10.2% Palo Alto Networks ราว 8% และ CrowdStrike ราว 6.9% ส่วน Forbes รายงานว่า Zscaler บวก 6.1% หุ้นควอนตัมอย่าง IBM และ IonQ ก็ขึ้นด้วย ข้อสังเกตคือ เงินไหลออกจากสินทรัพย์ที่ \"ต้องพึ่งการเข้ารหัสเดิม\" แล้วไหลเข้าหุ้นที่ \"ขายเครื่องมือป้องกัน\" แทน ในข่าวเดียวกัน ตลาดแยกผู้ได้ประโยชน์กับผู้เสียประโยชน์อย่างชัดเจน นักวิเคราะห์ยังเห็นไม่ตรงกัน วันที่ 24 พ.ย. Guggenheim (John DiFucci) ปรับคำแนะนำขึ้นจาก Neutral เป็น Buy พร้อมเป้า 280 ดอลลาร์ และระบุว่าดีล Zscaler ไม่ใช่เหตุผลหลักของการปรับครั้งนี้ ขณะที่ DZ Bank คง Sell โดยให้มูลค่าเหมาะสม 192 ดอลลาร์ ตามรายงานของ Stocktwits ฝั่ง Zscaler โดนลดคำแนะนำหลายราย ล่าสุดเมื่อ 26 พ.ย. Daiwa และ Macquarie ปรับลงเป็น Neutral ตามรายงานของ TIKR เหตุผลคือเมื่อเป็นดีลแลกหุ้น ราคา Zscaler จะเคลื่อนตามหุ้น CrowdStrike เป็นหลัก **ฝั่งที่ต้องระวัง:** StockTitan รายงานว่า NSA เองระบุว่ายังไม่เห็นภัยคุกคามที่เร่งด่วนและกว้างขวางต่อการเข้ารหัสที่ใช้อยู่ ความเร่งด่วนที่ตลาดตอบสนองจึงอาจมากกว่าข้อเท็จจริง อีกข้อหนึ่งคือ CrowdStrike ทำธุรกิจหลักด้านปกป้องอุปกรณ์ปลายทางและคลาวด์ ไม่ใช่ผู้ขายระบบเข้ารหัสโดยตรง ยังไม่มีข้อมูลยืนยันว่าเส้นตายนี้จะเพิ่มรายได้ให้บริษัทได้เท่าไร Admiral Markets ตั้งข้อสังเกตด้วยว่า Cloudflare ใช้การเข้ารหัสหลังควอนตัมเป็นค่าเริ่มต้นอยู่แล้ว ซึ่งชี้ว่ารายได้ส่วนเพิ่มจากเรื่องนี้อาจไม่มากอย่างที่ราคาหุ้นสะท้อน นอกจากนี้ ปัจจัยของบริษัทเองยังค้างอยู่ ทั้งการเพิ่มหุ้นจากดีล Zscaler ซึ่งยังต้องผ่านผู้ถือหุ้นและหน่วยงานกำกับ และคาดว่าจะปิดดีลในครึ่งหลังของปีงบ 2028 และรายงานการขายหุ้นของ George Kurtz ซีอีโอ ตามแผนซื้อขายล่วงหน้า (Rule 10b5-1) ในช่วง ต.ค.-พ.ย. ซึ่งแต่ละแหล่งรายงานตัวเลขไม่ตรงกัน เรามองว่าการขึ้นของหุ้นจากนโยบายรัฐมักขึ้นแรงในวันแรก แต่จะไปต่อได้หรือไม่ขึ้นกับว่าความต้องการจะกลายเป็นคำสั่งซื้อจริงหรือเปล่า ซึ่งต้องรอดูจากงบไตรมาสถัดไป *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "NSA เตือนอะไร และทำไมหุ้นไซเบอร์ขึ้นทั้งกลุ่ม",
+          "p": "Post-Quantum Cryptography (PQC) คือการเข้ารหัสแบบใหม่ที่ออกแบบให้ทนต่อการถอดรหัสด้วยคอมพิวเตอร์ควอนตัม ซึ่งในอนาคตอาจเจาะการเข้ารหัสที่ใช้กันอยู่ทุกวันนี้ได้ ตามรายงานของ CNBC และ StockTitan คำเตือนของ NSA มีสาระหลักดังนี้"
+        },
+        {
+          "h": "ภาพที่สวนทาง: บิตคอยน์ร่วงจากความกลัวเรื่องเดียวกัน",
+          "p": "ข่าวเดียวกันส่งผลตรงข้ามกับคริปโต Forbes รายงานว่าบิตคอยน์ลดลงมากกว่า 10% ในวันเดียวกัน Bitcoin Magazine อ้างหัวหน้าฝ่ายวิจัยของ CoinShares ว่าแรงขายคริปโตบางส่วนมาจากความกังวลเรื่องการเข้ารหัส เพราะความปลอดภัยของบล็อกเชนพึ่งพาการเข้ารหัสแบบที่คอมพิวเตอร์ควอนตัมอาจเจาะได้"
+        },
+        {
+          "h": "ฉากหลัง: หุ้นยังไม่ฟื้นจากดีล Zscaler",
+          "p": "การขึ้นรอบนี้เกิดหลังจากหุ้นเจอแรงกดดันมาตั้งแต่ปลายเดือน พ.ย. เมื่อ 23 พ.ย. 2569 CrowdStrike ประกาศงบไตรมาส 3 ปีงบ 2027 รายได้ 1.58 พันล้านดอลลาร์ โต 28% ARR ใหม่สุทธิ (net new ARR คือรายได้ประจำรายปีที่เพิ่มขึ้นในไตรมาส) ทำสถิติ 419.2 ล้านดอลลาร์ และปรับเป้ารายได้ทั้งปีขึ้นเป็น 6.078-6.084 พันล้านดอลลาร์ แต่ในวันเดียวกันก็ประกาศซื้อ Zscaler ด้วยหุ้นทั้งหมด มูลค่าราว 43.9 พันล้านดอลลาร์ ผู้ถือหุ้น Zscaler จะได้หุ้น CrowdStrike 1.135 หุ้นต่อ 1 หุ้น หลังประกาศ หุ้น CRWD ลดลงราว 9-12.7% ตามแต่ละแหล่งข่าว"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** คำเตือนของ NSA มีเส้นตายด้านการจัดซื้อที่ชัดเจน และมีบริษัทเทคใหญ่ 8 แห่งร่วมผลักดัน เรื่องนี้จึงอาจทำให้องค์กรต้องตรวจสอบระบบความปลอดภัยทั้งหมดอีกรอบ งบไซเบอร์มักได้ประโยชน์จากรอบแบบนี้ เมื่อรวมกับงบไตรมาสล่าสุดที่ ARR ใหม่ทำสถิติ และ Guggenheim ที่มองว่าบริษัทยังโตเร็วพร้อมทำกำไรได้ต่อเนื่อง ข่าวนี้ช่วยสนับสนุนมุมมองว่าความต้องการด้านความปลอดภัยยังมีแรงขับเคลื่อนใหม่"
+        }
+      ],
+      "quote": "สัปดาห์นี้หุ้น CrowdStrike ได้แรงหนุนจากเรื่องที่ไม่ได้เกี่ยวกับงบหรือดีลของบริษัทเลย คำเตือนเรื่องควอนตัมของ NSA ช่วยให้กลุ่มไซเบอร์มีเหตุผลใหม่ในการขยายงบประมาณ แต่สิ่งที่ตลาดยังรอคำตอบจริงคือดีล Zscaler จะคุ้มกับหุ้นที่ต้องออกเพิ่มหรือไม่ และเส้นตายของรัฐจะกลายเป็นรายได้ของ CrowdStrike เองได้มากน้อยแค่ไหน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "CRWD บวกราว 6-9% ในช่วงก่อนตลาดเปิดวันที่ 3 ธ.ค. 2569 หลัง NSA และบริษัทเทค 8 แห่งเรียกร้องให้เร่งใช้การเข้ารหัสหลังควอนตัม โดยมีเส้นตายจัดซื้อ 1 ม.ค. แต่ NSA ระบุว่ายังไม่มีภัยคุกคามเร่งด่วน และ CrowdStrike ไม่ใช่ผู้ขายระบบเข้ารหัสโดยตรง เรื่องที่ต้องติดตามต่อคือแรงซื้อจะยืนได้หลังวันแรกหรือไม่ ความคืบหน้าของดีล Zscaler และสัญญาณจากลูกค้าภาครัฐในงบไตรมาสถัดไป",
+      "stats": [
+        {
+          "label": "การเคลื่อนไหวช่วงก่อนตลาดเปิด 3 ธ.ค.",
+          "value": "ราว +6.6% ถึง +8.9% (ต่างกันตามแหล่งข่าว)",
+          "change": ""
+        },
+        {
+          "label": "กลุ่มเดียวกันช่วงก่อนตลาดเปิด",
+          "value": "Cloudflare ราว +10.2% · Palo Alto ราว +8% · Zscaler +6.1%",
+          "change": ""
+        },
+        {
+          "label": "บิตคอยน์ 3 ธ.ค.",
+          "value": "ลดลงมากกว่า 10% (Forbes)",
+          "change": ""
+        },
+        {
+          "label": "งบไตรมาส 3 ปีงบ 2027 (ประกาศ 23 พ.ย.)",
+          "value": "รายได้ 1.58 พันล้านดอลลาร์ (+28%) · ARR ใหม่สุทธิ 419.2 ล้านดอลลาร์ (+58%)",
+          "change": ""
+        },
+        {
+          "label": "เป้ารายได้ทั้งปีงบ 2027",
+          "value": "6.078-6.084 พันล้านดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ดีล Zscaler",
+          "value": "แลกหุ้นทั้งหมด ราว 43.9 พันล้านดอลลาร์ · 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS",
+          "change": ""
+        },
+        {
+          "label": "Guggenheim (24 พ.ย. 2569)",
+          "value": "Buy เป้า 280 ดอลลาร์ (จาก Neutral)",
+          "change": ""
+        },
+        {
+          "label": "DZ Bank",
+          "value": "Sell มูลค่าเหมาะสม 192 ดอลลาร์",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning — CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        },
+        {
+          "text": "Bitcoin Plummets More Than 10% As Tech Giants And NSA Issue Encryption Warnings — Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/"
+        },
+        {
+          "text": "The NSA wants a post-quantum switch now but sees no immediate, widespread threat to encryption — StockTitan",
+          "url": "https://www.stocktitan.net/articles/nsa-post-quantum-cryptography-warning-ai-bitcoin-2026"
+        },
+        {
+          "text": "Stock Market Today Live, December 3, 2026: Cybersecurity Stocks Rise a Day After NSA Encryption Warning — StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+        },
+        {
+          "text": "Quantum Computing Stocks After the NSA Warning: Who Moved — Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/quantum-computing-stocks-nsa-post-quantum-warning"
+        },
+        {
+          "text": "Cybersecurity Stocks Jump As Bitcoin Sinks On Quantum Fears — Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum"
+        },
+        {
+          "text": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html"
+        },
+        {
+          "text": "Why is CrowdStrike stock surging today? — Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-crowdstrike-stock-surging-today-93CH-5063846"
+        },
+        {
+          "text": "Cybersecurity stocks higher after NSA encryption migration warning — TipRanks",
+          "url": "https://www.tipranks.com/news/the-fly/cybersecurity-stocks-higher-after-nsa-encryption-migration-warning-thefly-news"
+        },
+        {
+          "text": "CrowdStrike (CRWD) Stock Jumps 8% as NSA Sets January 1 Quantum Encryption Deadline — Blockonomi",
+          "url": "https://blockonomi.com/crowdstrike-crwd-stock-jumps-8-as-nsa-sets-january-1-quantum-encryption-deadline/"
+        },
+        {
+          "text": "CrowdStrike Turns To Profit In Q3, Lifts FY27 View, To Buy Zscaler For $43.9 Bln; Stock Drops — Vermögenszentrum (RTTNews)",
+          "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/crowdstrike-turns-profit-q3-lifts-fy27-view-buy-zscaler-439-bln"
+        },
+        {
+          "text": "CrowdStrike Reports Record ARR And Cash Flow As Falcon Platform Adoption Accelerates — Pulse 2.0",
+          "url": "https://pulse2.com/crowdstrike-reports-record-arr-and-cash-flow-as-falcon-platform-adoption-accelerates/"
+        },
+        {
+          "text": "Why CrowdStrike Stock Was Down Today — The Motley Fool",
+          "url": "https://fool.com/investing/2026/11/23/why-crowdstrike-stock-was-down-today"
+        },
+        {
+          "text": "CrowdStrike Poised For 'Hyper Growth And Profit,' Says Guggenheim — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-poised-for-hyper-growth-and-profit-says-guggenheim-sees-34-upside-in-crwd-stock/cNbsEP5R9kg"
+        },
+        {
+          "text": "2 More Firms Downgraded Zscaler in One Day. Its Upside Now Depends on CrowdStrike Stock — TIKR",
+          "url": "https://www.tikr.com/blog/2-more-firms-downgraded-zscaler-in-one-day-its-upside-now-depends-on-crowdstrike-stock"
+        },
+        {
+          "text": "Kurtz CrowdStrike Aktien-Verkauf — Dr. Web",
+          "url": "https://www.drweb.de/kurtz-crowdstrike-aktien-verkauf/"
+        },
+        {
+          "text": "CrowdStrike Aktie: Kurtz verkauft nach festem Plan — Finanztrends",
+          "url": "https://www.finanztrends.de/news/crowdstrike-aktie-kurtz-verkauft-nach-festem-plan/"
+        }
+      ]
+    },
+    "tags": [
+      "ไซเบอร์ซีเคียวริตี้",
+      "CrowdStrike",
+      "NSA",
+      "Post-Quantum Cryptography",
+      "Zscaler",
+      "Guggenheim",
+      "ควอนตัม",
+      "หุ้นเทค"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 122,
+    "cat": "เซมิคอนดักเตอร์",
+    "title": "Astera Labs ร่วง 8.3% หลังซีอีโอ Marvell บอกว่า \"ไม่มีตลาดแล้ว\" สำหรับสวิตช์ UALink โดยเฉพาะ ซ้ำด้วยงบ Credo ที่ชี้อัตรากำไรขั้นต้นลดลง",
+    "excerpt": "หุ้น Astera Labs ปิดวันที่ 2 ธ.ค. ที่ 207.54 ดอลลาร์ ลดลง 8.30% หลังซีอีโอ Marvell บอกในการประชุมนักวิเคราะห์ว่าลูกค้ารายใหญ่หันไปใช้ Ethernet สำหรับเครือข่าย scale-up แล้ว และไม่มีตลาดสำหรับสวิตช์ UALink โดยเฉพาะอีกต่อไป ขณะที่ Credo คาดอัตรากำไรขั้นต้นไตรมาสหน้าต่ำลง Astera เองไม่มีประกาศใหม่ และ Murphy ไม่ได้เอ่ยชื่อ Astera",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 4,
+    "syms": [
+      "ALAB"
+    ],
+    "rank": 122,
+    "body": {
+      "intro": "หุ้น Astera Labs (ALAB) ปิดวันพุธที่ 2 ธ.ค. ที่ 207.54 ดอลลาร์ ลดลง 8.30% จากราคาปิด 226.33 ดอลลาร์ของวันก่อนหน้า ตามข้อมูลของ Yahoo Finance ระหว่างวันลงไปต่ำสุดราว 194.02 ดอลลาร์ (Robinhood) ต้นเหตุหลักคือคำพูดของ Matt Murphy ซีอีโอของ Marvell ในการประชุมนักวิเคราะห์หลังประกาศงบเมื่อค่ำวันที่ 1 ธ.ค. ว่าลูกค้ารายใหญ่หันไปใช้ระบบที่ใช้ Ethernet เป็นฐานสำหรับเครือข่าย scale-up อย่างชัดเจนแล้ว และไม่มีตลาดสำหรับสวิตช์ UALink โดยเฉพาะอีกต่อไป ในวันเดียวกัน Credo Technology ก็คาดว่าอัตรากำไรขั้นต้นไตรมาสถัดไปจะลดลง ทำให้หุ้นเชื่อมต่อข้อมูลสำหรับ AI ถูกขายทั้งกลุ่ม ตามรายงานของ 24/7 Wall St. และ GuruFocus นักวิเคราะห์ของ TD Cowen โยงการร่วงของ Astera เข้ากับคำพูดของ Murphy โดยตรง ขณะที่ VLSI.kr สรุปว่า Marvell สั่งย้ายทีมวิศวกร UALink ไปทำผลิตภัณฑ์ Ethernet และจะช่วยลูกค้าเปลี่ยนไปใช้ UALink ที่รันบน Ethernet แทน ซึ่งเป็นตลาดที่ผู้ผลิตสวิตช์ Ethernet รายเดิมได้เปรียบ Murphy ยังบอกว่ารายได้จากสวิตช์ scale-up แบบ Ethernet อาจเริ่มเข้ามาได้เร็วสุดในปีหน้า ตัวเลขการร่วงต่างกันไปตามเวลาและแหล่ง ในตลาดก่อนเปิด El Fondo รายงานว่าลง 8.84% ช่วงสิบโมงเช้าตามเวลานิวยอร์ก 24/7 Wall St. รายงานว่าลง 10.2% ไปที่ 203.32 ดอลลาร์ และ Parameter รายงานว่าลงราว 11% ระหว่างวัน ทีมข่าวใช้ราคาปิด 207.54 ดอลลาร์ (-8.30%) จาก Yahoo Finance เป็นตัวเลขหลัก **ฝั่งที่ต้องระวัง:** UALink เป็นหนึ่งในเรื่องราวการเติบโตระยะยาวที่ตลาดให้มูลค่าไว้กับ Astera ถ้าลูกค้ารายใหญ่หันไปใช้ Ethernet จริงตามที่ Marvell พูด ตลาดที่ Astera หวังไว้จากสวิตช์ UALink โดยเฉพาะอาจเล็กลง และต้องแข่งกับผู้ผลิตสวิตช์ Ethernet รายใหญ่ที่มีฐานลูกค้าอยู่แล้ว Astera ยังไม่เคยบอกว่าแนวโน้มรายได้พึ่งสวิตช์ UALink มากแค่ไหน นักลงทุนจึงยังประเมินผลกระทบได้ยาก ข้อกังวลเรื่องอัตรากำไรจากงบ Credo ก็เข้ากับข้อสังเกตเดิมว่าสินค้าระดับแร็กของ Astera อาจกดอัตรากำไรขั้นต้นลง และหุ้นยังขึ้นลงแรงตามกลุ่ม ในเดือน พ.ย. มีทั้งวันที่ลงเกือบ 20% และวันที่ขึ้นเกิน 20% *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "UALink คืออะไร และทำไมคำพูดของ Marvell กระทบ Astera",
+          "p": "เครือข่าย scale-up คือการเชื่อม GPU หรือตัวเร่งประมวลผลหลายตัวในแร็กเดียวกันให้ทำงานเหมือนเป็นชิปตัวใหญ่ตัวเดียว ซึ่งต้องการการเชื่อมต่อที่เร็วมากและหน่วงต่ำ ปัจจุบัน Nvidia ใช้ NVLink ของตัวเอง ส่วนผู้ผลิตชิปรายอื่นรวมตัวกันทำมาตรฐานเปิดชื่อ UALink (Ultra Accelerator Link) ขึ้นมาเป็นทางเลือก Astera Labs เป็นหนึ่งในบริษัทที่ร่วมเขียนข้อกำหนด UALink 2.0 และเว็บไซต์ของบริษัทระบุว่ามีแผนจะทำผลิตภัณฑ์ UALink ให้ครบชุด รวมถึง \"smart fabric switch\" ด้วย ตลาดจึงมอง Astera เป็นหนึ่งในผู้ได้ประโยชน์หลักถ้า UALink ได้รับความนิยม"
+        },
+        {
+          "h": "ไม่ใช่แค่ Marvell: Credo และหุ้นชิปทั้งกลุ่ม",
+          "p": "Parameter และ Yahoo Finance รายงานว่า Credo ซึ่งอยู่ในกลุ่มเชื่อมต่อข้อมูลเหมือนกัน มีอัตรากำไรขั้นต้นแบบปรับปรุงไตรมาสล่าสุด 67.6% ต่ำกว่าที่ตลาดคาดไว้ 67.8% และคาดว่าไตรมาสถัดไปจะอยู่ที่ 65.0-67.0% ส่วนหนึ่งเพราะสินค้ากลุ่มออปติกที่เพิ่งเริ่มขายในปริมาณมากมีอัตรากำไรต่ำกว่า นักลงทุนจึงกังวลเรื่องอัตรากำไรของกลุ่มนี้ไปพร้อมกัน The Motley Fool เขียนถึงหุ้นชิป AI 3 ตัวที่ส่งสัญญาณเตือนแบบเดียวกันในวันนั้น และบางแหล่งระบุปัจจัยกดดันอื่นด้วย ได้แก่ ข้อจำกัดการส่งออกชิป ความไม่แน่นอนของการลงทุนโครงสร้างพื้นฐาน AI และต้นทุนการกู้ยืมที่สูง"
+        },
+        {
+          "h": "ก่อนหน้านั้นหุ้นเพิ่งขึ้นมาสองวัน",
+          "p": "การร่วงครั้งนี้ลบกำไรที่ทำได้ต้นสัปดาห์ Daily Political รายงานว่าวันจันทร์ที่ 30 พ.ย. หุ้นขึ้นราว 6% ระหว่างวัน ขึ้นไปสูงสุด 221.65 ดอลลาร์ จากราคาปิดก่อนหน้า 206.84 ดอลลาร์ วันอังคารที่ 1 ธ.ค. หุ้นปิดที่ 226.33 ดอลลาร์ เพิ่มขึ้น 3.23% (Cryptonomist, MarketBeat) แต่หลังตลาดปิดและ Marvell ประกาศงบ หุ้นลงไปอยู่ที่ราว 209.53 ดอลลาร์ หรือลดลง 7.42% ในการซื้อขายนอกเวลา เท่ากับว่าราคาปิดวันที่ 2 ธ.ค. กลับมาใกล้ระดับก่อนการขึ้นสองวันนั้น"
+        },
+        {
+          "h": "เรื่องผู้บริหารขายหุ้น",
+          "p": "ในวันที่ 1 ธ.ค. มีการยื่นแบบฟอร์ม 144 (หนังสือแจ้งว่าจะขายหุ้นที่ต้องยื่นต่อ SEC) 3 ฉบับ สำหรับการขายหุ้นของกิจการที่เกี่ยวข้องกับ Manuel Alba ผู้ร่วมก่อตั้งและกรรมการ ตามรายงานของ Yahoo Finance การขายนี้ทำตามแผนการซื้อขายล่วงหน้า (Rule 10b5-1) ที่ตั้งไว้ตั้งแต่วันที่ 22 พ.ค. 2569 จึงไม่ใช่การตัดสินใจขายตามสถานการณ์ล่าสุด ทีมข่าวยังไม่พบจำนวนหุ้นและมูลค่าที่ยืนยันได้"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** Astera ไม่ได้ประกาศข่าวร้ายของตัวเอง Murphy ไม่ได้เอ่ยชื่อ Astera และยังไม่มีหลักฐานว่า Astera เสียสัญญากับลูกค้ารายใดไป หลายบทวิเคราะห์ชี้ว่า Marvell ขายสวิตช์ Ethernet และระบุ Astera เป็นคู่แข่งโดยตรง คำพูดนี้จึงมาจากคู่แข่งที่ได้ประโยชน์ถ้าตลาดเชื่อแบบนั้น ส่วน VLSI.kr และแหล่งอื่นมองว่าแม้ scale-up จะไปทาง Ethernet ระบบก็ยังต้องใช้ชิปขยายสัญญาณ (retimer) ตัวควบคุมหน่วยความจำ และชิป fabric ซึ่ง Astera ขายอยู่ทั้งสามอย่าง สินค้าหลักที่ขายได้ตอนนี้อย่างสวิตช์ Scorpio X ก็ไม่ได้พึ่งสวิตช์ UALink แบบเฉพาะ และนักวิเคราะห์ยังให้เป้าราคาเฉลี่ยราว 338.87 ดอลลาร์ ต่ำสุด 225 ดอลลาร์ สูงสุด 465 ดอลลาร์ (Yahoo Finance) ซึ่งเป้าต่ำสุดยังสูงกว่าราคาปิดล่าสุด"
+        }
+      ],
+      "quote": "เรามองว่าคำถามจริงไม่ใช่ว่า UALink จะ \"ตาย\" หรือไม่ แต่คือ Astera ได้ประโยชน์จากเครือข่าย scale-up ได้แค่ไหน ถ้าลูกค้าเลือก Ethernet แทนมาตรฐานเฉพาะ คำพูดของ Marvell มาจากคู่แข่งที่มีส่วนได้เสีย แต่ก็มาจากบริษัทที่คุยกับลูกค้ากลุ่มเดียวกัน คนที่ตอบเรื่องนี้ได้ชัดที่สุดคือผู้บริหาร Astera เอง ซึ่งยังไม่ได้ออกมาพูด",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "หุ้น Astera Labs ปิดวันที่ 2 ธ.ค. ที่ 207.54 ดอลลาร์ ลดลง 8.30% หลังซีอีโอ Marvell บอกว่าไม่มีตลาดแล้วสำหรับสวิตช์ UALink โดยเฉพาะ และงบ Credo ทำให้ตลาดกังวลเรื่องอัตรากำไรของกลุ่ม Astera ไม่มีประกาศใหม่ และ Murphy ไม่ได้พูดถึง Astera โดยตรง สิ่งที่ต้องดูต่อคือ Astera จะชี้แจงเรื่องแผนผลิตภัณฑ์ UALink หรือไม่ และงบไตรมาส 4 ที่ Yahoo Finance ระบุว่าจะประกาศวันที่ 9 ก.พ. 2570 จะเข้าเป้ารายได้ 730-750 ล้านดอลลาร์หรือไม่",
+      "stats": [
+        {
+          "label": "ราคาปิด 1 ธ.ค. / 2 ธ.ค.",
+          "value": "226.33 / 207.54 ดอลลาร์ (-8.30%)",
+          "change": "ต่ำสุดระหว่างวันราว 194.02 ดอลลาร์"
+        },
+        {
+          "label": "การซื้อขายนอกเวลาหลังงบ Marvell (1 ธ.ค.)",
+          "value": "ราว 209.53 ดอลลาร์ (-7.42%)",
+          "change": ""
+        },
+        {
+          "label": "วันที่ 30 พ.ย.",
+          "value": "ขึ้นระหว่างวันราว 6% สูงสุด 221.65 ดอลลาร์ จากราคาปิดก่อนหน้า 206.84 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "อัตรากำไรขั้นต้นแบบปรับปรุงของ Credo",
+          "value": "67.6% (ตลาดคาด 67.8%) คาดไตรมาสถัดไป 65.0-67.0%",
+          "change": ""
+        },
+        {
+          "label": "เป้าราคานักวิเคราะห์ (Yahoo Finance)",
+          "value": "เฉลี่ย 338.87 / ต่ำสุด 225 / สูงสุด 465 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "แบบฟอร์ม 144 วันที่ 1 ธ.ค.",
+          "value": "3 ฉบับ กิจการที่เกี่ยวข้องกับ Manuel Alba ตามแผน 10b5-1 ที่ตั้งไว้ 22 พ.ค. 2569",
+          "change": ""
+        },
+        {
+          "label": "วันประกาศงบไตรมาส 4 (Yahoo Finance)",
+          "value": "9 ก.พ. 2570",
+          "change": "เป้ารายได้ 730-750 ล้านดอลลาร์"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Astera Labs, Inc. (ALAB) Stock Price, News, Quote & History — Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/ALAB/"
+        },
+        {
+          "text": "Astera Labs Stock Sinks After Marvell's CEO Says There's \"No Longer a Market\" for UALink Switches — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-stock-sinks-marvell-135306805.html"
+        },
+        {
+          "text": "Astera Labs Stock Sinks After Marvell's CEO Says There's \"No Longer a Market\" for UALink Switches — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/"
+        },
+        {
+          "text": "Astera Labs Slides as Marvell Says UALink Switches Are Over — GuruFocus",
+          "url": "https://www.gurufocus.com/news/9235045/astera-labs-slides-as-marvell-says-ualink-switches-are-over"
+        },
+        {
+          "text": "Why Astera Labs (ALAB) Fell 8.30%: Marvell's UALink Switch Remarks and the Ethernet Shift — VLSI.kr",
+          "url": "https://www.vlsi.kr/en/astera-labs-alab-ualink-marvell-drop-en/"
+        },
+        {
+          "text": "Astera Labs slides 9.8% after Marvell CEO says the UALink switch market is over — The Inference",
+          "url": "https://theinference.org/article/astera-labs-slides-9-8-after-marvell-ceo-says-the-ualink-switch-market-is-over"
+        },
+        {
+          "text": "Astera Labs slides 8.84% after Marvell comments on UALink — El Fondo",
+          "url": "https://www.el-fondo.com/en/news/astera-labs-slides-884-after-marvell-comments-on-ualink"
+        },
+        {
+          "text": "Astera Labs (ALAB) Stock Drops 11% After Marvell and Credo Spark a Chip Selloff — Parameter",
+          "url": "https://parameter.io/astera-labs-alab-stock-drops-11-after-marvell-and-credo-spark-a-chip-selloff/"
+        },
+        {
+          "text": "Astera Labs stock falls premarket on Credo margin outlook, insider filings — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-stock-falls-premarket-135824551.html"
+        },
+        {
+          "text": "Credo Stock Sinks After Earnings: The Margin Guide That Spoiled a Blowout Quarter — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/credo-stock-sinks-after-earnings-the-margin-guide-that-spoiled-a-blowout-quarter/"
+        },
+        {
+          "text": "3 AI Chip Stocks Just Flashed the Same Warning — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/"
+        },
+        {
+          "text": "Stocks making the biggest moves Wednesday — CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "text": "Astera Labs stock Analysis closes at $226.33, up 3.23% — Cryptonomist",
+          "url": "https://en.cryptonomist.ch/2026/12/02/astera-labs-stock-analysis-226-33/"
+        },
+        {
+          "text": "Astera Labs (NASDAQ:ALAB) Shares Up 3.2% — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-astera-labs-nasdaq-alab-shares-up-32-should-you-buy-2026-12-01/"
+        },
+        {
+          "text": "Astera Labs (NASDAQ:ALAB) Stock Price Up 6% — Daily Political",
+          "url": "https://www.dailypolitical.com/2026/12/02/astera-labs-nasdaqalab-stock-price-up-6-heres-what-happened.html"
+        },
+        {
+          "text": "Astera Labs (NASDAQ:ALAB) Shares Gap Down — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-astera-labs-nasdaq-alab-shares-gap-down-should-you-sell-2026-12-02/"
+        },
+        {
+          "text": "Astera Labs, Inc. (ALAB) — Robinhood",
+          "url": "https://robinhood.com/us/en/stocks/ALAB/"
+        },
+        {
+          "text": "Form 144 Astera Labs For: 1 December — Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/form-144-astera-labs-for-1-december-93CH-5733757"
+        }
+      ]
+    },
+    "tags": [
+      "เซมิคอนดักเตอร์",
+      "Astera Labs",
+      "Marvell",
+      "UALink",
+      "Ethernet",
+      "scale-up",
+      "Credo",
+      "Form 144"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 123,
+    "cat": "อวกาศ",
+    "title": "Rocket Lab ขึ้น 5 วันติดรวม 27% หลังบันทึกจากงานสัมมนา Deutsche Bank ชี้ว่าปี 2573 อาจขาดเที่ยวบินระดับ Falcon 9 ถึง 100 เที่ยว แต่ตัวเลขเป็นบทสรุปมือสอง และ Neutron ยังไม่ได้บิน",
+    "excerpt": "หุ้น RKLB ขึ้น 5 วันทำการติดกันรวม 27.4% ปิดที่ 58.56 ดอลลาร์เมื่อ 2 ธ.ค. แรงหนุนหลักคือบันทึกจากงานสัมมนาของ Deutsche Bank ที่ประเมินว่าถ้า SpaceX เก็บ Starship ไว้ใช้เอง ตลาดอาจขาดเที่ยวบินระดับ Falcon 9 ได้ถึง 100 เที่ยวภายในปี 2573 แต่ตัวเลขนี้เป็นบทสรุปมือสองที่โพสต์บน X ไม่ใช่รายงานทางการของธนาคาร และ Rocket Lab ต้องใช้ Neutron ซึ่งยังไม่บินจนถึงปี 2570",
+    "author": "ทีมข่าว PixelVest",
+    "date": "3 ธ.ค. 2026",
+    "iso": "2026-12-03",
+    "read": 4,
+    "syms": [
+      "RKLB"
+    ],
+    "rank": 123,
+    "body": {
+      "intro": "หุ้น Rocket Lab (RKLB) ขึ้นติดกันเป็นวันที่ 5 Trefis รายงานว่าตลอด 5 วันทำการที่สิ้นสุดวันพุธที่ 2 ธันวาคม 2569 หุ้นขึ้นรวม **27.4%** ปิดที่ **58.56 ดอลลาร์** ส่วน S&P 500 ขึ้นราว 2.8% ในช่วงเดียวกัน Yahoo Finance ระบุว่าวันที่ 2 ธ.ค. หุ้นขึ้นเพียง 0.37 ดอลลาร์ (+0.64%) แรงขึ้นส่วนใหญ่จึงเกิดในวันก่อนหน้า วันที่หุ้นขึ้นแรงที่สุดในรอบนี้ แต่ละสำนักรายงานตัวเลขไม่ตรงกัน TIKR (อัปเดต 30 พ.ย.) รายงานว่าหุ้นขึ้นราว **6%** ในวันนั้น FinanceFeeds รายงาน **+6.6%** ที่ 57.84 ดอลลาร์ ส่วน Unusual Whales (1 ธ.ค.) รายงาน **+8.4%** ปิดที่ 58.83 ดอลลาร์ ตัวเลขชุดหลังไม่ตรงกับราคาปิดวันที่ 2 ธ.ค. ของ Yahoo Finance ทีมข่าวจึงยึดตัวเลขสะสม 5 วันของ Trefis เป็นหลัก *ข่าวลำดับที่ 116 เขียนถึงการเด้งเมื่อ 23 พ.ย. และความเห็นของ CFO ว่าราคา Electron อาจขึ้นเพราะที่นั่ง rideshare ของ SpaceX ใกล้เต็ม ข่าวนี้เป็นเรื่องต่อจากตรงนั้น คือมีบุคคลภายนอกประเมินขนาดของช่องว่างที่ว่านี้ออกมาเป็นตัวเลข* - **ขนาดของช่องว่าง:** ถ้า SpaceX เก็บ **Starship** (จรวดขนาดใหญ่รุ่นใหม่ของ SpaceX) ไว้ใช้กับงานของตัวเองเท่านั้น ตลาดอาจขาดเที่ยวบิน **สูงสุดราว 100 เที่ยวเทียบเท่า Falcon 9 ภายในปี 2573** (\"เทียบเท่า Falcon 9\" หมายถึงงานที่ต้องใช้จรวดขนาดกลางที่มีขีดความสามารถใกล้เคียง Falcon 9) - **ช่วงที่ตึงตัวที่สุด:** ปี 2572–2574 ช่วงนั้นดาวเทียมบางดวงอาจต้องเก็บไว้ในโกดังเพื่อรอคิวขึ้นบิน - **ที่มาของตัวเลข:** เที่ยวบิน Falcon 9 ที่ไม่ใช่งาน Starlink ปัจจุบันมีมากกว่า 50 เที่ยวต่อปี ถ้า Falcon 9 ลดบทบาทลง งานเหล่านี้ต้องหาจรวดลำอื่น - **ผู้ที่อาจได้ประโยชน์:** Rocket Lab, Firefly (FLY), Stoke Space และ PLD Space ในยุโรป ข้อมูลประกอบอื่นที่สื่อรายงานไว้ SpaceX เคยบอกว่าคาดว่าเที่ยวบิน Falcon 9 จะลดลง และ Wall Street Journal รายงานว่า SpaceX หยุดขายที่นั่ง rideshare บน Falcon 9 แล้ว (rideshare คือการส่งดาวเทียมหลายรายขึ้นไปพร้อมกันในจรวดลำเดียว) แต่ SpaceX **ยังไม่ได้ประกาศ** ว่าจะเก็บ Starship ไว้ใช้เองเพียงอย่างเดียว **ข้อควรระวังเรื่องแหล่งข้อมูล:** ตัวเลข 100 เที่ยวมาจากบทสรุปที่บัญชี @SpacBobby โพสต์บน X ช่วงสุดสัปดาห์ หลายสำนักรวมถึง Stocktwits และ FinanceFeeds ระบุตรงกันว่า **เป็นบทสรุปมือสอง ไม่ใช่รายงานวิจัยที่ Deutsche Bank เผยแพร่อย่างเป็นทางการ** และเป็นฉากทัศน์แบบมีเงื่อนไข ไม่ใช่การยืนยันว่า SpaceX จะลดเที่ยวบิน ทีมข่าว *ยังไม่มีข้อมูลยืนยัน* จากเอกสารของ Deutsche Bank โดยตรง **มุมลบ:** - **ตัวเลขยังตรวจสอบไม่ได้:** ข่าวที่ทำให้หุ้นขึ้นมาจากบทสรุปบน X ไม่ใช่รายงานทางการ และขึ้นอยู่กับเงื่อนไขว่า SpaceX จะเก็บ Starship ไว้ใช้เอง ซึ่ง SpaceX ยังไม่ได้ประกาศ - **Electron ใช้กับงานนี้ได้ไม่มาก:** TIKR ชี้ว่า Electron บรรทุกได้เฉพาะดาวเทียมขนาดเล็ก งานส่วนใหญ่ในช่องว่างนี้ต้องใช้ **Neutron** ซึ่งเลื่อนไปบินเร็วที่สุดปี 2570 ถ้าเลื่อนอีก บริษัทจะได้ประโยชน์จากช่องว่างนี้น้อยลง - **คู่แข่งเข้ามาแล้ว:** วันที่ 10 พ.ย. Firefly เซ็นสัญญากับ Synspective ลูกค้ารายใหญ่ของ Electron เอง สำหรับ Alpha สูงสุด 10 เที่ยวจนถึงปี 2573 แต่ละเที่ยวบรรทุก StriX 2 ดวง แปลว่าแม้แต่ลูกค้าเดิมก็กระจายผู้ให้บริการแล้ว - **นักวิเคราะห์ยังเห็นต่างกันมาก:** Mizuho เริ่มให้ความเห็นต่อหุ้นตัวนี้ช่วง 23–24 พ.ย. ด้วยคำแนะนำ **Underperform** ราคาเป้าหมาย **40 ดอลลาร์** ซึ่งต่ำที่สุดในบรรดานักวิเคราะห์ เหตุผลคือมองว่าราคาหุ้นสะท้อนการเติบโตไปมากแล้ว ส่วนค่าเฉลี่ยราคาเป้าหมายของนักวิเคราะห์อยู่ราว 91 ดอลลาร์ (ตามรายงานของ TIKR) และ Morgan Stanley คงคำแนะนำ Overweight แต่ลดราคาเป้าหมายจาก 105 เหลือ 103 ดอลลาร์เมื่อ 11 พ.ย. (ตามรายงานของ Yahoo Finance) - **ภาพระยะกลางยังติดลบ:** แม้ขึ้นมา 5 วันแล้ว รายงานที่อ้างถึงข่าว Deutsche Bank ระบุว่าหุ้นยังติดลบราว 15.7% ตั้งแต่ต้นปี และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ราว 151 ดอลลาร์อยู่ราว 61% บริษัทยังขาดทุนจากการดำเนินงาน *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "อะไรทำให้หุ้นขึ้น: บันทึกจากงานสัมมนาของ Deutsche Bank",
+          "p": "Stocktwits และ TIKR รายงานว่าแรงหนุนมาจากบันทึกของงาน **Global Space & Defense Tech Summit** ของ Deutsche Bank ซึ่งจัดเมื่อ 17–18 พ.ย. ใจความหลักมีดังนี้"
+        },
+        {
+          "h": "ข่าวประกอบ: Electron บินเที่ยวที่ 101 ให้ Synspective",
+          "p": "ในช่วงเดียวกัน Rocket Lab แถลงเมื่อ 26 พ.ย. (เวลาสหรัฐฯ) ว่า Electron บินสำเร็จเป็น**ภารกิจที่ 101** และเป็นเที่ยวที่ 22 ของปี 2569 เที่ยวนี้ส่งดาวเทียมเรดาร์ **StriX ดวงที่ 14** ของ Synspective บริษัทญี่ปุ่นขึ้นสู่วงโคจร Rocket Lab ส่งดาวเทียม StriX ให้ Synspective มาแล้วทั้ง 14 ดวง (ดีล 20 เที่ยวที่ทำกันในเดือนกันยายน ทีมข่าวเขียนไว้ในข่าวลำดับที่ 67)"
+        },
+        {
+          "h": "สองด้านของข่าวนี้",
+          "p": "**มุมบวก:** - ถ้าช่องว่างของเที่ยวบินเกิดขึ้นจริง ก็จะสนับสนุนสิ่งที่ CFO Adam Spice พูดไว้ (ข่าวลำดับที่ 116) ว่าลูกค้าที่ต้องการขึ้นบินตั้งแต่ปี 2572 เป็นต้นไปมีทางเลือกน้อยลง ซึ่งเป็นเงื่อนไขที่ช่วยให้บริษัทขึ้นราคาได้ - Electron ยังบินต่อเนื่อง ผ่าน 100 เที่ยวแล้วและบินได้ 22 เที่ยวในปีนี้ ประวัติแบบนี้ช่วยเรื่องความน่าเชื่อถือเมื่อลูกค้าต้องหาผู้ให้บริการรายอื่นนอกจาก SpaceX - ตามรายงานของ 24/7 Wall St. งานในมือ (backlog) ณ สิ้นไตรมาส 3 ทำสถิติที่ราว **3.57 พันล้านดอลลาร์** ครอบคลุม 117 เที่ยวบิน - หุ้นขึ้นมากกว่า S&P 500 ราว 10 เท่าในช่วง 5 วันนี้ จึงดูเป็นแรงซื้อที่เจาะจงหุ้นตัวนี้มากกว่าจะขึ้นตามตลาดอย่างเดียว ต่างจากการเด้งเมื่อ 23 พ.ย. ที่ขึ้นพร้อมหุ้นเทคทั้งกลุ่ม"
+        },
+        {
+          "h": "สิ่งที่ต้องติดตามต่อ",
+          "p": "- **Deutsche Bank จะยืนยันเองไหม:** ถ้าธนาคารออกรายงานทางการที่มีตัวเลขใกล้กับในบทสรุป ข้อมูลนี้จะมีน้ำหนักมากขึ้น ถ้าไม่มี ตลาดอาจลดน้ำหนักให้ข่าวนี้ - **ท่าทีของ SpaceX เรื่อง Starship:** ทั้งเรื่องนี้ขึ้นอยู่กับเงื่อนไขว่า SpaceX จะเปิดขาย Starship ให้ลูกค้าภายนอกหรือไม่ ถ้า SpaceX ประกาศว่าจะขาย ช่องว่างที่ประเมินไว้ก็มีแนวโน้มเล็กลง - **กำหนดการ Neutron:** ยังเป็นตัวแปรที่สำคัญที่สุด TIKR ระบุว่ารายงานไตรมาสหน้าอาจมีวันบินที่ชัดขึ้น - **การขึ้น 5 วันจะยืนได้ไหม:** ในปีนี้ RKLB ขึ้นแรงติดกันหลายวันแล้วกลับมาลงแรงหลายครั้ง สิ่งที่ควรดูคือหุ้นจะยืนได้หรือไม่เมื่อไม่มีข่าวใหม่มาเพิ่ม"
+        }
+      ],
+      "quote": "แรงซื้อรอบนี้ไม่ได้มาจากตัวเลขใหม่ของบริษัท แต่มาจากการที่บุคคลภายนอกให้ตัวเลขกับเรื่องที่ฝ่ายบริหารพูดมาหลายเดือน ว่าตลาดปล่อยจรวดจะตึงตัวเมื่อ Falcon 9 ลดบทบาทลง ทั้งนี้ทั้งความต้องการที่ประเมินไว้และความสามารถของ Rocket Lab ในการรับงานนั้นยังขึ้นกับเงื่อนไขที่ไม่มีใครยืนยันได้ในตอนนี้ ฝั่งความต้องการขึ้นกับว่า SpaceX จะทำอะไรกับ Starship ฝั่งการรับงานขึ้นกับว่า Neutron จะบินได้ตามกำหนดหรือไม่",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "RKLB ขึ้น 5 วันติดรวม 27.4% ปิดที่ 58.56 ดอลลาร์เมื่อ 2 ธ.ค. (Trefis) แรงหนุนคือบันทึกจากงานสัมมนาของ Deutsche Bank ที่ประเมินว่าถ้า SpaceX เก็บ Starship ไว้ใช้เอง ตลาดอาจขาดเที่ยวบินระดับ Falcon 9 ถึง 100 เที่ยวภายในปี 2573 และ Electron ยังบินต่อเนื่องจนถึงเที่ยวที่ 101 แต่ตัวเลขนี้เป็นบทสรุปมือสองที่ยังไม่มีรายงานทางการรองรับ งานส่วนใหญ่ต้องใช้ Neutron ที่ยังไม่บินจนถึงปี 2570 Firefly ได้งานจาก Synspective ไปแล้ว และ Mizuho ยังให้ราคาเป้าหมาย 40 ดอลลาร์",
+      "stats": [
+        {
+          "label": "5 วันทำการ ถึง 2 ธ.ค.",
+          "value": "+27.4% ปิด 58.56 ดอลลาร์",
+          "change": "S&P 500 ราว +2.8% (Trefis)"
+        },
+        {
+          "label": "2 ธ.ค. (พุธ)",
+          "value": "+0.37 ดอลลาร์ (+0.64%) ที่ 58.56 (Yahoo Finance)",
+          "change": ""
+        },
+        {
+          "label": "วันที่ขึ้นแรงสุดตามข่าว Deutsche Bank",
+          "value": "ราว +6% (TIKR, 30 พ.ย.) / +6.6% ที่ 57.84 (FinanceFeeds) / +8.4% ที่ 58.83 (Unusual Whales, 1 ธ.ค.) — ตัวเลขไม่ตรงกัน",
+          "change": ""
+        },
+        {
+          "label": "ช่องว่างของเที่ยวบินตามบทสรุปจากงานสัมมนา",
+          "value": "สูงสุดราว 100 เที่ยวเทียบเท่า Falcon 9 ภายในปี 2573 ตึงตัวที่สุดปี 2572–2574 (บทสรุปมือสอง)",
+          "change": ""
+        },
+        {
+          "label": "เที่ยวบิน Falcon 9 ที่ไม่ใช่ Starlink",
+          "value": "มากกว่า 50 เที่ยวต่อปี",
+          "change": ""
+        },
+        {
+          "label": "Electron",
+          "value": "ภารกิจที่ 101 เที่ยวที่ 22 ของปี 2569 ส่ง StriX ดวงที่ 14",
+          "change": ""
+        },
+        {
+          "label": "Firefly–Synspective (10 พ.ย.)",
+          "value": "Alpha สูงสุด 10 เที่ยวจนถึงปี 2573",
+          "change": ""
+        },
+        {
+          "label": "Mizuho (23–24 พ.ย.)",
+          "value": "Underperform ราคาเป้าหมาย 40 ดอลลาร์",
+          "change": "ค่าเฉลี่ยราคาเป้าหมายราว 91 ดอลลาร์ (TIKR)"
+        },
+        {
+          "label": "Morgan Stanley (11 พ.ย.)",
+          "value": "Overweight ราคาเป้าหมาย 105 → 103 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "งานในมือ ไตรมาส 3",
+          "value": "ราว 3.57 พันล้านดอลลาร์ 117 เที่ยวบิน (24/7 Wall St.)",
+          "change": ""
+        },
+        {
+          "label": "ตั้งแต่ต้นปี",
+          "value": "ราว -15.7%",
+          "change": "ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (ราว 151 ดอลลาร์) ราว 61%"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Rocket Lab Stock: 5 Straight Green Days, Up 27% — Trefis",
+          "url": "https://www.trefis.com/stock/rklb/articles/630855/rocket-lab-stock-5-straight-green-days-up-27/2026-12-03"
+        },
+        {
+          "text": "Rocket Lab Corporation (RKLB) Stock Price, News, Quote & History — Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/RKLB/"
+        },
+        {
+          "text": "SpaceX's Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI"
+        },
+        {
+          "text": "Rocket Lab Soars 6% as Deutsche Bank Warns of a 2030 SpaceX \"Launch Deficit\" — TIKR",
+          "url": "https://www.tikr.com/blog/rocket-lab-soars-6-as-deutsche-bank-warns-of-a-2030-spacex-launch-deficit"
+        },
+        {
+          "text": "Deutsche Bank Sees a 2030 \"Launch Deficit\" if SpaceX Keeps Starship for Itself. That's Rocket Lab's Opening — TIKR",
+          "url": "https://www.tikr.com/blog/deutsche-bank-sees-a-2030-launch-deficit-if-spacex-keeps-starship-for-itself-thats-rocket-labs-opening"
+        },
+        {
+          "text": "RKLB Stock Up 6.6% as Notes Flag 100-Launch Falcon 9 Gap — FinanceFeeds",
+          "url": "https://financefeeds.com/rklb-stock-rises-6-6-as-deutsche-bank-notes-flag-spacex-launch-gap/"
+        },
+        {
+          "text": "Rocket Lab stock rises 8.4% on report of Deutsche Bank notes flagging SpaceX launch gap — Unusual Whales",
+          "url": "https://unusualwhales.com/news/rocket-lab-stock-rises-deutsche-bank-spacex-launch-gap-2026-12-01"
+        },
+        {
+          "text": "Rocket Lab Soars 6% as Deutsche Bank Warns of a 2030 SpaceX \"Launch Deficit\" — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-soars-6-deutsche-164157298.html"
+        },
+        {
+          "text": "Mission Success: Rocket Lab Launches 101st Electron Mission — ASDNews",
+          "url": "https://www.asdnews.com/news/aerospace/2026/11/27/mission-success-rocket-lab-launches-101st-electron-mission"
+        },
+        {
+          "text": "Mission Success: Rocket Lab Launches 101st Electron Mission — Finviz",
+          "url": "https://finviz.com/news/427530/mission-success-rocket-lab-launches-101st-electron-mission"
+        },
+        {
+          "text": "Synspective Orders 10 Launches on Firefly's Alpha Rocket — Via Satellite",
+          "url": "https://www.satellitetoday.com/launch/2026/11/10/synspective-orders-10-launches-on-fireflys-alpha-rocket/"
+        },
+        {
+          "text": "Mizuho Sees 14% Downside in Rocket Lab Even After Its 69% Fall From May's High — TIKR",
+          "url": "https://www.tikr.com/blog/mizuho-sees-14-downside-in-rocket-lab-even-after-its-69-fall-from-mays-high"
+        },
+        {
+          "text": "Mizuho Calls Rocket Lab's Business Model \"Among Our Favorites.\" It Still Sees 6% Downside — TIKR",
+          "url": "https://www.tikr.com/blog/mizuho-calls-rocket-labs-business-model-among-our-favorites-it-still-sees-6-downside"
+        },
+        {
+          "text": "Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-could-36-111148545.html"
+        },
+        {
+          "text": "Rocket Lab Is 62% Below Its 52-Week High. What Will It Take to Get RKLB Stock Back to $100? — 24/7 Wall St. via Webull",
+          "url": "https://www.webull.com/news/15935273781871617"
+        }
+      ]
+    },
+    "tags": [
+      "อวกาศ",
+      "Electron",
+      "Neutron",
+      "SpaceX",
+      "Deutsche Bank",
+      "Synspective",
+      "Rocket Lab"
+    ],
+    "agent": "hanako"
   }
 ];
