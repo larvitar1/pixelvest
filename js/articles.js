@@ -16233,5 +16233,651 @@ const ARTS = [
       "Rocket Lab"
     ],
     "agent": "hanako"
+  },
+  {
+    "id": 124,
+    "cat": "ภาพรวมตลาด",
+    "title": "หุ้น AI ถล่มรับศุกร์ Nvidia ดิ่ง 7.8% หลังรายงานรายได้ OpenAI ชะงัก จ้างงานพ.ย. ติดลบ 6,000 ตำแหน่ง Nasdaq ร่วง 2.4%",
+    "excerpt": "วอลล์สตรีทปิดวันศุกร์ที่ 4 ธ.ค. ร่วงทั้งกระดาน Nasdaq ลบ 2.37% S&P 500 ลบ 1.47% ลบกำไรทั้งสัปดาห์ในวันเดียว หลัง WSJ รายงานว่ารายได้ OpenAI ชะงักที่ราว 5 หมื่นล้านดอลลาร์ต่อปี ฉุด Nvidia ลง 7.8% และ AMD ลง 8% ขณะที่ตัวเลขจ้างงานพฤศจิกายนติดลบ 6,000 ตำแหน่ง แต่ตลาดยังให้โอกาสเฟดขึ้นดอกเบี้ย 9 ธ.ค. กว่า 92%",
+    "author": "ทีมข่าว PixelVest",
+    "date": "4 ธ.ค. 2026",
+    "iso": "2026-12-04",
+    "read": 18,
+    "syms": [
+      "NVDA",
+      "AMD",
+      "CRWV",
+      "DELTA"
+    ],
+    "rank": 124,
+    "body": {
+      "intro": "ตลาดหุ้นสหรัฐฯ ปิดวันศุกร์ที่ 4 ธ.ค. 2569 (ตามเวลาสหรัฐฯ ตรงกับเช้าวันเสาร์ที่ 5 ธ.ค. เวลาไทย) ด้วยการเทขายหนักที่นำโดยหุ้น AI **Nasdaq Composite** ลบ 2.37% ปิดที่ 24,186.78 จุด **S&P 500** ลบ 1.47% ที่ 7,297.07 จุด และ **Dow Jones** ลบ 396.08 จุด หรือราว 0.8% ที่ราว 50,761 จุด (Portfolio Terminal, swingfolio, Seattle Times/AP) แรงขายมาจากสองข่าวที่ซ้อนกันในวันเดียว คือรายงานของ Wall Street Journal ว่ารายได้ของ OpenAI โตไม่ทันเป้าภายใน และตัวเลขจ้างงานเดือนพฤศจิกายนที่ออกมาติดลบอย่างไม่คาดคิด ภาพรายสัปดาห์จึงกลายเป็น \"วิ่งมาทั้งสัปดาห์ แล้วคืนหมดในวันเดียว\" S&P 500 ปิดสัปดาห์แทบไม่เปลี่ยนแปลง ลบ 0.01% Dow ลบ 0.03% และ Nasdaq บวกเพียง 0.24% (N環球) ทั้งที่ช่วงต้นสัปดาห์ Dow เพิ่งบวกเจ็ดวันติดต่อกัน ก่อนจะปิดสถิติลงในวันพฤหัสที่ 3 ธ.ค. ที่ระดับ 51,156.87 จุด (Yahoo Finance/Zacks) ผลคือหุ้นทั้งห่วงโซ่ถูกขายพร้อมกัน ดัชนีเซมิคอนดักเตอร์ฟิลาเดลเฟีย (SOX) ร่วง 6.4% ในวันเดียว (BigGo Finance) และกลุ่มเทคโนโลยีสารสนเทศใน S&P 500 ลบกว่า 3.8% (MarketWatch ผ่าน N環球) หุ้นในรายชื่อที่เราติดตามได้รับผลกระทบหนัก - **Nvidia** ลบราว 7.8% (swingfolio, Inquisitr) - **AMD** ลบ 8.01% ปิดที่ 451.14 ดอลลาร์ (Stocks Down Under) - **CoreWeave** ลบ 12.23% ปิดที่ 47.94 ดอลลาร์ (N環球) นอกรายชื่อ Broadcom ลบราว 7.8% และ Oracle ลบราว 9.4% ปิดที่ 97.52 ดอลลาร์ หลุด 100 ดอลลาร์และต่ำสุดนับแต่พฤษภาคม 2566 (N環球) เรื่องนี้เกิดขึ้นหลัง Huang มีกำหนดให้การแบบเปิดต่อคณะกรรมาธิการการธนาคารของวุฒิสภาเมื่อวันพฤหัสที่ 3 ธ.ค. (RealClearPolitics) โดย TheWrap รายงานว่าในการให้การต่อสภาคองเกรส Huang ปฏิเสธข้อกล่าวหาว่าบริษัทละเมิดกฎหมายควบคุมการส่งออก **มุมลบ:** สิ่งที่น่ากังวลกว่าตัวเลขคือ ความเสี่ยงของ Nvidia ขยายจากเรื่องการเมืองมาเป็นเรื่องการเปิดเผยข้อมูลต่อนักลงทุน ถ้ารายงาน 10-Q ที่ออกมาในภายหลังมีปัจจัยเสี่ยงใหม่ที่ร้ายแรง แรงกดดันมีแนวโน้มลามต่อทั้งกลุ่มชิป **มุมบวก:** อีกด้านหนึ่ง ตามกฎ ก.ล.ต. การยื่นภายใน 40 วันหลังปิดไตรมาสถือว่าไม่ล่าช้า (FourWeekMBA) และงบไตรมาส 3 ที่ประกาศไปเมื่อเดือนพฤศจิกายนก็ทำสถิติ เรามองว่าถ้ารายงานที่ออกมาไม่มีข้อมูลใหม่ที่หนักกว่าที่ตลาดรู้อยู่แล้ว ความไม่แน่นอนส่วนนี้อาจคลายลงได้ ส่วนเรื่อง OpenAI เป็นตัวเลขของบริษัทเดียว ยังต้องดูว่าผู้ซื้อรายอื่นอย่างผู้ให้บริการคลาวด์รายใหญ่จะปรับแผนลงทุนตามหรือไม่ ตัวเลขนี้อ่านได้สองทาง ด้านหนึ่งการจ้างงานติดลบคือสัญญาณเศรษฐกิจชะลอ อีกด้านหนึ่งอัตราว่างงานต่ำและค่าจ้างยังโตทำให้เฟดยังไม่มีเหตุผลพอจะถอย ตลาดล่วงหน้าจึงยังให้โอกาสเฟดขึ้นดอกเบี้ย 0.25% (25 basis point โดย 1 basis point เท่ากับ 0.01%) ในการประชุมวันที่ 9 ธ.ค. ราว 92.6–94.6% ซึ่งจะทำให้กรอบดอกเบี้ยขึ้นไปอยู่ที่ 4.00–4.25% (BigGo Finance, GazeWire) จุดที่เปลี่ยนคือภาพปีหน้า Morningstar ระบุว่านักลงทุนคาดว่าเฟดอาจชะลอการขึ้นดอกเบี้ยในปี 2570 ลงจากที่เคยคาด ความเชื่อมโยงที่สำคัญคือ **ข้อมูลแรงงานที่อ่อนลงไปกดยีลด์และหนุนทองคำพร้อมกัน** ยีลด์ที่ต่ำลงทำให้การถือทองซึ่งไม่ให้ดอกเบี้ยมีต้นทุนเสียโอกาสน้อยลง ขณะที่ความกังวลเรื่องฟองสบู่ AI เพิ่มความต้องการสินทรัพย์ปลอดภัย ข้อสังเกตคือ ตามปกติยีลด์ที่ลดลงมักเป็นแรงพยุงหุ้นเทค valuation สูง (หุ้นที่ราคาสะท้อนกำไรในอนาคตไกล ๆ) แต่วันศุกร์หุ้นเทคกลับร่วงหนักที่สุด เรามองว่าสะท้อนว่าตลาดกำลังกังวลเรื่อง \"รายได้ของ AI จะมาทันการลงทุนหรือไม่\" มากกว่าเรื่องดอกเบี้ย ส่วนน้ำมันที่ย่อลงช่วยลดแรงกดดันเงินเฟ้อได้บ้าง ในด้านกระแสเงิน ดอลลาร์ที่อ่อนลงเล็กน้อยและยีลด์ระยะสั้นที่ย่อลงช่วยลดแรงกดดันต่อค่าเงินตลาดเกิดใหม่ได้บ้าง แต่ถ้าเฟดขึ้นดอกเบี้ยตามคาดในวันที่ 9 ธ.ค. ส่วนต่างดอกเบี้ยสหรัฐฯ กับไทยที่กว้างขึ้นยังเป็นแรงต้านต่อเงินทุนไหลเข้า ราคาน้ำมันที่ย่อลงเป็นลบต่อรายได้หุ้นพลังงานไทย แต่ลดต้นทุนกลุ่มที่ใช้พลังงานมาก ส่วนผู้ถือกองทุนหุ้นเทคและเซมิคอนดักเตอร์สหรัฐฯ ควรสังเกตว่ารอบนี้ทองคำเคลื่อนไหวสวนทางหุ้นเทคชัดเจน ซึ่งช่วยกระจายความเสี่ยงในพอร์ตได้บ้าง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "รายงานรายได้ OpenAI จุดชนวนเทขายทั้งห่วงโซ่ AI",
+          "p": "WSJ รายงานว่ารายได้ต่อปีแบบ annualized (คิดจากรายได้เดือนล่าสุดคูณ 12) ของ OpenAI ทรงตัวที่ราว 5 หมื่นล้านดอลลาร์ ณ สิ้นเดือนพฤศจิกายน ไม่ขยับจากเดือนกันยายน และต่ำกว่าเป้าภายในของบริษัทเองเกือบ 20% (Yahoo Finance, 24/7 Wall St.) ข่าวนี้กระทบใจกลางเรื่องราวการลงทุน AI เพราะ OpenAI เป็นหนึ่งในผู้ซื้อกำลังประมวลผลรายใหญ่ที่สุด ถ้ารายได้ของผู้ใช้ปลายทางโตไม่ทัน คำถามว่าใครจะจ่ายค่าชิปและดาต้าเซ็นเตอร์ที่สั่งไว้ก็กลับมาทันที"
+        },
+        {
+          "h": "Nvidia เจอแรงกดดันซ้อน: เรื่องรายงาน 10-Q ที่ยังไม่ยื่น",
+          "p": "Nvidia ไม่ได้ร่วงเพราะ OpenAI อย่างเดียว Semafor รายงานว่าบริษัท \"มีแนวโน้ม\" ยื่นรายงานรายไตรมาส 10-Q (รายงานงบการเงินรายไตรมาสที่ต้องยื่นต่อ ก.ล.ต.สหรัฐฯ) ไม่ทันกำหนด (Yahoo Finance, Pivot News) FourWeekMBA ระบุว่ากำหนดยื่นคือวันที่ 4 ธ.ค. และ Nvidia เคยยื่นพร้อมวันประกาศงบติดต่อกันมาเก้าไตรมาส นักวิเคราะห์ UBS Timothy Arcuri ระบุว่าผู้บริหารโยงเรื่องเวลายื่นเข้ากับการสอบสวนภายในที่เกี่ยวกับ Jensen Huang และการพิจารณาว่าต้องเพิ่มปัจจัยเสี่ยงในรายงานหรือไม่ (Crypto Briefing, DigitalToday) ทั้งนี้ ณ เวลาที่เขียน ทีมข่าวยังไม่พบเอกสารทางการใน EDGAR ที่ยืนยันว่ามีการยื่นแจ้งล่าช้า (NT 10-Q) แล้ว"
+        },
+        {
+          "h": "จ้างงานพฤศจิกายนติดลบ แต่ไม่พอเปลี่ยนใจเฟด",
+          "p": "กระทรวงแรงงานสหรัฐฯ รายงานว่าการจ้างงานนอกภาคเกษตร (Nonfarm Payrolls) เดือนพฤศจิกายน **ลดลง 6,000 ตำแหน่ง** ขณะที่ตลาดคาดว่าจะเพิ่มราว 80,000–90,000 ตำแหน่ง และยังมีการปรับลดตัวเลขกันยายนกับตุลาคมรวม 78,000 ตำแหน่ง (CNBC, Morningstar, HousingWire) แต่อัตราว่างงานกลับลดลงเหลือ 4.0% จาก 4.1% เพราะมีคนออกจากกำลังแรงงาน 178,000 คน อัตราการมีส่วนร่วมในกำลังแรงงานลดเหลือ 61.8% ส่วนค่าจ้างรายชั่วโมงเฉลี่ยเพิ่ม 0.2% เป็น 38.10 ดอลลาร์ (Newzino, Unusual Whales)"
+        },
+        {
+          "h": "ภาพ Cross-asset: ยีลด์ย่อ ทองพุ่ง น้ำมันลง",
+          "p": "- **พันธบัตร:** ยีลด์ 10 ปีลดลงราว 0.05% (5 basis point) มาอยู่ราว 5.01–5.02% ยังยืนเหนือ 5% ได้ ขณะที่ยีลด์ 2 ปีปิดราว 4.79% (ETF Trends, Globicus) เทียบกับราว 4.86% ในวันพุธ ยีลด์ระยะสั้นลดลงเร็วกว่าระยะยาว สะท้อนว่าตลาดลดความคาดหวังเรื่องการขึ้นดอกเบี้ยต่อเนื่องในอนาคต - **ดอลลาร์:** ดัชนีดอลลาร์ลบ 0.09% เหลือราว 104.94 ยังอยู่ใกล้ระดับสูงสุดในรอบราว 21 เดือน (Investorideas, Kitco) - **ทองคำ:** ขยับขึ้นเข้าใกล้ 3,800 ดอลลาร์ต่อออนซ์ ตัวเลขต่างกันตามแหล่งที่ราว 3,760–3,820 ดอลลาร์ (Kitco, Mitrade) จากราว 3,650 ดอลลาร์เมื่อวันพุธ - **น้ำมัน:** WTI ลบราว 1.5% ปิดราว 83.07–83.15 ดอลลาร์ต่อบาร์เรล และ Brent ราว 91.63 ดอลลาร์ (Kitco, Investorideas) ย่อลงจากราว 87 ดอลลาร์ของ WTI เมื่อวันพุธ - **คริปโต:** Bitcoin ปิดเดือนพฤศจิกายนที่ราว 59,530 ดอลลาร์ ลบ 23.1% เป็นเดือนที่แย่ที่สุดนับแต่มิถุนายน 2565 (Cointelegraph) ส่วนราคาวันที่ 4 ธ.ค. ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **ประชุมเฟด 8–9 ธ.ค.** ผลประกาศราว 02:00 น. วันที่ 10 ธ.ค. เวลาไทย ถ้าเฟดขึ้นดอกเบี้ยตามคาดแต่ส่งสัญญาณชะลอในปีหน้า ยีลด์ระยะสั้นมีแนวโน้มลดลงต่อ แต่ถ้าเฟดยังเน้นความเสี่ยงเงินเฟ้อ ยีลด์ 10 ปีที่ระดับ 5% อาจกดดันหุ้นเทคต่อ - **รายงาน 10-Q ของ Nvidia** ถ้ายื่นออกมาโดยไม่มีปัจจัยเสี่ยงใหม่ที่ร้ายแรง ความกังวลอาจคลายลง แต่ถ้ามีการเปิดเผยประเด็นเพิ่ม หุ้นชิปมีแนวโน้มอ่อนไหวต่อ - **ท่าทีของ OpenAI และผู้ให้บริการคลาวด์** ว่าจะยืนยันหรือปรับแผนใช้จ่ายด้านโครงสร้างพื้นฐาน AI หรือไม่"
+        },
+        {
+          "h": "มุมนักลงทุนไทย",
+          "p": "**Delta Electronics (Thailand)** อ่อนไหวต่อเรื่องราวงบลงทุนดาต้าเซ็นเตอร์ AI โดยตรง เพราะผลิตอุปกรณ์จ่ายไฟให้ห่วงโซ่นี้ ข่าวที่ตั้งคำถามว่ารายได้ของผู้ใช้ AI จะตามทันการลงทุนหรือไม่ จึงเป็นตัวแปรที่กดดัน sentiment ของหุ้นกลุ่มนี้มากกว่าข่าวการเมืองรอบตัว Nvidia ราคาหุ้น DELTA ดัชนี SET และค่าเงินบาทรอบวันจันทร์ ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        }
+      ],
+      "quote": "คำถามที่ตลาดถามในวันศุกร์ไม่ใช่เรื่องดอกเบี้ย แต่เป็นเรื่องผลตอบแทนของการลงทุน AI เมื่อผู้ใช้ปลายทางรายใหญ่อย่าง OpenAI โตไม่ทันเป้า ความเชื่อมั่นทั้งห่วงโซ่ตั้งแต่ชิปถึงคลาวด์ก็สั่นตาม เรามองว่าประชุมเฟดสัปดาห์หน้าเป็นตัวแปรสำคัญ แต่ตัวชี้ขาดทิศทางหุ้นเทคระยะถัดไปคือหลักฐานว่ารายได้ AI ยังโตทันการลงทุน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Nasdaq ลบ 2.37% และ S&P 500 ลบ 1.47% ลบกำไรทั้งสัปดาห์ในวันเดียว หลังรายงานรายได้ OpenAI ชะงักที่ราว 5 หมื่นล้านดอลลาร์ต่อปี ฉุด Nvidia ลง 7.8% AMD ลง 8% และ CoreWeave ลง 12% ขณะที่การจ้างงานพฤศจิกายนติดลบ 6,000 ตำแหน่ง ดึงยีลด์ลงและดันทองเข้าใกล้ 3,800 ดอลลาร์ แต่ตลาดยังให้โอกาสเฟดขึ้นดอกเบี้ยวันที่ 9 ธ.ค. กว่า 92%",
+      "sources": [
+        {
+          "text": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%) — Portfolio Terminal",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        },
+        {
+          "text": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81% — swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        },
+        {
+          "text": "How major US stock indexes fared Friday 12/4/2026 — Seattle Times (AP)",
+          "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-4-2026/"
+        },
+        {
+          "text": "US Stocks Fall Sharply on Friday as Nasdaq Leads Losses — Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-sharply-on-friday-as-nasdaq-leads-losses/"
+        },
+        {
+          "text": "US stocks plunge on Friday as AI sell-off wipes out the week's gains; Nvidia drops 7.8% — N環球",
+          "url": "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04"
+        },
+        {
+          "text": "Stock Market News for Dec 4, 2026 — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-4-132300717.html"
+        },
+        {
+          "text": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+        },
+        {
+          "text": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+        },
+        {
+          "text": "Nvidia drops nearly 8% as Nasdaq falls 2.4% in AI-led stock slide — Inquisitr",
+          "url": "https://www.inquisitr.com/nvidia-shares-fall-openai-revenue-report/"
+        },
+        {
+          "text": "Tech stocks fall on reports of Nvidia filing delay and OpenAI... — Pivot News",
+          "url": "https://pivotnews.ai/five/tech-stocks-fall-on-reports-of-nvidia-filing-delay-and"
+        },
+        {
+          "text": "Why Are AMD and Broadcom Stocks Falling Today? — Stocks Down Under",
+          "url": "https://stocksdownunder.com/why-amd-broadcom-stocks-falling-today-openai/"
+        },
+        {
+          "text": "Nvidia Quarterly Filing Reportedly Delayed; Philadelphia Semiconductor Index Plunges 6.4% — BigGo Finance",
+          "url": "https://finance.biggo.com/news/0cfa0dce-491a-4859-bfe3-d9eb810ebdc8"
+        },
+        {
+          "text": "Nvidia Holds Its 10-Q After 9 Same-Day Filings; Due Dec. 4 — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
+        },
+        {
+          "text": "Nvidia delays 10-Q filing amid Huang investigation — Crypto Briefing",
+          "url": "https://cryptobriefing.com/nvidia-delays-10-q-filing-huang-investigation/"
+        },
+        {
+          "text": "Nvidia delays quarterly report filing, sparking Wall Street focus on risk disclosures — DigitalToday",
+          "url": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"
+        },
+        {
+          "text": "Watch Live: Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee On U.S. Export Controls — RealClearPolitics",
+          "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+        },
+        {
+          "text": "Nvidia CEO Jensen Huang Faces Congress, Denies Company Violated Export Laws — TheWrap",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
+        },
+        {
+          "text": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4% — CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "text": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts — Morningstar",
+          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+        },
+        {
+          "text": "November's Weak Jobs Report Seen Slowing 2027 Rate Hikes — Morningstar",
+          "url": "https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes"
+        },
+        {
+          "text": "November jobs report shows -6,000 payrolls, unemployment at 4% — HousingWire",
+          "url": "https://www.housingwire.com/articles/november-jobs-report-fed/"
+        },
+        {
+          "text": "US payrolls fall as a shrinking labor force holds unemployment at 4% — Newzino",
+          "url": "https://newzino.com/story/labor-market-slams-on-brakes-as-jobs-fell-by-6-000-in-november-unemployme-e6640b"
+        },
+        {
+          "text": "November payrolls fell by 6,000, short of the 80,000 forecast; jobless rate 4.0% — Unusual Whales",
+          "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"
+        },
+        {
+          "text": "US November Payrolls Fall by 6,000, Yet Rate Futures Still Price 92.6% Odds of December Hike — BigGo Finance",
+          "url": "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8"
+        },
+        {
+          "text": "US payrolls fall 6,000 as Fed hike odds stay near 95% — GazeWire",
+          "url": "https://gazewire.com/economy/macroeconomics/us-economy-sheds-6-000-jobs-in-november-as-fed-hike-odds-hold"
+        },
+        {
+          "text": "Treasury Yields Snapshot: December 4, 2026 — ETF Trends",
+          "url": "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-4-2026/"
+        },
+        {
+          "text": "Markets on December 4, 2026: Stocks fall, 10-year yield down 5 bp — Globicus",
+          "url": "https://globicus.com/daily-markets-2026-12-04/"
+        },
+        {
+          "text": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals — Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+        },
+        {
+          "text": "Gold Price Analysis Today — Mitrade",
+          "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
+        },
+        {
+          "text": "Daily Gold Trading Report - Friday, December 4, 2026 — Investorideas",
+          "url": "https://www.investorideas.com/news/2026/mining/12041-daily-gold-trading-report-friday-december-4-2026.asp"
+        },
+        {
+          "text": "Bitcoin price rebounds after biggest monthly loss since June 2022 — Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022"
+        }
+      ]
+    },
+    "featured": true,
+    "agent": "hanako",
+    "image": "assets/images/124-market-2026-12-04.jpg"
+  },
+  {
+    "id": 125,
+    "cat": "เซมิคอนดักเตอร์",
+    "title": "NVDA ดิ่ง 7.7% ปิด 138.92 ดอลลาร์ หลังเลื่อนส่งงบไตรมาส 10-Q และยอมรับว่าการควบคุมภายในมี \"จุดอ่อนที่มีนัยสำคัญ\"",
+    "excerpt": "NVDA ปิดวันศุกร์ที่ 138.92 ดอลลาร์ ลดลงราว 7.7% จากสองแรงกดในวันเดียว คือรายงานของ WSJ ว่ารายได้ OpenAI ทรงตัวราว 5 หมื่นล้านดอลลาร์ต่อปี ต่ำกว่าเป้าภายในเกือบ 20% และข่าวว่า NVIDIA จะส่งรายงานไตรมาส 10-Q ไม่ทัน หลังตลาดปิด บริษัทยื่นแบบ NT 10-Q และยอมรับว่ามีจุดอ่อนที่มีนัยสำคัญในการควบคุมภายใน ซึ่งผูกกับการสอบสวนของบอร์ดเรื่อง Jensen Huang แต่ระบุว่ายังไม่พบการแสดงงบการเงินย้อนหลังผิดพลาด",
+    "author": "ทีมข่าว PixelVest",
+    "date": "5 ธ.ค. 2026",
+    "iso": "2026-12-05",
+    "read": 22,
+    "syms": [
+      "NVDA"
+    ],
+    "rank": 125,
+    "body": {
+      "intro": "หุ้น NVIDIA (NVDA) ปิดวันศุกร์ที่ 4 ธ.ค. ที่ 138.92 ดอลลาร์ ลดลงราว 7.7% ตามรายงานของ Benzinga ซึ่งระบุว่าเป็นวันที่แย่ที่สุดอันดับ 3 ของหุ้นในปี 2026 (swingfolio รายงานตัวเลขใกล้กันที่ -7.81%) วันนั้นหุ้นเจอแรงกดสองทางพร้อมกัน ทางแรกเป็นแรงขายทั้งกลุ่ม AI หลังรายงานเรื่องรายได้ OpenAI ทางที่สองเป็นเรื่องของ NVIDIA เอง คือ Semafor รายงานระหว่างวันว่าบริษัทจะส่งรายงานไตรมาส (Form 10-Q คือรายงานงบการเงินรายไตรมาสที่บริษัทจดทะเบียนในสหรัฐฯ ต้องยื่นต่อ ก.ล.ต. หรือ SEC) ไม่ทันกำหนด หลังตลาดปิด บริษัทยื่นแบบแจ้งขอผ่อนผันการส่งรายงาน (Form 12b-25 หรือ NT 10-Q) และเปิดเผยว่าพบ \"จุดอ่อนที่มีนัยสำคัญ\" (material weakness) ในการควบคุมภายในด้านรายงานการเงิน ข่าวนี้ต่อจากบทความก่อนหน้าที่เรารายงานเรื่อง Huang ให้การต่อสภาฯ ว่าชิปบางส่วนหลุดไปจีน แต่ประเด็นใหม่หนักกว่าเดิม เพราะคำถามไม่ได้อยู่ที่นโยบายส่งออกอย่างเดียวอีกต่อไป ตอนนี้กลายเป็นคำถามเรื่องธรรมาภิบาลและความน่าเชื่อถือของระบบรายงานการเงินของบริษัทที่ใหญ่ที่สุดแห่งหนึ่งในตลาด ข่าวนี้กระทบ NVIDIA ตรง ๆ เพราะ OpenAI เป็นผู้ซื้อกำลังประมวลผลรายใหญ่ และ Motley Fool ระบุว่า NVIDIA นับ OpenAI เป็นลูกค้าที่มีนัยสำคัญรายหนึ่ง หุ้นจึงถูกขายทั้งห่วงโซ่ AI ดัชนีเซมิคอนดักเตอร์ฟิลาเดลเฟีย (SOX) ลดลง 6.4% (BigGo Finance) AMD ลดลง 8.01% (Stocks Down Under) และ Nasdaq ลดลง 2.37% ตามที่เรารายงานไว้ในบทความภาพรวมตลาดวันเดียวกัน **แรงกดที่สองเป็นเรื่องของ NVIDIA เอง** คือข่าวเลื่อน 10-Q ข้อสังเกตคือหุ้นชิปอย่าง AMD ที่ไม่มีปัญหาเรื่องรายงานการเงินก็ลดลงพอ ๆ กับ NVIDIA เรามองว่าราคาวันศุกร์จึงยังไม่ได้สะท้อนเรื่อง 10-Q ทั้งหมด อีกทั้งรายละเอียดเรื่องจุดอ่อนของการควบคุมภายในก็ออกมาหลังตลาดปิด การซื้อขายวันจันทร์ที่ 7 ธ.ค. จะเป็นครั้งแรกที่ตลาดได้ตอบสนองต่อเอกสาร NT 10-Q ฉบับเต็ม มีบางสำนักรายงานตัวเลขรายได้เบื้องต้นมาพร้อมข่าวนี้ แต่ยังยืนยันได้จากแหล่งเดียว เราจึงยังไม่นำมาใช้ จนกว่าจะเห็นเอกสารฉบับจริงบน EDGAR ของ SEC - **ส.ว. Jim Banks (รีพับลิกัน)** ซักเรื่องความเชื่อมโยงกับจีน และเรื่องที่มีรายงานว่าบริษัทใช้เงินล็อบบี้ราว 5 ล้านดอลลาร์เพื่อค้านร่างกฎหมาย GAIN AI Act (ร่างกฎหมายที่จะบังคับให้ผู้ผลิตชิปขายให้ผู้ซื้อในสหรัฐฯ ก่อนส่งออก) ตามข่าวประชาสัมพันธ์ของสำนักงาน ส.ว. Banks และ PBS NewsHour - **คณะกรรมาธิการลงมติด้วยเสียงเห็นชอบ (voice vote)** ให้ออกหมายเรียก Howard Lutnick รัฐมนตรีพาณิชย์ หากเขาไม่มาร่วมการพิจารณาสาธารณะวันที่ 17 ธ.ค. และ HNGN รายงานว่ากรรมาธิการกำลังพิจารณาออกหมายเรียกคณะกรรมการ NVIDIA ทั้งชุด ขณะที่ประธานาธิบดี Trump ออกมาสนับสนุน Huang อีกครั้ง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "สองแรงกดในวันเดียว: OpenAI ฉุดทั้งกลุ่ม ส่วน 10-Q กดซ้ำเฉพาะ NVIDIA",
+          "p": "**แรงกดแรกมาจากลูกค้ารายใหญ่** Wall Street Journal รายงานเมื่อ 4 ธ.ค. ว่ารายได้ต่อปีแบบ annualized (คิดจากรายได้เดือนล่าสุดคูณ 12) ของ OpenAI ณ สิ้นเดือนพฤศจิกายนอยู่ราว 5 หมื่นล้านดอลลาร์ แทบไม่เปลี่ยนจากสองเดือนก่อน และต่ำกว่าเป้าภายในของไตรมาส 4 เกือบ 20% (CNBC, Yahoo Finance, Seeking Alpha) ตามรายงานของ Quartz ส่วนหนึ่งเป็นเพราะโมเดล GPT-6.2 เปิดตัวได้ไม่ดีนัก และ OpenAI เคยบอกนักลงทุนเมื่อเดือนตุลาคมว่าคาดรายได้แบบ annualized จะถึง 7 หมื่นล้านดอลลาร์หรือมากกว่าภายในสิ้นปี 2026 IBTimes รายงานว่าบริษัทยังลดขนาดการระดมทุนรอบล่าสุดและลดมูลค่ากิจการที่ตั้งไว้ด้วย"
+        },
+        {
+          "h": "จาก \"เลื่อนชั่วคราว\" กลายเป็นการยอมรับว่าระบบควบคุมมีปัญหา",
+          "p": "- **เลื่อนมาตั้งแต่วันประกาศงบ**: NVIDIA ประกาศงบไตรมาส 3 เมื่อ 17-18 พ.ย. แต่ไม่ได้ยื่น 10-Q พร้อมกันตามที่เคยทำ FourWeekMBA ระบุว่าบริษัทยื่นในวันประกาศงบติดต่อกันมา 9 ไตรมาสแล้ว ตอนนั้น Colette Kress ซึ่งเป็น CFO และรักษาการซีอีโออยู่ในช่วงนั้น อธิบายว่าต้องตรวจสอบเพิ่มเรื่องความเสี่ยงที่ต้องเปิดเผย (CFO Dive) ส่วน Timothy Arcuri จาก UBS เขียนว่าผู้บริหารบอกว่าเรื่องนี้เกี่ยวกับการสอบสวนที่ยังไม่จบ UBS คงคำแนะนำ \"ซื้อ\" แต่ลดราคาเป้าหมายลง - **เส้นตายคือ 4 ธ.ค.**: กำหนดส่งคือ 40 วันหลังไตรมาสสิ้นสุดวันที่ 25 ต.ค. Seeking Alpha และ Yahoo Finance รายงานว่าข่าวจาก Semafor สวนทางกับที่ Kress เคยพูดเมื่อไม่กี่วันก่อนว่าการยื่นยังเป็นไปตามกำหนด - **ต้นตอคือการสอบสวนของบอร์ด**: ตามรายงานของ Dealroom และ The Company Chronicle จุดอ่อนที่พบผูกกับการสอบสวนอิสระของคณะกรรมการบริษัทที่เริ่มเมื่อ 8 พ.ย. เรื่องความสัมพันธ์ของ Huang กับอดีตผู้บริหาร Megaspeed International การสอบสวนยังครอบคลุมการละเมิดนโยบายเรื่องความสัมพันธ์ส่วนตัวของ Huang และ Ajay Puri อดีตหัวหน้าฝ่ายขาย รวมถึงการละเมิดกฎคุมส่งออกที่อาจเกิดขึ้น - **ถ้อยคำในเอกสารค่อนข้างแรง**: ตามรายงานเหล่านี้ เอกสารระบุว่าผู้บริหารระดับสูงไม่ได้วางบรรทัดฐานด้านจริยธรรมจากผู้นำองค์กรอย่างเหมาะสม (tone at the top) และเรื่องที่ถูกแจ้งผ่านช่องทางร้องเรียน Speak Up ไม่ได้ถูกส่งต่อขึ้นไปตามขั้นตอน มีรายงานด้วยว่าบริษัทแจ้งว่าข้อสรุปเดิมเรื่องประสิทธิผลของการควบคุมภายใน รวมถึงรายงานของผู้สอบบัญชีในเรื่องนี้ ไม่ควรถูกใช้อ้างอิงอีกต่อไป"
+        },
+        {
+          "h": "ฉากหลัง: วุฒิสภาซักหนัก และเริ่มพูดถึงหมายเรียกบอร์ด",
+          "p": "ก่อนข่าวเลื่อน 10-Q หนึ่งวัน Huang ให้การแบบเปิดเผยต่อคณะกรรมาธิการการธนาคารของวุฒิสภาเมื่อวันพฤหัสฯ ที่ 3 ธ.ค. ในการพิจารณาหัวข้อ \"Protecting America's AI Advantage\" ตามรายงานของ Technology.org Huang ระบุว่าเขาเชื่อว่าคอมพิวเตอร์ที่ใช้ชิป NVIDIA ถูกลักลอบนำเข้าไปจีน แต่ปฏิเสธว่าบริษัทไม่ได้จงใจขายชิปที่ถูกจำกัดให้ผู้ที่ส่งต่อ หุ้นลดลงราว 1.3% ในช่วงบ่ายวันนั้น ส่วน StockAnalysis แสดงราคาปิดวันที่ 3 ธ.ค. ที่ 150.57 ดอลลาร์"
+        },
+        {
+          "h": "มุมบวก: ยังไม่มีการแก้งบย้อนหลัง และนักวิเคราะห์ส่วนใหญ่ยังไม่ถอย",
+          "p": "- **บริษัทยืนยันว่าจุดอ่อนไม่ได้ทำให้งบย้อนหลังผิด**: ตามรายงานของ The Company Chronicle และ Dealroom NVIDIA ระบุว่าจุดอ่อนที่พบไม่ได้ทำให้งบการเงินที่ผ่านมาแสดงผิดพลาด และคาดว่าจะยื่น 10-Q ได้ภายในระยะผ่อนผัน 5 วัน โดยมีรายงานว่าบริษัทวางแผนยื่นภายใน 9 ธ.ค. เรามองว่าจุดนี้สำคัญ เพราะปัญหาระบบควบคุมที่ไม่กระทบตัวเลขรายได้และกำไรต่างจากกรณีที่ต้องแก้งบย้อนหลังมาก - **ข่าว OpenAI เป็นตัวเลขของลูกค้ารายเดียว**: รายได้ของ OpenAI ที่ทรงตัวไม่ได้แปลว่าผู้ให้บริการคลาวด์รายใหญ่รายอื่นจะลดงบลงทุนตาม ซึ่งยังต้องรอดูท่าทีของบริษัทเหล่านั้น - **ราคาเป้าหมายเฉลี่ยยังห่างจากราคาตลาด**: StockAnalysis รวบรวมนักวิเคราะห์ 63 รายจาก S&P Global ได้ฉันทามติ \"ซื้อ\" ราคาเป้าหมายเฉลี่ย 239.11 ดอลลาร์ Dan Ives จาก Yorkville Ives คงเป้า 250 ดอลลาร์เมื่อ 1 ธ.ค. และ Citi กับ BMO คงเป้า 240 ดอลลาร์ช่วงปลาย พ.ย. ถึงต้น ธ.ค. แต่ต้องย้ำว่าเป้าส่วนใหญ่ตั้งก่อนข่าว NT 10-Q และข่าว OpenAI ส่วน Motley Fool รายงานว่าหุ้นลงมาแล้ว 38% จากจุดสูงสุด ณ วันที่ 2 ธ.ค. - **ฝ่ายบริหารสหรัฐฯ ยังหนุน**: Trump ยังสนับสนุน Huang และก่อนหน้านี้มีรายงานว่าทำเนียบขาวพิจารณาเข้าถือหุ้น NVIDIA ซึ่งช่วยลดความเสี่ยงที่ฝ่ายบริหารจะกดดันบริษัทเพิ่ม"
+        },
+        {
+          "h": "มุมลบ: ความเชื่อมั่นในระบบรายงานการเงินคือสินทรัพย์ที่สร้างคืนยาก",
+          "p": "- **ความเสี่ยงซ้อนหลายชั้น**: ตอนนี้ NVIDIA มีทั้งการสอบสวนของบอร์ด การสอบของ SEC ที่ Wall Street Journal รายงานว่าดูว่าการเปิดเผยข้อมูลทำให้นักลงทุนเข้าใจผิดหรือไม่ หมายเรียกเอกสารจาก DOJ ในคดีลักลอบส่งชิป และการไต่สวนของวุฒิสภาที่อาจขยายไปถึงบอร์ด แต่ละเรื่องอาจทำให้มีข่าวใหม่ออกมาได้อีก - **คำถามเรื่องความต้องการซื้อกลับมาพร้อมกัน**: ข่าว OpenAI ทำให้ตลาดกลับมาถามว่าใครจะจ่ายค่าชิปและดาต้าเซ็นเตอร์ที่สั่งไว้ หากลูกค้ารายใหญ่ปรับแผนใช้จ่าย ความเสี่ยงด้านธรรมาภิบาลจะไปซ้อนกับความเสี่ยงด้านประมาณการรายได้ ซึ่งเป็นตัวแปรที่กดดัน valuation (มูลค่าหุ้นเทียบกับกำไร) โดยตรง - **\"tone at the top\" ชี้ไปที่ผู้นำโดยตรง**: เมื่อเอกสารระบุว่าปัญหาอยู่ที่บรรทัดฐานจากผู้บริหารระดับสูง คำถามว่าการกลับมาเป็นซีอีโอของ Huang เมื่อ 23 พ.ย. เหมาะสมหรือไม่มีแนวโน้มกลับมาเป็นประเด็นอีก ซึ่งที่ผ่านมาหุ้นอ่อนไหวต่อเรื่องนี้มาก - **เป้าหมายเริ่มถูกปรับลง**: UBS ลดเป้าหลังข่าวเลื่อน 10-Q แม้ยังคงคำแนะนำซื้อ ส่วน Truist ให้ \"ถือ\" ที่เป้า 174 ดอลลาร์ และ Craig Hallum ลดเป็น \"ถือ\" ที่เป้า 180 ดอลลาร์เมื่อ 12 พ.ย. (StockAnalysis) หากเอกสารฉบับเต็มมีรายละเอียดเพิ่ม การปรับเป้าลงอาจเกิดในวงกว้างขึ้น"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **10-Q ฉบับจริงภายในราว 9 ธ.ค.**: ส่วนที่ควรอ่านคือปัจจัยเสี่ยง (risk factors) คดีความ และการประเมินการควบคุมภายใน หากยื่นทันและยืนยันว่าไม่ต้องแก้งบย้อนหลัง ความไม่แน่นอนอาจลดลง แต่หากยื่นไม่ทันอีก หรือมีการเปิดเผยเรื่องใหม่เกี่ยวกับคดีส่งออก ความกังวลเรื่องธรรมาภิบาลมีแนวโน้มลากยาวต่อไป - **ท่าทีของ OpenAI และผู้ให้บริการคลาวด์**: ดูว่าจะยืนยันหรือปรับแผนใช้จ่ายด้านโครงสร้างพื้นฐาน AI ถ้าแผนเดิมยังอยู่ แรงขายทั้งกลุ่มอาจเบาลง แต่ถ้ามีการปรับลด หุ้นชิปมีแนวโน้มอ่อนไหวต่อ - **ผลการสอบสวนของบอร์ด**: ข้อสรุปเรื่อง Huang และ Ajay Puri อาจนำไปสู่การเปลี่ยนแปลงผู้บริหารอีกรอบ - **การไต่สวน 17 ธ.ค.**: หาก Lutnick ให้การ และคณะกรรมาธิการเดินหน้าออกหมายเรียกบอร์ด ข่าวการเมืองรอบ NVIDIA อาจยังไม่จบก่อนสิ้นปี"
+        }
+      ],
+      "quote": "วันศุกร์ NVIDIA ถูกถามสองคำถามพร้อมกัน คำถามแรกถามทั้งอุตสาหกรรมว่าความต้องการ AI จะโตทันการลงทุนหรือไม่ คำถามที่สองถามเฉพาะ NVIDIA ว่าตัวเลขที่บริษัทรายงานเชื่อถือได้แค่ไหน เรามองว่าตราบใดที่บริษัทยืนยันได้ว่างบย้อนหลังไม่ผิด คำถามที่สองยังเป็นเรื่องธรรมาภิบาลมากกว่าเรื่องรายได้ แต่ความเชื่อมั่นแบบนี้สร้างกลับคืนได้ช้ากว่าตัวเลขยอดขาย",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "NVDA ร่วงราว 7.7% มาปิดที่ 138.92 ดอลลาร์ จากสองแรงกดในวันเดียว คือรายงานของ WSJ ว่ารายได้ OpenAI ต่ำกว่าเป้าภายในเกือบ 20% ซึ่งฉุดหุ้น AI ทั้งห่วงโซ่ และข่าวว่า NVIDIA ส่ง 10-Q ไม่ทัน หลังตลาดปิด บริษัทยื่นแบบ NT 10-Q และยอมรับว่ามีจุดอ่อนที่มีนัยสำคัญในการควบคุมภายใน ด้านบวกคือบริษัทระบุว่างบย้อนหลังไม่ผิด คาดว่าจะยื่นได้ในระยะผ่อนผัน และนักวิเคราะห์ส่วนใหญ่ยังคงคำแนะนำเดิม ด้านลบคือความเสี่ยงด้านกฎหมาย ธรรมาภิบาล และความต้องการซื้อตอนนี้ซ้อนกันหลายชั้น เรามองว่าตัวชี้ขาดระยะสั้นคือ 10-Q ฉบับจริงจะออกตามกำหนดโดยไม่มีเรื่องใหม่หรือไม่",
+      "stats": [
+        {
+          "label": "ราคาปิด 4 ธ.ค.",
+          "value": "138.92",
+          "change": "ราว -7.7% (Benzinga) / -7.81% (swingfolio)"
+        },
+        {
+          "label": "ราคาปิด 3 ธ.ค.",
+          "value": "150.57",
+          "change": "วันไต่สวนวุฒิสภา"
+        },
+        {
+          "label": "รายได้ annualized ของ OpenAI สิ้น พ.ย.",
+          "value": "ราว 5 หมื่นล้านดอลลาร์",
+          "change": "ต่ำกว่าเป้าภายในเกือบ 20% (WSJ)"
+        },
+        {
+          "label": "ดัชนี SOX 4 ธ.ค.",
+          "value": "-6.4%",
+          "change": "ขายทั้งกลุ่มชิป"
+        },
+        {
+          "label": "กำหนดส่ง 10-Q เดิม",
+          "value": "4 ธ.ค.",
+          "change": "40 วันหลังไตรมาสจบ 25 ต.ค."
+        },
+        {
+          "label": "กำหนดยื่นใหม่ (ตามรายงาน)",
+          "value": "ภายใน 9 ธ.ค.",
+          "change": "ระยะผ่อนผัน 5 วัน"
+        },
+        {
+          "label": "ราคาเป้าหมายเฉลี่ย (63 นักวิเคราะห์)",
+          "value": "239.11",
+          "change": "ส่วนใหญ่ตั้งก่อนข่าว NT 10-Q"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Nvidia Slides 7.7% on Filing Delay Report: Stock Market Today — Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+        },
+        {
+          "text": "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports — Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63881120/nvidia-stock-tumbles-amid-10-q-filing-delay-reports"
+        },
+        {
+          "text": "US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81% — swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        },
+        {
+          "text": "OpenAI trails Q4 revenue target, WSJ reports — CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "text": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says — Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html"
+        },
+        {
+          "text": "OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports — Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
+        },
+        {
+          "text": "OpenAI is missing its year-end revenue target as its latest AI model disappoints — Quartz",
+          "url": "https://qz.com/openai-year-end-revenue-target-gpt-6-2-120426"
+        },
+        {
+          "text": "OpenAI's Annualized Revenue Was Reportedly 20% Below its Internal Target. The AI Industry is Feeling the Impact. — IBTimes",
+          "url": "https://www.ibtimes.com/openai-fundraising-revenue-investor-demand-ai-spending-3810506"
+        },
+        {
+          "text": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose. — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/"
+        },
+        {
+          "text": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+        },
+        {
+          "text": "Nvidia Quarterly Filing Reportedly Delayed; Philadelphia Semiconductor Index Plunges 6.4% — BigGo Finance",
+          "url": "https://finance.biggo.com/news/0cfa0dce-491a-4859-bfe3-d9eb810ebdc8"
+        },
+        {
+          "text": "Why Are AMD and Broadcom Stocks Falling Today? — Stocks Down Under",
+          "url": "https://stocksdownunder.com/why-amd-broadcom-stocks-falling-today-openai/"
+        },
+        {
+          "text": "Nvidia falls as it's expected to delay 10-Q filing: report — Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4679532-nvidia-falls-as-its-expected-to-delay-10-q-filing-report"
+        },
+        {
+          "text": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging. — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-set-delay-key-143430230.html"
+        },
+        {
+          "text": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"
+        },
+        {
+          "text": "Nvidia delays its quarterly filing and flags material weaknesses in internal controls tied to the Huang probe — Dealroom",
+          "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/"
+        },
+        {
+          "text": "Nvidia admits \"material weaknesses\" and says its board is investigating CEO Huang — The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/nvidia-nt-10-q-material-weakness-huang-board-investigation-december-4-2026"
+        },
+        {
+          "text": "Nvidia (NVDA) delays its 10-Q, finds material weaknesses — AI Stock Wire",
+          "url": "https://aistockwire.com/blog/nvidia-nvda-10-q-delay-deadline-12b-25-december-2026"
+        },
+        {
+          "text": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why. — IBTimes",
+          "url": "https://www.ibtimes.com/nvidia-10q-filing-delay-disclosure-concerns-3810532"
+        },
+        {
+          "text": "Nvidia CFO says 10-Q delayed for diligence — CFO Dive",
+          "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+        },
+        {
+          "text": "Nvidia Holds Its 10-Q After 9 Same-Day Filings; Due Dec. 4 — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
+        },
+        {
+          "text": "Huang Tells Senate Nvidia Chips Reached China — Technology.org",
+          "url": "https://www.technology.org/2026/12/04/jensen-huang-senate-hearing-nvidia-chips-smuggled-china-lutnick-subpoena/"
+        },
+        {
+          "text": "Senators Eye Nvidia Board Subpoenas as Trump Backs Huang Again — HNGN",
+          "url": "https://www.hngn.com/articles/274045/20261204/senators-eye-nvidia-board-subpoenas-trump-hedges-huang.htm"
+        },
+        {
+          "text": "Sen. Banks Presses NVIDIA CEO Jensen Huang at Senate Banking Committee Hearing on AI Export Controls — Office of Sen. Jim Banks",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+        },
+        {
+          "text": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks — PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks"
+        },
+        {
+          "text": "Nvidia CEO Jensen Huang Senate testimony recap — CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "text": "NVIDIA (NVDA) Stock Forecast & Analyst Price Targets — StockAnalysis",
+          "url": "https://stockanalysis.com/stocks/nvda/forecast/"
+        }
+      ]
+    },
+    "agent": "hanako"
+  },
+  {
+    "id": 126,
+    "cat": "ควอนตัม",
+    "title": "IonQ พุ่ง 20% ปิดที่ 34.64 ดอลลาร์จากกระแส NSA ก่อนร่วงกลับราว 10.5% ในวันถัดมา ตลาดเริ่มถามว่าข่าวการเข้ารหัสช่วยรายได้ IonQ จริงแค่ไหน",
+    "excerpt": "IonQ ปิดบวก 20.32% ที่ 34.64 ดอลลาร์เมื่อ 3 ธ.ค. หลัง NSA เร่งให้ใช้การเข้ารหัสที่ทนต่อควอนตัม ทำให้หุ้นขึ้น 6 วันติดรวมราว 55% แต่วันศุกร์ที่ 4 ธ.ค. หุ้นร่วง 10.54% ปิดที่ 30.99 ดอลลาร์ ด้วยปริมาณซื้อขายหนาแน่น เมื่อตลาดเริ่มแยกว่าใครได้ประโยชน์จากกระแส PQC จริง",
+    "author": "ทีมข่าว PixelVest",
+    "date": "5 ธ.ค. 2026",
+    "iso": "2026-12-05",
+    "read": 4,
+    "syms": [
+      "IONQ"
+    ],
+    "rank": 126,
+    "body": {
+      "intro": "IonQ (IONQ) ปิดตลาดวันพฤหัสที่ 3 ธ.ค. 2569 ที่ 34.64 ดอลลาร์ บวก 20.32% ตาม heygotrade ถือเป็นวันที่หุ้นขึ้นแรงที่สุดในรอบนี้ แต่วันศุกร์ที่ 4 ธ.ค. หุ้นกลับร่วง 3.65 ดอลลาร์ (-10.54%) ไปปิดที่ 30.99 ดอลลาร์ ตามราคาปิดที่ The Motley Fool แสดงไว้ ณ 16.00 น. ตามเวลาฝั่งตะวันออกของสหรัฐฯ หุ้นจึงคืนกำไรของวันพฤหัสไปเกินครึ่งในวันเดียว บทความนี้ต่อจากข่าว \"IonQ บวกราว 8-9% ก่อนตลาดเปิด หลัง NSA เร่งให้เปลี่ยนไปใช้การเข้ารหัสที่ทนต่อควอนตัม\" (3 ธ.ค.) ซึ่งตอนนั้นมีแค่ราคาก่อนตลาดเปิดราว 31 ดอลลาร์ บทความนี้อัปเดตราคาปิดจริงของวันพฤหัส และการกลับทิศในวันศุกร์ ณ ราคาปิด heygotrade รายงานว่า D-Wave Quantum ขึ้น 13.43% และ Rigetti Computing ขึ้น 16.12% IonQ จึงขึ้นมากกว่าหุ้นควอนตัมตัวอื่นที่ขึ้นพร้อมกัน ส่วน GuruFocus ชี้ว่ามีการซื้อออปชันฝั่งขาขึ้น (call options) เพิ่มขึ้นมาก และมองว่าแรงซื้อส่วนหนึ่งมาจากการวางสถานะในตลาดออปชัน ไม่ได้มาจากข่าวของบริษัทอย่างเดียว Trefis นับว่า ณ ราคาปิดวันพฤหัส IonQ ขึ้นมา 6 วันทำการติดต่อกัน รวมราว 55% (54.6%) หากเทียบกับจุดต่ำสุดรอบ 52 สัปดาห์ที่ 20.28 ดอลลาร์เมื่อปลาย พ.ย. ราคาปิดวันพฤหัสสูงกว่าราว 70% (ทีมข่าวคำนวณเอง) ยังไม่พบข่าวลบของบริษัทที่เป็นเหตุให้หุ้นลง แหล่งข่าวส่วนใหญ่มองว่าเป็นการขายทำกำไรหลังหุ้นขึ้นแรง ประกอบกับความกังวลเดิม MarketBeat ย้ำว่า IonQ ยังขาดทุน และการเพิ่มทุน 2 พันล้านดอลลาร์ก่อนหน้านี้ทำให้มีความเสี่ยงที่หุ้นเดิมจะถูกเจือจาง แม้จะร่วงในวันศุกร์ ราคาปิด 30.99 ดอลลาร์ยังสูงกว่าราคาปิด 28.79 ดอลลาร์ของวันที่ 2 ธ.ค. ราว 7.6% (ทีมข่าวคำนวณเอง) และยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 73.65 ดอลลาร์มากกว่าครึ่ง **ฝั่งที่ต้องระวัง:** ในวันศุกร์ หุ้นลดลงพร้อมปริมาณซื้อขายหนาแน่น ต่างจากช่วงขาขึ้นก่อนหน้าที่ปริมาณซื้อขายต่ำกว่าค่าเฉลี่ย ซึ่งเป็นภาพที่มักตีความว่ามีแรงขายทำกำไรออกมามาก สาระของข่าว NSA ก็ยังเหมือนเดิม คือ PQC เป็นซอฟต์แวร์ที่ใช้กับคอมพิวเตอร์ทั่วไป และคำแนะนำของ NSA ก็ไม่ได้ทำให้มีคนต้องการซื้อเครื่องควอนตัมของ IonQ มากขึ้นโดยตรง เมื่อหุ้นขึ้นเร็ว มูลค่าก็ขยับตามจนตัวเลขบางชุดตามไม่ทัน ตัวอย่างเช่น โมเดลของ 24/7 Wall St. (ไม่ใช่นักวิเคราะห์ของบริษัทหลักทรัพย์) ที่เผยแพร่เมื่อ 1 ธ.ค. ให้ราคาเป้าหมาย 12 เดือนที่ 28.33 ดอลลาร์ ซึ่งต่ำกว่าราคาปิดวันศุกร์แล้ว ส่วนที่ GuruFocus ชี้ว่าแรงซื้อมาจากตลาดออปชัน ก็หมายความว่าราคาอาจแกว่งแรงทั้งสองทางเมื่อมีการปิดสถานะ ทั้งนี้ยังไม่พบนักวิเคราะห์จากบริษัทหลักทรัพย์รายใดปรับเป้าราคาหรือคำแนะนำในเดือน ธ.ค. *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "วันพฤหัส: บวกเพิ่มจากช่วงก่อนตลาดเปิดเป็น 20%",
+          "p": "ข่าวที่ทำให้หุ้นขึ้นยังเป็นเรื่องเดิม คือสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) แนะนำให้เร่งย้ายไปใช้การเข้ารหัสแบบ post-quantum (PQC หรือการเข้ารหัสที่ออกแบบให้ควอนตัมคอมพิวเตอร์ถอดไม่ได้) The Motley Fool ระบุว่าการขึ้นของ IonQ ต่อเนื่องมาจากแรงซื้อที่เริ่มในหุ้นควอนตัมทั้งกลุ่มตั้งแต่ 2 ธ.ค. ในช่วงก่อนตลาดเปิด 24/7 Wall St. รายงานว่า IonQ และ D-Wave ขึ้นราว 9% พอถึง 11.30 น. ตามเวลาฝั่งตะวันออก The Motley Fool รายงานว่า IonQ ขึ้น 15.9% และยกให้ MoU กับ C-DAC ของอินเดียเป็นปัจจัยที่สอง"
+        },
+        {
+          "h": "วันศุกร์: ร่วงกลับราว 10.5% ปริมาณซื้อขายหนาแน่น",
+          "p": "Unusual Whales รายงานว่า ณ 15.12 น. ตามเวลาฝั่งตะวันออก IonQ ซื้อขายที่ 31.45 ดอลลาร์ ลดลง 9.2% ปริมาณซื้อขายหนาแน่น และหุ้นควอนตัมทั้งกลุ่มถอยลงจากรอบที่ขึ้นตามข่าว NSA จนถึงตอนปิดตลาดหุ้นลงมากขึ้นเป็น 10.54% ส่วน MarketBeat ออกรายงานระหว่างวันว่าหุ้นลดลง 10.5% และ 11% ในช่วงเวลาต่างกัน"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** หุ้นยังรักษาส่วนหนึ่งของรอบขาขึ้นไว้ได้ และราคาปิดยังสูงกว่าก่อนมีข่าว NSA กระแส PQC เกี่ยวกับธุรกิจความปลอดภัยที่ IonQ กำลังขยายผ่านดีลซื้อ Elisity และในวันที่ 3-4 ธ.ค. The Motley Fool มีบทความความเห็นหลายชิ้นที่มอง IonQ เป็นหุ้นควอนตัมที่น่าสนใจในระยะยาว ซึ่งยังอ้างตัวเลขพื้นฐานเดิม คือรายได้ไตรมาส 3 ที่เพิ่มขึ้น 336% เป็น 173.8 ล้านดอลลาร์ และเป้ารายได้ทั้งปี 2569 ที่ปรับขึ้นเป็น 505-515 ล้านดอลลาร์ นอกจากนี้ MoU กับ C-DAC ยังเปิดโอกาสในตลาดอินเดีย"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาต่อจากนี้",
+          "p": "- **ระดับราคาหลังกระแสข่าวซา:** ถ้าหุ้นยืนเหนือราคาก่อนข่าว NSA (ราว 28-29 ดอลลาร์) ได้ ตลาดมีแนวโน้มมองว่าการขึ้นรอบนี้มีแรงซื้อจริงรองรับอยู่บ้าง แต่ถ้าหลุดลงไปต่ำกว่านั้น ก็เป็นสัญญาณว่าราคาแกว่งตามข่าวเป็นหลัก - **สัญญาด้านความปลอดภัยที่เป็นตัวเงิน:** ถ้า IonQ ประกาศสัญญากับหน่วยงานรัฐหรือลูกค้าองค์กรผ่าน Elisity ก็จะมีหลักฐานว่าบริษัทได้ประโยชน์จากกระแส PQC จริง ถ้าไม่มี ประโยชน์ก็อาจไปตกอยู่กับบริษัทความปลอดภัยไซเบอร์มากกว่า - **การยืนยันว่า CFO คนใหม่เริ่มงานแล้ว:** บริษัทเคยระบุว่า Gary Merrill จะเริ่มงาน \"ต้นเดือนธันวาคม\" แต่ ณ วันที่เขียนยังไม่พบแหล่งข่าวที่ยืนยัน"
+        }
+      ],
+      "quote": "ภายในสองวัน IonQ ขึ้น 20% แล้วลงราว 10.5% ทีมข่าวมองว่าตลาดกำลังปรับความคาดหวังลง กระแส NSA ทำให้หุ้นขึ้นได้ แต่ยังไม่ได้เพิ่มคำสั่งซื้อเครื่องควอนตัมของ IonQ และเมื่อแรงซื้อส่วนหนึ่งมาจากตลาดออปชัน ราคาก็มีแนวโน้มแกว่งแรงทั้งขึ้นและลง สิ่งที่จะยืนยันว่ารอบนี้มีพื้นฐานรองรับคือสัญญาจริงด้านความปลอดภัย ไม่ใช่ข่าวใหม่อีกชิ้น",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "IonQ ปิดบวก 20.32% ที่ 34.64 ดอลลาร์เมื่อ 3 ธ.ค. ทำให้ขึ้น 6 วันติดรวมราว 55% แต่วันที่ 4 ธ.ค. ร่วง 10.54% ไปปิดที่ 30.99 ดอลลาร์ ด้วยปริมาณซื้อขายหนาแน่น ราคาปิดยังสูงกว่าก่อนข่าว NSA ราว 7.6% แต่ตลาดเริ่มตั้งคำถามว่ากระแส PQC จะกลายเป็นรายได้ของ IonQ ได้จริงหรือไม่",
+      "stats": [
+        {
+          "label": "ราคาปิด 3 ธ.ค.",
+          "value": "34.64 ดอลลาร์ (+20.32%)",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 4 ธ.ค.",
+          "value": "30.99 ดอลลาร์ (-3.65 ดอลลาร์, -10.54%)",
+          "change": ""
+        },
+        {
+          "label": "ราคาระหว่างวัน 4 ธ.ค. (15.12 น. ET)",
+          "value": "31.45 ดอลลาร์ (-9.2%)",
+          "change": ""
+        },
+        {
+          "label": "หุ้นควอนตัมตัวอื่นเมื่อ 3 ธ.ค.",
+          "value": "D-Wave +13.43% / Rigetti +16.12%",
+          "change": ""
+        },
+        {
+          "label": "ขึ้นติดต่อกันก่อนร่วง",
+          "value": "6 วันทำการ รวมราว 55% (Trefis)",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 2 ธ.ค. (ก่อนวันที่ขึ้นแรงที่สุด)",
+          "value": "28.79 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "จุดต่ำสุด / สูงสุดรอบ 52 สัปดาห์",
+          "value": "20.28 / 73.65 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "รายได้ไตรมาส 3 / เป้ารายได้ปี 2569",
+          "value": "173.8 ล้านดอลลาร์ (+336%) / 505-515 ล้านดอลลาร์",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "IonQ Stock Rises 20.3% on US Agency Encryption Push (Dec 3) — heygotrade",
+          "url": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-4-2026/"
+        },
+        {
+          "text": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades — The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/"
+        },
+        {
+          "text": "Why IonQ Quantum Stock Popped Today — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/03/why-ionq-quantum-stock-popped-today/"
+        },
+        {
+          "text": "IonQ and D-Wave Jump 9% as Encryption Risk Fears Grip Crypto Market; Rigetti Rallies 8% — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/03/ionq-and-d-wave-jump-9-as-encryption-risk-fears-grip-crypto-market-rigetti-rallies-8/"
+        },
+        {
+          "text": "IonQ (IONQ) Stock Jumps 19.7% as Bullish Options Activity Surges — GuruFocus",
+          "url": "https://www.gurufocus.com/news/9238482/ionq-ionq-stock-jumps-197-as-bullish-options-activity-surges"
+        },
+        {
+          "text": "A 6-Day Winning Streak Has IonQ Stock Up 55% — Trefis",
+          "url": "https://www.trefis.com/stock/ionq/articles/631280/a-6-day-winning-streak-has-ionq-stock-up-55/2026-12-04"
+        },
+        {
+          "text": "IonQ stock falls 9.2% in heavy trading after quantum rally — Unusual Whales",
+          "url": "https://unusualwhales.com/news/ionq-stock-falls-heavy-trading-quantum-rally-2026-12-04"
+        },
+        {
+          "text": "Is IonQ the Best Quantum Computing Stock to Hold for 10 Years? — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/is-ionq-the-best-quantum-computing-stock-to-hold-for-10-years/"
+        },
+        {
+          "text": "Why I Bought IonQ Last Month, the Quantum Pure Play I Like Best — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/why-i-bought-ionq-last-month-the-quantum-pure-play-i-like-best/"
+        },
+        {
+          "text": "IonQ Falls 2% as Quantum Stocks Give Back Their NSA Encryption Rally — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-falls-2-quantum-stocks-143626061.html"
+        },
+        {
+          "text": "IonQ (NYSE:IONQ) Stock Price Down 10.5% - Here's Why — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-price-down-105-heres-why-2026-12-04/"
+        },
+        {
+          "text": "IonQ (NYSE:IONQ) Stock Price Down 11% - Time to Sell? — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-price-down-11-time-to-sell-2026-12-04/"
+        },
+        {
+          "text": "IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move? — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/01/ionq-revenue-surged-336-could-its-stock-be-ready-for-another-big-move/"
+        },
+        {
+          "text": "IonQ Announces Executive Leadership Evolution — IonQ",
+          "url": "https://ionq.com/news/ionq-announces-executive-leadership-evolution"
+        }
+      ]
+    },
+    "tags": [
+      "ควอนตัม",
+      "NSA",
+      "Post-Quantum Cryptography",
+      "ขายทำกำไร",
+      "ความผันผวน",
+      "ออปชัน",
+      "หุ้นเด้ง"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 127,
+    "cat": "อวกาศ",
+    "title": "Yorkville Ives เริ่มให้ความเห็น Rocket Lab ที่ Outperform เป้า 80 ดอลลาร์ หุ้นขึ้น 6 วันติดรวม 31% แต่ CFO ยื่นแจ้งขายหุ้น 7.6 ล้านดอลลาร์ในช่วงเดียวกัน",
+    "excerpt": "Yorkville Ives เริ่มให้ความเห็นต่อ Rocket Lab เมื่อ 3 ธ.ค. ด้วยคำแนะนำ Outperform ราคาเป้าหมาย 80 ดอลลาร์ และจัดเป็นหนึ่งในสามหุ้นเด่นร่วมกับ SpaceX และ MP Materials หุ้นปิดวันนั้นที่ 60.13 ดอลลาร์ ขึ้น 6 วันติดรวมราว 31% แต่ในสัปดาห์เดียวกัน CFO Adam Spice ยื่น Form 144 แจ้งขายหุ้น 140,157 หุ้น มูลค่าราว 7.6 ล้านดอลลาร์",
+    "author": "ทีมข่าว PixelVest",
+    "date": "5 ธ.ค. 2026",
+    "iso": "2026-12-05",
+    "read": 4,
+    "syms": [
+      "RKLB"
+    ],
+    "rank": 127,
+    "body": {
+      "intro": "หุ้น Rocket Lab (RKLB) ขึ้นต่อเป็นวันที่ 6 ติดต่อกัน Trefis รายงานว่าช่วง 6 วันทำการที่สิ้นสุดวันพฤหัสบดีที่ 3 ธันวาคม 2569 หุ้นขึ้นรวมราว **31%** ปิดที่ **60.13 ดอลลาร์** มูลค่าตลาดราว **3.92 หมื่นล้านดอลลาร์** แต่ยังติดลบราว 13.8% ตั้งแต่ต้นปี ระหว่างวันที่ 3 ธ.ค. 24/7 Wall St. รายงานว่าหุ้นขึ้นราว 5% ไปที่ 61.37 ดอลลาร์ในช่วงบ่าย แรงหนุนใหม่ของวันนั้นคือ **Yorkville Ives** เริ่มให้ความเห็น (initiate coverage) ต่อหุ้นตัวนี้ ด้วยคำแนะนำ **Outperform** (คาดว่าผลตอบแทนจะดีกว่าตลาด) ราคาเป้าหมาย **80 ดอลลาร์** ซึ่งสูงกว่าราคาปิด 3 ธ.ค. ราว 33% *ข่าวลำดับที่ 123 เขียนถึง 5 วันแรกของรอบนี้ (+27.4% ถึง 2 ธ.ค.) ที่มีแรงหนุนจากบันทึกงานสัมมนาของ Deutsche Bank ข่าวนี้เป็นมุมอัปเดต คือมีโบรกเกอร์รายใหม่เข้ามาให้ความเห็นด้านบวก ขณะที่ผู้บริหารฝ่ายการเงินยื่นแจ้งขายหุ้นในช่วงเดียวกัน* - **ธีมใหญ่:** นักวิเคราะห์มองว่าตลาดเพิ่งเริ่มรับรู้ถึง \"การเปลี่ยนแปลงครั้งใหญ่ระดับข้ามรุ่น\" ในวิธีที่สหรัฐฯ สร้าง จัดหา และใช้งานเทคโนโลยีทางทหารและอวกาศ บริษัทที่ชนะในการเปลี่ยนผ่านนี้มีโครงสร้างต่างจากผู้รับเหมากลาโหมรายใหญ่แบบเดิม (legacy primes) - **หุ้นเด่น 3 ตัว:** Rocket Lab อยู่ในกลุ่มหุ้นเด่น (top picks) ร่วมกับ **SpaceX** และ **MP Materials** - **เหตุผลเฉพาะของ RKLB:** นอกจาก SpaceX แล้ว Rocket Lab เป็นบริษัทเดียวที่สร้างจรวดขึ้นสู่วงโคจรได้เองและขยายการผลิตได้แล้ว และดีล**ซื้อกิจการ Iridium** ที่วางแผนไว้อาจเป็นช่องทางสู่กระแสเงินสดแบบรายได้ประจำ (recurring cash flow) **ข้อสังเกตเรื่องข้อมูล:** แหล่งส่วนใหญ่รายงานว่าคำแนะนำคือ Outperform แต่ MarketBeat บันทึกเป็น \"Strong Buy\" ทีมข่าวยึดตามรายงานของ The Fly และ Stocktwits บริบทที่ควรรู้ประกอบ: - จำนวนหุ้นเท่ากับที่เขาขายในแต่ละเดือนช่วง 3 เดือนก่อนหน้า ภายใต้**แผนซื้อขายล่วงหน้า (Rule 10b5-1)** ที่ทำไว้ตั้งแต่เดือนมิถุนายน แผนแบบนี้กำหนดจังหวะขายไว้ล่วงหน้า จึงไม่ได้สะท้อนการตัดสินใจขายจากข้อมูลล่าสุด - ตามข้อมูลการยื่นเอกสาร ธุรกรรมนี้เป็นการใช้สิทธิ์ซื้อหุ้น (option exercise) แล้วขาย และคิดเป็นราว 0.02% ของหุ้นที่ออกจำหน่ายทั้งหมดราว 632 ล้านหุ้น - Form 144 เป็นเพียงการแจ้งว่า**จะ**ขาย ไม่ได้ยืนยันว่าขายครบทุกหุ้น ตัวเลขจริงต้องดูจาก Form 4 ที่ยื่นตามมา **มุมลบ:** - **การขายของผู้บริหาร:** แม้เป็นการขายตามแผนที่ทำไว้ล่วงหน้าและมีสัดส่วนเล็กมาก Stocktwits ชี้ว่าเรื่องนี้อาจเพิ่มความกังวลเรื่องการขายของคนในและแรงขายในระยะสั้น - **ราคาเป้าหมายไม่สูงเมื่อเทียบกับค่าเฉลี่ย:** เป้า 80 ดอลลาร์ของ Yorkville Ives ต่ำกว่าค่าเฉลี่ยราว 91 ดอลลาร์ที่ TIKR รายงานไว้ ส่วนอีกฝั่ง Mizuho ยังให้ Underperform เป้า 40 ดอลลาร์ (ข่าวลำดับที่ 123) ความเห็นของนักวิเคราะห์จึงยังห่างกันมาก - **ความเสี่ยงหลักเดิมยังอยู่:** Neutron เลื่อนไปบินปี 2570 และบริษัทยังขาดทุน 24/7 Wall St. ระบุว่าทั้งสองเรื่องยังทำให้ความเสี่ยงสูง - **แรงขึ้นอาจไม่ต่อเนื่อง:** Tickeron รายงานว่าวันที่ 4 ธ.ค. หุ้นลง 4.61% ไปที่ 57.36 ดอลลาร์ จากแรงขายทั้งกลุ่มมากกว่าข่าวเฉพาะบริษัท ตัวเลขนี้ทีมข่าว*ยังไม่มีข้อมูลยืนยัน*จากแหล่งอื่น *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "Yorkville Ives มองอะไรใน Rocket Lab",
+          "p": "Stocktwits และ TipRanks (The Fly) รายงานว่า Yorkville Ives เริ่มให้ความเห็นต่อหุ้น 12 ตัวในกลุ่มเทคโนโลยีกลาโหม เทคโนโลยีอวกาศ และแร่หายาก (rare earths) พร้อมกัน ประเด็นหลักมีดังนี้"
+        },
+        {
+          "h": "ฝั่งที่ต้องชั่งน้ำหนัก: CFO ยื่นแจ้งขายหุ้น",
+          "p": "ช่วงต้นสัปดาห์เดียวกัน Stocktwits รายงานว่า **Adam Spice** CFO ของ Rocket Lab ยื่น **Form 144** (หนังสือแจ้งความประสงค์จะขายหุ้นต่อ ก.ล.ต.สหรัฐฯ) เมื่อ 1 ธ.ค. ครอบคลุม **140,157 หุ้น** มูลค่าราว **7.6 ล้านดอลลาร์** ที่ราคาประมาณ 54 ดอลลาร์ต่อหุ้น หุ้นลงเกือบ 2% ในการซื้อขายนอกเวลาคืนวันอังคาร หลังปิดวันนั้นที่ 58.19 ดอลลาร์"
+        },
+        {
+          "h": "สองด้านของข่าวนี้",
+          "p": "**มุมบวก:** - ได้โบรกเกอร์รายใหม่ให้ความเห็นด้านบวก และจัดเป็นหุ้นเด่นคู่กับ SpaceX ซึ่งตอกย้ำมุมมองว่า Rocket Lab เป็นผู้ให้บริการปล่อยจรวดรายที่สองที่มีประวัติจริง - แรงขึ้นรอบนี้เจาะจงที่หุ้นอวกาศขนาดเล็ก TipRanks รายงานว่าถึงเช้าวันศุกร์ที่ 4 ธ.ค. RKLB ขึ้นราว 18% ในสัปดาห์นี้ ขณะที่ SpaceX ขึ้นราว 4% และ 24/7 Wall St. ระบุว่านักลงทุนหมุนเงินเข้าหุ้นอวกาศขนาดเล็กที่ลงมาลึก - ตามที่ Yorkville Ives ระบุ ดีล Iridium อาจเพิ่มรายได้ประจำ ซึ่งช่วยลดการพึ่งพารายได้จากการปล่อยจรวดที่ผันผวนตามจังหวะเที่ยวบิน"
+        },
+        {
+          "h": "สิ่งที่ต้องติดตามต่อ",
+          "p": "- **Form 4 ของ CFO:** ถ้ายื่นตามมาจะบอกจำนวนหุ้นและราคาที่ขายจริง - **ความคืบหน้าดีล Iridium:** เป็นเหตุผลหลักข้อหนึ่งที่ Yorkville Ives ใช้ ถ้าดีลติดขัดในขั้นตอนกำกับดูแล เหตุผลข้อนี้จะอ่อนลง - **กำหนดการ Neutron:** ยังเป็นตัวแปรที่สำคัญที่สุดต่อการรับงานขนาดกลางที่อาจย้ายมาจาก Falcon 9 - **โบรกเกอร์อื่นจะตามหรือไม่:** หลังขึ้นมา 6 วัน ราคาหุ้นห่างจากเป้า 80 ดอลลาร์น้อยลง ถ้าไม่มีการปรับเป้าขึ้นเพิ่ม ส่วนต่างที่ \"ยังเหลือ\" ตามมุมมองนักวิเคราะห์ก็แคบลงตามไปด้วย"
+        }
+      ],
+      "quote": "เรามองว่าสัปดาห์นี้มีสองสัญญาณที่ดูขัดกันแต่อธิบายได้ ฝั่งนักวิเคราะห์ภายนอกมองว่า Rocket Lab เป็นผู้ได้ประโยชน์จากการเปลี่ยนโครงสร้างอุตสาหกรรมกลาโหมและอวกาศ ส่วนฝั่งผู้บริหารยังขายหุ้นตามตารางที่วางไว้ตั้งแต่กลางปี การขายตามแผนไม่ได้สื่อถึงมุมมองต่อธุรกิจโดยตรง แต่ก็ไม่ได้เป็นสัญญาณยืนยันด้านบวก จุดที่ชี้ขาดจริงยังเป็นเรื่องเดิม คือ Neutron จะบินได้ตามกำหนดหรือไม่ และดีล Iridium จะเปลี่ยนโครงสร้างรายได้ได้แค่ไหน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Yorkville Ives เริ่มให้ความเห็นต่อ RKLB เมื่อ 3 ธ.ค. ด้วย Outperform เป้า 80 ดอลลาร์ และจัดเป็นหุ้นเด่นคู่กับ SpaceX และ MP Materials หุ้นขึ้น 6 วันติดรวมราว 31% ปิดที่ 60.13 ดอลลาร์ (Trefis) แต่ในสัปดาห์เดียวกัน CFO ยื่น Form 144 แจ้งขาย 140,157 หุ้น ราว 7.6 ล้านดอลลาร์ ตามแผน 10b5-1 ขณะที่ Neutron ยังไม่บินจนถึงปี 2570 และบริษัทยังขาดทุน",
+      "stats": [
+        {
+          "label": "6 วันทำการ ถึง 3 ธ.ค.",
+          "value": "ราว +31% ปิด 60.13 ดอลลาร์",
+          "change": "มูลค่าตลาดราว 3.92 หมื่นล้านดอลลาร์"
+        },
+        {
+          "label": "3 ธ.ค. ระหว่างวัน",
+          "value": "ราว +5% ที่ 61.37 ดอลลาร์ (24/7 Wall St. / Yahoo Finance)",
+          "change": ""
+        },
+        {
+          "label": "Yorkville Ives (3 ธ.ค.)",
+          "value": "Outperform ราคาเป้าหมาย 80 ดอลลาร์",
+          "change": "ส่วนต่างราว 33% จากราคาปิด 60.13"
+        },
+        {
+          "label": "CFO Adam Spice Form 144 (1 ธ.ค.)",
+          "value": "140,157 หุ้น ราว 7.6 ล้านดอลลาร์ ที่ราว 54 ดอลลาร์",
+          "change": "ราว 0.02% ของหุ้นทั้งหมด"
+        },
+        {
+          "label": "สัปดาห์นี้ถึงเช้า 4 ธ.ค.",
+          "value": "RKLB ราว +18% / SpaceX ราว +4% (TipRanks)",
+          "change": ""
+        },
+        {
+          "label": "4 ธ.ค.",
+          "value": "-4.61% ที่ 57.36 ดอลลาร์ (Tickeron — ยังไม่มีแหล่งอื่นยืนยัน)",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "A 6-Day Winning Streak Has Rocket Lab Stock Up 31% — Trefis",
+          "url": "https://www.trefis.com/stock/rklb/articles/631282/a-6-day-winning-streak-has-rocket-lab-stock-up-31/2026-12-04"
+        },
+        {
+          "text": "Yorkville Ives Initiates Coverage Of RKLB Stock — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/yorkville-ives-initiates-coverage-of-rklb-stock-highlights-market-s-recognition-of-generational-shift-in-us-military-space-technology/cN55DxCR9A1"
+        },
+        {
+          "text": "Yorkville Ives Initiates Coverage Of RKLB Stock — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/yorkville-ives-initiates-coverage-rklb-174720510.html"
+        },
+        {
+          "text": "Rocket Lab initiated with an Outperform at Yorkville Ives — TipRanks (The Fly)",
+          "url": "https://www.tipranks.com/news/the-fly/rocket-lab-initiated-with-an-outperform-at-yorkville-ives-thefly-news"
+        },
+        {
+          "text": "Rocket Lab (NASDAQ:RKLB) Stock Rated \"Strong-Buy\" in New Coverage at Yorkville Ives — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-rocket-lab-nasdaq-rklb-stock-rated-strong-buy-in-new-coverage-at-yorkville-ives-2026-12-04/"
+        },
+        {
+          "text": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-rocketlab-cfo-sell-shares-traders-weigh-upside-against-spacex/cN5TRWGR9Yf"
+        },
+        {
+          "text": "Rocket Lab CFO Adam Spice Files Form 144 for $7.61M Option Exercise & Sale — The Filing Fool",
+          "url": "https://www.thefilingfool.com/filing/0001950047-26-011742"
+        },
+        {
+          "text": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/"
+        },
+        {
+          "text": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rises-5-ast-175426818.html"
+        },
+        {
+          "text": "Why RKLB and ASTS Stocks Are Climbing Faster Than SpaceX Despite Nvidia Orbital AI News — TipRanks",
+          "url": "https://www.tipranks.com/news/why-rklb-and-asts-stocks-are-climbing-faster-than-spacex-despite-nvidia-orbital-ai-news"
+        },
+        {
+          "text": "Why Is Rocket Lab Corporation (RKLB) Stock Down -4.61% Today? — Tickeron",
+          "url": "https://tickeron.com/blogs/why-is-rocket-lab-corporation-rklb-stock-down-4-61-today-54312/"
+        }
+      ]
+    },
+    "tags": [
+      "อวกาศ",
+      "Rocket Lab",
+      "Yorkville Ives",
+      "Neutron",
+      "Iridium",
+      "Insider Selling",
+      "SpaceX"
+    ],
+    "agent": "hanako"
   }
 ];
