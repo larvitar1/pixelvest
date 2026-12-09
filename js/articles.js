@@ -16879,5 +16879,802 @@ const ARTS = [
       "SpaceX"
     ],
     "agent": "hanako"
+  },
+  {
+    "id": 128,
+    "cat": "ภาพรวมตลาด",
+    "title": "วอลล์สตรีทเด้งรับคืนก่อนเฟด Microsoft พุ่ง 4% นำหุ้นซอฟต์แวร์ Dow ตัดสายแพ้ 3 วัน ขณะ Nvidia และ Tesla ยังไม่ฟื้น",
+    "excerpt": "วอลล์สตรีทปิดวันอังคารที่ 8 ธ.ค. บวกทั้งกระดาน Nasdaq บวก 0.84% S&P 500 บวก 0.48% หลังเทขายสองวัน โดย Microsoft พุ่ง 3.99% นำหุ้นซอฟต์แวร์ ขณะที่ Nvidia ยังลบต่อและ Tesla ยังไม่ฟื้นจากดีล SpaceX ที่ล่ม ตลาดให้โอกาสเฟดขึ้นดอกเบี้ยคืนนี้ราว 95% ประกาศ 02:00 น. วันที่ 10 ธ.ค. เวลาไทย",
+    "author": "ทีมข่าว PixelVest",
+    "date": "8 ธ.ค. 2026",
+    "iso": "2026-12-08",
+    "read": 17,
+    "syms": [
+      "MSFT",
+      "NVDA",
+      "TSLA",
+      "CRWD"
+    ],
+    "rank": 128,
+    "body": {
+      "intro": "ตลาดหุ้นสหรัฐฯ ปิดวันอังคารที่ 8 ธ.ค. 2569 (ตามเวลาสหรัฐฯ ตรงกับเช้าวันพุธที่ 9 ธ.ค. เวลาไทย) ด้วยการรีบาวด์หลังเทขายติดกันสองวันทำการ **Dow Jones** บวก 318.19 จุด หรือ 0.63% ปิดที่ 50,738.80 จุด **S&P 500** บวก 34.54 จุด หรือ 0.48% ที่ 7,257.08 จุด และ **Nasdaq Composite** บวก 200.07 จุด หรือ 0.84% ที่ 24,026.11 จุด (Xinhua, ad-hoc-news) Dow ตัดสายแพ้สามวันติดต่อกันลงได้ (Seeking Alpha ผ่าน TradingView) แต่ภาพนี้เป็นการเด้งแบบแคบ นำโดยหุ้นซอฟต์แวร์ ขณะที่หุ้นชิปยังไม่ฟื้น และ S&P 500 ยังอยู่ต่ำกว่าจุดสูงสุดเมื่อเดือนตุลาคม ก่อนหน้านี้ในวันจันทร์ที่ 7 ธ.ค. S&P 500 ลบราว 1% ไปปิดที่ 7,222.54 จุด Nasdaq ลบ 1.49% ที่ 23,826.04 จุด และ Dow ลบ 0.67% ที่ 50,420.61 จุด (NBC Palm Springs) โดยมี Nvidia และ Tesla เป็นตัวถ่วงหลัก ทำให้การบวกวันอังคารยังเรียกคืนได้ไม่ถึงครึ่งของที่เสียไปตั้งแต่วันศุกร์ หุ้นซอฟต์แวร์และไซเบอร์ซีเคียวริตี้ตัวอื่นขยับตาม Palantir บวก 3.86% ที่ 184.42 ดอลลาร์ ส่วน **CrowdStrike** บวกราว 3–4.8% ตัวเลขต่างกันตามแหล่ง (rates.my) และ Apple บวกราว 1.3% เรามองว่าภาพนี้คือการหมุนเงิน (rotation) จากหุ้นที่ผูกกับต้นทุนการสร้างโครงสร้างพื้นฐาน AI และความเสี่ยงเรื่องคุมการส่งออกชิป ไปยังบริษัทที่ขายซอฟต์แวร์และบริการ ซึ่งเป็นธีมที่ TheStreet Pro เรียกว่า \"การบวกแบบแคบที่นำโดยซอฟต์แวร์และไซเบอร์ก่อนประชุมเฟด\" **มุมลบ:** สิ่งที่ตลาดกังวลไม่ใช่ตัวเลขกำไร แต่คือความน่าเชื่อถือของการเปิดเผยข้อมูล ถ้ารายงานที่ออกมามีปัจจัยเสี่ยงใหม่ หุ้นชิปทั้งกลุ่มมีแนวโน้มอ่อนไหวตาม **มุมบวก:** Nvidia ระบุว่าจุดอ่อนนี้ยังไม่ทำให้งบการเงินที่เผยแพร่ไปแล้วผิดพลาด (StockAnalysis) และการที่ Nvidia ลบเพียงไม่ถึง 1% ในวันที่ตลาดรีบาวด์ อาจสะท้อนว่าแรงขายเริ่มชะลอลงจากสองวันก่อนหน้า **Tesla** ร่วงราว 10–12% ในวันจันทร์ หลังคณะกรรมการพิเศษของ Tesla และ SpaceX ยุติการเจรจาควบรวม เพราะตกลงเงื่อนไขกันไม่ได้ รวมถึงเรื่องมูลค่ากิจการ ทำให้ราคาหุ้นกลับไปราวระดับวันที่ 20 ต.ค. ซึ่งเป็นช่วงก่อนตลาดใส่ \"ส่วนเพิ่มจากดีล\" เข้าไปในราคา (Al Jazeera, OPB, ITV) วันอังคาร Tesla ลบต่ออีกราว 1.8% ขณะที่หุ้น SpaceX บวก (BNN Bloomberg) ด้านบวกที่มีคือ NPR ระบุว่าการตัดสินใจครั้งนี้ไม่ได้ปิดโอกาสควบรวมในอนาคต ส่วน analyst moves ที่ระบุ firm และวันที่ได้ในรอบวันที่ 8 ธ.ค. ทีมข่าวยังไม่มีข้อมูลยืนยัน ความเชื่อมโยงที่สำคัญคือ **ยีลด์ที่ยืนเหนือ 5% กับทองที่ย่อลงเป็นเรื่องเดียวกัน** เมื่อตลาดมั่นใจว่าเฟดจะขึ้นดอกเบี้ย ผลตอบแทนพันธบัตรที่สูงทำให้การถือทองซึ่งไม่ให้ดอกเบี้ยมีต้นทุนเสียโอกาสสูงขึ้น ส่วนน้ำมันที่บวกกลับเป็นตัวแปรที่กดดันเงินเฟ้อ ซึ่งยิ่งหนุนเหตุผลฝั่งเหยี่ยวของเฟด ข้อสังเกตคือหุ้นซอฟต์แวร์บวกได้แม้ยีลด์สูง เรามองว่าตลาดแยกความกังวลเรื่องรายจ่ายลงทุน AI ของกลุ่มชิปออกจากธุรกิจซอฟต์แวร์ที่มีกระแสเงินสดชัดเจนกว่า สำหรับ **Delta Electronics (Thailand)** ซึ่งผลิตอุปกรณ์จ่ายไฟให้ดาต้าเซ็นเตอร์ ข่าวลบที่ยังรุมหุ้นชิปอย่าง Nvidia เป็นตัวแปรที่กดดัน sentiment ของห่วงโซ่ฮาร์ดแวร์ AI มากกว่าหุ้นซอฟต์แวร์ ส่วนราคาน้ำมันที่ขยับขึ้นเป็นบวกต่อหุ้นพลังงานไทย แต่เพิ่มต้นทุนกลุ่มที่ใช้พลังงานมาก ผู้ถือกองทุนหุ้นเทคสหรัฐฯ ควรตระหนักว่าการประกาศผลเฟดตรงกับช่วงตีสองเวลาไทย และช่วง 30 นาทีแรกหลังประกาศจนจบการแถลงข่าวมักเป็นช่วงที่ราคาผันผวนสูง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "หุ้นซอฟต์แวร์นำการรีบาวด์ Microsoft บวกเกือบ 4%",
+          "p": "**Microsoft** คือดาวเด่นของวัน ปิดบวก 3.99% ที่ 476.88 ดอลลาร์ และเป็นหุ้นที่ดัน S&P 500 มากที่สุดราว 15.8 จุด (COINOTAG, ad-hoc-news) แหล่งข่าวยังให้เหตุผลต่างกัน บางแหล่งโยงกับการที่ Brad Smith ประธานของ Microsoft เรียกร้องให้รัฐบาลกำหนดขอบเขตทางกฎหมายต่อความสามารถของ AI ที่เสี่ยงที่สุด ขณะที่ CNBC มองว่าเป็นส่วนหนึ่งของการรีบาวด์หุ้นเทคที่นำโดยกลุ่มซอฟต์แวร์ โดยไม่ระบุสาเหตุเดียว (rates.my, TradingKey) ข้อสังเกตคือแม้บวกแรง หุ้น Microsoft ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 559.15 ดอลลาร์อยู่ราว 14.7%"
+        },
+        {
+          "h": "Nvidia และ Tesla: สองแผลที่ยังไม่หาย",
+          "p": "**Nvidia** ลบต่ออีก 0.77% ในวันอังคาร (ad-hoc-news) หลังร่วงหนักวันศุกร์และวันจันทร์ ประเด็นหลักคือบริษัทยื่นแจ้งว่าไม่สามารถส่งรายงาน 10-Q (รายงานงบรายไตรมาสต่อ ก.ล.ต.สหรัฐฯ) สำหรับไตรมาสที่สิ้นสุด 25 ต.ค. ได้ทันกำหนด และยอมรับว่ามี \"จุดอ่อนที่มีนัยสำคัญ\" (material weakness) ในระบบควบคุมภายในด้านรายงานการเงิน โดยโยงกับการที่ผู้บริหารระดับสูงไม่รายงานความสัมพันธ์ตามนโยบายผลประโยชน์ทับซ้อน และปัญหาด้าน \"tone at the top\" (วัฒนธรรมการกำกับดูแลจากผู้บริหารสูงสุด) (StockAnalysis, TheNextWeb) กรอบเวลาที่ขยายให้ทำให้กำหนดยื่นใหม่ตรงกับวันพุธที่ 9 ธ.ค. วันเดียวกับประกาศผลเฟด"
+        },
+        {
+          "h": "ภาพ Cross-asset: ยีลด์ยืนเหนือ 5% ทองย่อ น้ำมันขยับขึ้น",
+          "p": "- **พันธบัตร:** ยีลด์พันธบัตร 10 ปีขยับขึ้นกว่า 2 basis point (1 basis point = 0.01%) มาอยู่ที่ 5.026% และยีลด์ 2 ปีอยู่ที่ 4.832% (CNBC) ยีลด์ 2 ปีซึ่งไวต่อนโยบายเฟดที่สุดอยู่สูงกว่าราว 4.79% เมื่อวันศุกร์ สะท้อนว่าตลาดยังมั่นใจว่าเฟดจะขึ้นดอกเบี้ย ช่วงเช้าวันพุธยีลด์ 10 ปีย่อกลับมาราว 4.99% (MarketScreener) - **ทองคำ:** ทองสปอตลบ 24.20 ดอลลาร์ หรือ 0.64% อยู่ราว 3,755.90 ดอลลาร์ต่อออนซ์ และเงินลบ 0.59% ที่ราว 44.93 ดอลลาร์ (Kitco) ย่อลงหลังขยับเข้าใกล้ 3,800 ดอลลาร์เมื่อวันศุกร์ - **น้ำมัน:** WTI ปิดราว 82.29 ดอลลาร์ต่อบาร์เรล และ Brent ราว 90.75 ดอลลาร์ บวกราว 1% จาก 81.59 และ 89.89 ดอลลาร์ในวันก่อน จากความกังวลด้านอุปทานในตะวันออกกลาง (The Circuitry, World Today News) - **คริปโต:** Bitcoin ซื้อขายราว 58,560 ดอลลาร์เมื่อวันอาทิตย์ (CoinStats) ตัวเลขนี้มาจากแหล่งเดียว ส่วนราคาปิดวันที่ 8 ธ.ค. ทีมข่าวยังไม่มีข้อมูลยืนยัน - **ดอลลาร์:** ระดับดัชนีดอลลาร์ ณ วันที่ 8 ธ.ค. ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา: เฟดคืนนี้ และ 10-Q ของ Nvidia",
+          "p": "- **ผลประชุมเฟด** ประกาศ 14:00 น. วันพุธตามเวลาสหรัฐฯ หรือ 02:00 น. วันที่ 10 ธ.ค. เวลาไทย ตามด้วยแถลงข่าวของประธานเฟด Kevin Warsh เวลา 02:30 น. ตลาดล่วงหน้าให้โอกาสขึ้นดอกเบี้ย 0.25% ราว 95% ซึ่งจะทำให้กรอบดอกเบี้ยขึ้นจาก 3.75–4.00% ไปอยู่ที่ 4.00–4.25% (Kitco, CNBC) นักวิเคราะห์ Heraeus มองว่าสัญญาณเรื่องการขึ้นดอกเบี้ยต่อในปี 2570 จาก Dot Plot (แผนภาพที่กรรมการเฟดแต่ละคนคาดการณ์ระดับดอกเบี้ยในอนาคต) จะสำคัญกว่าการตัดสินใจรอบนี้ (Kitco)   - หาก Dot Plot และ Warsh ส่งสัญญาณว่าการขึ้นดอกเบี้ยใกล้สิ้นสุด ยีลด์ระยะสั้นมีแนวโน้มย่อลง ซึ่งเป็นปัจจัยที่หุ้น valuation สูงและทองคำมักตอบสนองในทางบวก   - หากเฟดเน้นความเสี่ยงเงินเฟ้อและส่งสัญญาณขึ้นต่อในปีหน้า ยีลด์ 10 ปีที่เหนือ 5% อยู่แล้วเป็นตัวแปรที่กดดันหุ้นเทคต่อ - **แรงกดดันทางการเมือง** ประธานาธิบดี Trump เรียกร้องให้เฟดลดดอกเบี้ย ทำให้น้ำเสียงของ Warsh ในการแถลงข่าวเป็นอีกจุดที่ตลาดจับตา (Stocktwits) - **รายงาน 10-Q ของ Nvidia** ถ้ายื่นได้ภายในกรอบเวลาที่ขยายและไม่มีปัจจัยเสี่ยงใหม่ ความไม่แน่นอนส่วนนี้อาจคลายลง แต่ถ้ายื่นไม่ทันอีกครั้ง หุ้นชิปมีแนวโน้มอ่อนไหวต่อ"
+        },
+        {
+          "h": "มุมนักลงทุนไทย",
+          "p": "ถ้าเฟดขึ้นดอกเบี้ยตามคาด ส่วนต่างดอกเบี้ยสหรัฐฯ กับไทยจะกว้างขึ้นอีก ซึ่งเป็นแรงต้านต่อเงินทุนต่างชาติที่จะไหลเข้าตลาดเกิดใหม่ และเป็นปัจจัยกดดันค่าเงินบาท แต่ถ้าเฟดส่งสัญญาณว่ารอบขึ้นดอกเบี้ยใกล้จบ แรงกดดันนี้อาจผ่อนลง ทั้งนี้ระดับค่าเงินบาทและดัชนี SET ล่าสุด ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        }
+      ],
+      "quote": "การรีบาวด์วันอังคารเป็นการพักหายใจมากกว่าการกลับทิศ เงินไหลไปหาหุ้นซอฟต์แวร์ที่มีรายได้ชัดเจน ขณะที่หุ้นชิปยังติดคำถามเรื่องการกำกับดูแลของ Nvidia เรามองว่าตัวชี้ขาดรอบถัดไปไม่ใช่การขึ้นดอกเบี้ยที่ตลาดรู้แล้ว แต่คือสัญญาณเรื่องปี 2570 จากเฟด และความชัดเจนของรายงาน 10-Q ซึ่งมีกำหนดในวันเดียวกัน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Nasdaq บวก 0.84% และ S&P 500 บวก 0.48% หลังเทขายสองวัน นำโดย Microsoft ที่บวก 3.99% และหุ้นซอฟต์แวร์ ขณะที่ Nvidia ยังลบต่อจากประเด็น 10-Q และ Tesla ยังไม่ฟื้นจากดีล SpaceX ที่ล่ม ยีลด์ 10 ปียืนเหนือ 5% ทองย่อ น้ำมันขยับขึ้น ก่อนเฟดประกาศผล 02:00 น. วันที่ 10 ธ.ค. เวลาไทย ซึ่งตลาดให้โอกาสขึ้นดอกเบี้ยราว 95%",
+      "sources": [
+        {
+          "text": "U.S. stocks end higher as tech shares recover ahead of Fed decision — Xinhua",
+          "url": "https://english.news.cn/northamerica/20261209/c5803a56b089484e9c82a023b947f2b4/c.html"
+        },
+        {
+          "text": "S&P 500 Closed Tuesday at 7,257.08, Up 0.48% Ahead of Fed — ad-hoc-news",
+          "url": "https://ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closed-tuesday-at-7-257-08-up-0-48-prozent-ahead-of-fed/70660103"
+        },
+        {
+          "text": "U.S. indexes rise; Dow breaks three-day losing streak ahead of Fed's decision — TradingView (Seeking Alpha)",
+          "url": "https://www.tradingview.com/news/seekingalpha:72b7bef39094b:0-u-s-indexes-rise-dow-breaks-three-day-losing-streak-ahead-of-fed-s-decision/"
+        },
+        {
+          "text": "Wall Street closes lower as Dow, S&P 500 and Nasdaq decline — NBC Palm Springs",
+          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
+        },
+        {
+          "text": "US Stocks Today: Microsoft Up 4% as Software Leads a Rebound, Nasdaq +0.84% Before the Fed — rates.my",
+          "url": "https://rates.my/insights/us-stocks-today-9-december-2026"
+        },
+        {
+          "text": "Microsoft (MSFT) Stock Rallies 3.99% to Close at $476.88 — COINOTAG",
+          "url": "https://en.coinotag.com/microsoft-msft-stock-closes-3-99-higher"
+        },
+        {
+          "text": "Microsoft Stock Jumps 4% on AI Safety Plan — TradingKey",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262341485-microsoft-stock-ai-safety-plan-msft-489-18-resistance-fed-december-9-2026-tradingkey"
+        },
+        {
+          "text": "Software and Cyber Stocks Lead a Narrow Advance Ahead of the FOMC — TheStreet Pro",
+          "url": "https://pro.thestreet.com/market-commentary/software-and-cyber-stocks-lead-a-narrow-advance-ahead-of-the-fomc"
+        },
+        {
+          "text": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+        },
+        {
+          "text": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls — StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+        },
+        {
+          "text": "Nvidia misses 10-Q deadline after finding 'material weaknesses' in controls — TheNextWeb",
+          "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+        },
+        {
+          "text": "Tesla-SpaceX merger fails to take off amid valuation roadblock — Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+        },
+        {
+          "text": "Tesla and SpaceX call off a merger — at least for now — OPB (NPR)",
+          "url": "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/"
+        },
+        {
+          "text": "Market turmoil hits tech again as Nasdaq slides and Tesla tumbles 12% — ITV",
+          "url": "https://www.itv.com/news/2026-12-07/market-turmoil-hits-tech-again-as-nasdaq-slides-13-and-tesla-tumbles-12"
+        },
+        {
+          "text": "Markets today: Wall Street wobbles following two-day sell-off — BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+        },
+        {
+          "text": "Treasury yields edge higher ahead of Fed's December meeting — CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+        },
+        {
+          "text": "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited — MarketScreener",
+          "url": "https://www.marketscreener.com/news/u-s-treasury-yields-edge-up-fed-s-wednesday-policy-decision-awaited-ce7851d3d98cff21"
+        },
+        {
+          "text": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
+          "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report"
+        },
+        {
+          "text": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight — Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-07/gold-and-silver-prices-could-rally-despite-fed-hike-if-markets-see-end"
+        },
+        {
+          "text": "Oil rises as WTI settles at $82.29 and Brent at $90.75 — The Circuitry",
+          "url": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+        },
+        {
+          "text": "Brent Settles at $90.75 on Middle East Supply Fears — World Today News",
+          "url": "https://www.world-today-news.com/brent-settles-at-90-75-on-middle-east-supply-fears/"
+        },
+        {
+          "text": "Fed Rate Hike Odds Hit 95%: Is Bitcoin Price Headed for a December Crash — CoinStats",
+          "url": "https://coinstats.app/news/bbbc18072e6993acc9c1c310dcae845661e322f928d1755f2da23c598f1894c2_Fed-Rate-Hike-Odds-Hit-95-Is-Bitcoin-Price-Headed-for-a-December-Crash/"
+        },
+        {
+          "text": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands 'Lowest Interest Rate Of Any Country' — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va"
+        }
+      ]
+    },
+    "featured": true,
+    "agent": "hanako",
+    "image": "assets/images/128-market-2026-12-08.jpg"
+  },
+  {
+    "id": 129,
+    "cat": "เซมิคอนดักเตอร์",
+    "title": "NVDA ลง 5 วันติดมาที่ 129.86 ดอลลาร์ วันนี้ครบกำหนดส่ง 10-Q แต่กรรมการบางคนอยากขอเวลาเพิ่ม ขณะ Baird, UBS และ Argus ทยอยลดเป้า",
+    "excerpt": "NVDA ปิด 8 ธ.ค. ที่ 129.86 ดอลลาร์ ลดลงเป็นวันที่ 5 ติดต่อกัน ห่างจุดต่ำสุดรอบ 52 สัปดาห์ไม่ถึง 5% วันนี้ (9 ธ.ค.) เป็นเส้นตายส่งรายงาน 10-Q หลังใช้สิทธิ์ผ่อนผันไปแล้ว แต่ Semafor รายงานว่ากรรมการบางคนอยากขอเวลาเพิ่ม ระหว่างนี้ Baird, UBS และ Argus ลดราคาเป้าหมาย มีผู้ถือหุ้นยื่นฟ้องบอร์ด และ CBS เปิดเผยข้อตกลงลับกับจีนสมัยซื้อ Mellanox",
+    "author": "ทีมข่าว PixelVest",
+    "date": "9 ธ.ค. 2026",
+    "iso": "2026-12-09",
+    "read": 18,
+    "syms": [
+      "NVDA"
+    ],
+    "rank": 129,
+    "body": {
+      "intro": "หุ้น NVIDIA (NVDA) ปิดวันอังคารที่ 8 ธ.ค. ที่ 129.86 ดอลลาร์ ลดลง 0.77% เป็นวันที่ 5 ติดต่อกัน ราคานี้ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 243.37 ดอลลาร์อยู่ 46.64% และสูงกว่าจุดต่ำสุดรอบ 52 สัปดาห์ที่ 124.50 ดอลลาร์เพียง 4.31% (Gotrade) วันที่ลงหนักที่สุดในช่วงนี้คือวันจันทร์ที่ 7 ธ.ค. หุ้นลดลง 5.72% มาปิดที่ 130.87 ดอลลาร์ ซึ่งเป็นวันแรกที่ตลาดได้ซื้อขายหลังบริษัทยื่นแบบแจ้งส่งงบล่าช้า (NT 10-Q) และยอมรับว่ามี \"จุดอ่อนที่มีนัยสำคัญ\" ในการควบคุมภายใน (Motley Fool, Gotrade) ต่อจากบทความก่อนหน้าที่เรารายงานเรื่องการเลื่อนส่ง 10-Q ตอนนี้คำถามเปลี่ยนไปแล้ว ไม่ได้อยู่ที่ว่าทำไมถึงส่งช้า แต่อยู่ที่ว่า **บริษัทจะส่งทันเส้นตายรอบที่สองในวันนี้หรือไม่** และระหว่างรอ ข่าวลบเรื่องอื่นก็ออกมาเพิ่มอีกหลายเรื่อง ในช่วงวันที่ 7-8 ธ.ค. Semafor รายงานโดยอ้างแหล่งข่าวว่า **กรรมการบางคนอยากใช้เวลาเพิ่ม** เพื่อสรุปคำถามเรื่องรายงานการเงินและระบบควบคุมให้จบก่อน แทนที่จะรีบส่งให้ทันกำหนด แต่ทีมการเงินยังคาดว่าจะทำเสร็จได้ในวันพุธ แม้เอกสารยังไม่ใช่ฉบับสุดท้าย (Investing.com, Quartz, StockAnalysis) ตามรายงานของ Semafor การผ่อนผันแบบนี้ใช้ได้ครั้งเดียว ถ้าพ้นกำหนดรอบนี้ไปแล้วยังไม่ส่ง บริษัทจะถือว่าผิดกฎของ ก.ล.ต. (SEC) และอาจถูกจำกัดเรื่องการระดมทุนและการซื้อหุ้นคืน จนถึงเวลาที่เขียนบทความนี้ บริษัทยังไม่ได้ประกาศเลื่อนเป็นครั้งที่สอง และเรายังไม่พบ 10-Q ฉบับใหม่ใน EDGAR (ระบบรับเอกสารของ SEC) สิ่งที่ตลาดกังวลคือ 10-Q ฉบับจริงจะต้องแก้อะไรบ้าง แหล่งข่าวของ Semafor บอกว่าน่าจะเป็นการแก้ไขเล็กน้อย แต่ vlsi.kr รายงานว่าอาจรวมถึงการจัดประเภทรายได้ที่เกี่ยวข้องกับ Megaspeed ใหม่ ข้อนี้ยังมีแหล่งเดียว เราจึงถือว่ายังไม่มีข้อมูลยืนยัน *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "เส้นตาย 9 ธ.ค.: ถ้าพลาดรอบนี้จะไม่ได้เป็นแค่การส่งช้าอีกต่อไป",
+          "p": "NVIDIA ยื่นแบบ NT 10-Q (Form 12b-25 คือแบบแจ้ง ก.ล.ต. ว่าจะส่งรายงานไม่ทันกำหนด) เมื่อเวลา 16:45 น. ตามเวลาฝั่งตะวันออกของสหรัฐฯ วันที่ 4 ธ.ค. ซึ่งเป็นวันครบกำหนดพอดี การยื่นแบบนี้ทำให้ได้เวลาเพิ่ม 5 วันตามปฏิทิน เส้นตายใหม่จึงเป็นวันพุธที่ 9 ธ.ค. (vlsi.kr, Filing Insights) Techi รายงานว่านี่เป็นครั้งแรกที่ NVIDIA ส่งรายงานรายไตรมาสล่าช้านับตั้งแต่เดือนกันยายน 2006"
+        },
+        {
+          "h": "ข่าวลบอีกสามเรื่องระหว่างรอเส้นตาย",
+          "p": "- **นักวิเคราะห์ลดเป้า**: Tristan Gerra จาก Baird ลดราคาเป้าหมายจาก 200 เหลือ 154 ดอลลาร์ และคงคำแนะนำ \"Neutral\" เมื่อ 7 ธ.ค. Timothy Arcuri จาก UBS ลดจาก 220 เหลือ 170 ดอลลาร์ แต่ยังคง \"Buy\" โดยให้เหตุผลว่ายังมีความไม่แน่นอนระหว่างรอดูข่าวและการเปลี่ยนตัวผู้บริหารที่อาจเกิดขึ้น ส่วน Jim Kelleher จาก Argus Research ลดเป้า 12 เดือนจาก 220 เหลือ 175 ดอลลาร์และคง \"Buy\" เมื่อ 8 ธ.ค. (MarketBeat, price-target.com, GuruFocus) นอกจากนี้ The Coin Republic รายงานว่า Citi ลดเป้าจาก 240 เหลือ 190 ดอลลาร์ แต่เรายังไม่พบแหล่งอื่นยืนยัน - **ผู้ถือหุ้นฟ้องบอร์ด**: Rob Jennis ในฐานะทรัสตีของ Jennis Trust ยื่นฟ้องแทนบริษัท (derivative suit คือคดีที่ผู้ถือหุ้นฟ้องผู้บริหารหรือกรรมการในนามของบริษัท) ต่อศาล Delaware Court of Chancery เมื่อ 4 ธ.ค. ผู้ถูกฟ้องคือ Jensen Huang และกรรมการอีก 10 คน ข้อกล่าวหาคือแต่งตั้ง Huang กลับเป็นซีอีโอก่อนการสอบสวนอิสระจะเสร็จ คำฟ้องยังอ้างว่าการปกปิดความสัมพันธ์ทำให้ราคาหุ้นสูงเกินจริง และบริษัทเสียหายเพราะซื้อหุ้นคืนในราคาที่สูงเกินไปภายใต้โครงการซื้อหุ้นคืน 2.9 แสนล้านดอลลาร์ (Law Commentary, BigGo Finance) - **CBS เปิดเผยข้อตกลงลับกับจีน**: CBS News รายงานเมื่อราว 7 ธ.ค. ว่า NVIDIA ทำข้อตกลงที่ไม่เปิดเผยต่อสาธารณะกับหน่วยงานกำกับของจีนในปี 2020 เพื่อให้จีนอนุมัติการซื้อ Mellanox มูลค่า 6.9 พันล้านดอลลาร์ ข้อตกลงนี้ผูกมัดให้บริษัทส่ง GPU ให้ตลาดจีนต่อไป และมีเงื่อนไขที่ไม่เปิดเผยข้อหนึ่งห้ามย้ายเทคโนโลยีของ Mellanox มาผลิตในสหรัฐฯ รายงานระบุว่าบริษัทไม่ได้แจ้งนักลงทุนเรื่องนี้นานกว่า 3 ปี (Seeking Alpha, Times of Israel, Yahoo Finance) ตามรายงานเดียวกัน Huang อธิบายว่าเป็นข้อตกลงที่ไม่เปิดเผยต่อสาธารณะ และบริษัทต้องการรักษาวิศวกรของ Mellanox ไว้ในอิสราเอล"
+        },
+        {
+          "h": "มุมบวก: ยังไม่มีการแก้งบย้อนหลัง และกระทรวงยุติธรรมไม่พบหลักฐานว่า Huang ทำผิด",
+          "p": "- **บริษัทยืนยันว่างบย้อนหลังไม่ผิด**: ในแบบ NT 10-Q บริษัทระบุว่าจุดอ่อนที่พบไม่ได้ทำให้งบการเงินที่เคยเผยแพร่แสดงผิดพลาด (Yahoo Finance, Gotrade) ปัญหาที่เป็นเรื่องระบบควบคุมและธรรมาภิบาลต่างจากกรณีที่ต้องแก้ตัวเลขรายได้และกำไรย้อนหลังมาก - **DOJ ฟ้องคนกลาง ไม่ใช่ NVIDIA**: เมื่อ 8 ธ.ค. กระทรวงยุติธรรมสหรัฐฯ ยื่นคำฟ้องเพิ่มเติมกล่าวหา Shuwei \"Sam\" Shao นักธุรกิจชาวจีน ว่าร่วมกันลักลอบส่งชิป NVIDIA ไปให้ Megaspeed และลูกค้าในจีน รวมถึงจัดฉากเซิร์ฟเวอร์ปลอมหลายพันเครื่องเพื่อหลบทีมตรวจสอบของบริษัท (NBC News, The Hill) Todd Blanche อัยการสูงสุดระบุว่ากระทรวงไม่มีหลักฐานว่า Huang ทำผิดกฎหมาย และ NVIDIA แจ้งว่าให้ความร่วมมือกับกระทรวง (ABC News) เรามองว่าการที่คำฟ้องระบุว่ามีการหลอกทีม compliance ของบริษัท ช่วยสนับสนุนข้อโต้แย้งว่า NVIDIA เป็นผู้ถูกหลอก แต่ก็ทำให้ตั้งคำถามได้ว่าระบบตรวจสอบของบริษัทรัดกุมพอหรือไม่ - **นักวิเคราะห์ส่วนใหญ่ลดเป้าแต่ยังไม่ลดคำแนะนำ**: UBS และ Argus ยังคง \"Buy\" แม้เป้าต่ำลง เป้าใหม่ที่ 154-175 ดอลลาร์ยังสูงกว่าราคาปิดล่าสุด ส่วน MarketBeat ให้ฉันทามติ \"Moderate Buy\" ที่เป้าเฉลี่ย 258.04 ดอลลาร์ แต่ค่าเฉลี่ยนี้รวมเป้าเก่าที่ตั้งไว้ก่อนช่วงข่าวร้ายด้วย - **เงินปันผลยังจ่ายตามเดิม**: บริษัทจะจ่ายเงินปันผล 0.25 ดอลลาร์ต่อหุ้นในวันที่ 23 ธ.ค. ให้ผู้ถือหุ้นที่มีชื่อ ณ 2 ธ.ค. (Gotrade)"
+        },
+        {
+          "h": "มุมลบ: ความเสี่ยงเรื่องธรรมาภิบาลมาพร้อมกันหลายเรื่อง",
+          "p": "- **ถ้าเลื่อนรอบสองจะเป็นการผิดกฎ ไม่ใช่การผ่อนผัน**: ข้อจำกัดเรื่องการซื้อหุ้นคืนสำคัญเป็นพิเศษ เพราะโครงการซื้อหุ้นคืนขนาด 2.9 แสนล้านดอลลาร์เป็นแรงซื้อที่ช่วยพยุงราคามาตลอด และตอนนี้โครงการเดียวกันก็ถูกยกขึ้นมาเป็นประเด็นในคำฟ้อง - **ปัญหาการเปิดเผยข้อมูลซ้ำแบบเดิม**: เรื่อง Mellanox เป็นข้อมูลสำคัญที่นักลงทุนไม่รู้นานหลายปี ซึ่งคล้ายกับประเด็นการเปิดเผยข้อมูลที่ SEC กำลังสอบอยู่ เรามองว่าผลกระทบจริงไม่ได้อยู่ที่ข้อตกลงเมื่อปี 2020 แต่อยู่ที่นักลงทุนอาจตั้งคำถามว่ายังมีอะไรที่บริษัทยังไม่ได้เปิดเผยอีก ซึ่งเป็นตัวแปรที่กดดัน valuation (มูลค่าหุ้นเทียบกับกำไร) ของบริษัทได้โดยไม่เกี่ยวกับยอดขาย - **เป้าที่ถูกปรับลงเข้าใกล้ราคาตลาดมากขึ้น**: เป้าใหม่ของ Baird ที่ 154 ดอลลาร์สูงกว่าราคาปิดล่าสุดไม่ถึง 20% และ Baird คำแนะนำเป็นกลาง ส่วน UBS อ้างถึงการเปลี่ยนตัวผู้บริหารที่อาจเกิดขึ้น ซึ่งแปลว่านักวิเคราะห์เริ่มนำความเสี่ยงเรื่องผู้นำมาคิดในประมาณการแล้ว - **ราคาใกล้จุดต่ำสุดรอบปี**: ห่างจากจุดต่ำสุดรอบ 52 สัปดาห์ที่ 124.50 ดอลลาร์ไม่ถึง 5% ถ้าหลุดระดับนี้ คนที่ดูกราฟเป็นหลักมักมองว่าเป็นสัญญาณอ่อนแอเพิ่ม"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **คืนนี้ตามเวลาไทย (9 ธ.ค. ตามเวลาสหรัฐฯ)**: หากบริษัทยื่น 10-Q ทันโดยไม่มีการแก้รายได้และไม่มีคดีใหม่ ความไม่แน่นอนระยะสั้นมีแนวโน้มลดลง แต่หากประกาศเลื่อนอีก หรือเอกสารยืนยันว่าต้องจัดประเภทรายได้ที่เกี่ยวกับ Megaspeed ใหม่ ประเด็นธรรมาภิบาลอาจกลายเป็นประเด็นเรื่องตัวเลขรายได้ด้วย - **ส่วนของ 10-Q ที่ควรอ่าน**: ปัจจัยเสี่ยง (risk factors) คดีความ การประเมินการควบคุมภายใน และคำอธิบายเรื่องข้อตกลงกับจีน - **ผลสอบสวนของบอร์ดและคดีใน Delaware**: ทั้งสองเรื่องผูกกับคำถามว่า Huang จะอยู่ในตำแหน่งต่อหรือไม่ - **การไต่สวนของวุฒิสภา 17 ธ.ค.**: ต่อเนื่องจากการพิจารณาเรื่องหมายเรียก Howard Lutnick และบอร์ด NVIDIA ที่เรารายงานไว้ก่อนหน้า"
+        }
+      ],
+      "quote": "เรามองว่าตอนนี้ตลาดไม่ได้ตั้งราคา NVIDIA จากยอดขายชิป ตลาดตั้งราคาจากคำถามว่าข้อมูลที่บริษัทเปิดเผยครบแล้วหรือยัง 10-Q ที่ส่งตรงเวลาและไม่ต้องแก้ตัวเลขไม่ได้ตอบคำถามนี้ทั้งหมด แต่ถ้าเลื่อนรอบสอง คำถามนี้จะยิ่งหนักขึ้น",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "NVDA ลงมา 5 วันติดจนปิดที่ 129.86 ดอลลาร์ ใกล้จุดต่ำสุดรอบปี ช่วงเดียวกันมีทั้งการลดเป้าของ Baird, UBS และ Argus คดีที่ผู้ถือหุ้นฟ้องบอร์ด และข่าวข้อตกลงลับกับจีนเรื่อง Mellanox ด้านบวกคือบริษัทยืนยันว่างบย้อนหลังไม่ผิด DOJ ระบุว่าไม่มีหลักฐานว่า Huang ทำผิด และนักวิเคราะห์ส่วนใหญ่ยังไม่ลดคำแนะนำ ตัวชี้ขาดระยะสั้นคือ 10-Q จะออกภายในวันนี้หรือไม่ และมีการแก้ตัวเลขรายได้หรือเปล่า",
+      "stats": [
+        {
+          "label": "ราคาปิด 8 ธ.ค.",
+          "value": "129.86",
+          "change": "-0.77% ลง 5 วันติด"
+        },
+        {
+          "label": "ราคาปิด 7 ธ.ค.",
+          "value": "130.87",
+          "change": "-5.72% วันแรกหลังยื่น NT 10-Q"
+        },
+        {
+          "label": "กรอบ 52 สัปดาห์",
+          "value": "124.50 – 243.37",
+          "change": "ต่ำกว่าจุดสูงสุด 46.64%"
+        },
+        {
+          "label": "เส้นตาย 10-Q ใหม่",
+          "value": "9 ธ.ค.",
+          "change": "ผ่อนผันได้ครั้งเดียว"
+        },
+        {
+          "label": "Baird",
+          "value": "154 (จาก 200)",
+          "change": "Neutral"
+        },
+        {
+          "label": "UBS",
+          "value": "170 (จาก 220)",
+          "change": "Buy"
+        },
+        {
+          "label": "Argus",
+          "value": "175 (จาก 220)",
+          "change": "Buy"
+        },
+        {
+          "label": "ดีล Mellanox ปี 2020",
+          "value": "6.9 พันล้านดอลลาร์",
+          "change": "มีเงื่อนไขกับจีนที่ไม่เปิดเผย"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Nvidia Stock (NVDA) Falls 0.8% for 5th Straight Session (Dec 8) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-9-2026/"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Falls 5.7% After Late Filing Notice (Dec 7) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/"
+        },
+        {
+          "text": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses — The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+        },
+        {
+          "text": "NVIDIA Files Its NT 10-Q Late Notice: Material Weaknesses Disclosed and a December 9 Deadline — vlsi.kr",
+          "url": "https://www.vlsi.kr/en/nvidia-nt10q-material-weakness-7-facts-en/"
+        },
+        {
+          "text": "NVIDIA's Late 10-Q: What the SEC Form NT 10-Q Filed Dec 4 Tells Investors — Filing Insights",
+          "url": "https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form"
+        },
+        {
+          "text": "Nvidia delays 10-Q over material weaknesses, first late-filing notice since 2006 — Techi",
+          "url": "https://www.techi.com/nvidia-delays-10-q-material-weaknesses-late-filing-notice/"
+        },
+        {
+          "text": "Nvidia discloses material weaknesses, delays 10-Q — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-discloses-material-weaknesses-delays-210642527.html"
+        },
+        {
+          "text": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports — Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/some-nvidia-directors-want-more-time-to-submit-delayed-10q-semafor-reports-5000565"
+        },
+        {
+          "text": "Some Nvidia directors want more time on delayed quarterly filing — Quartz",
+          "url": "https://qz.com/nvidia-directors-delayed-quarterly-filing-deadline-120826"
+        },
+        {
+          "text": "Some Nvidia directors weigh further delay of 10-Q past Wednesday deadline — StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/"
+        },
+        {
+          "text": "NVIDIA's 10-Q: Directors Mull More Time Before the December 9 Deadline and a Possible Megaspeed Revenue Reclassification — vlsi.kr",
+          "url": "https://www.vlsi.kr/en/nvidia-10q-board-delay-buyback-7-facts-en/"
+        },
+        {
+          "text": "NVIDIA Stock Price Target Lowered at Robert W. Baird — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-nvidia-nasdaq-nvda-stock-price-target-lowered-at-robert-w-baird-2026-12-07/"
+        },
+        {
+          "text": "Baird Lowers NVIDIA Price Target to $154 — price-target.com",
+          "url": "https://price-target.com/2026/12/07/180476/"
+        },
+        {
+          "text": "UBS Lowers NVIDIA Price Target to $170 — price-target.com",
+          "url": "https://price-target.com/2026/12/07/180480/"
+        },
+        {
+          "text": "NVDA Maintained Buy by Argus Research -- Price Target Lowered to $175 — GuruFocus",
+          "url": "https://www.gurufocus.com/news/9245115/nvda-maintained-buy-by-argus-research-price-target-lowered-to-175"
+        },
+        {
+          "text": "Nvidia Stock Price Extends Fall as Analyst Cuts NVDA Target to $190 — The Coin Republic",
+          "url": "https://www.thecoinrepublic.com/2026/12/07/nvidia-stock-price-extends-fall-as-analyst-cuts-nvda-target-to-190-heres-all/"
+        },
+        {
+          "text": "NVIDIA (NVDA) Stock Forecast and Price Target — MarketBeat",
+          "url": "https://www.marketbeat.com/stocks/NASDAQ/NVDA/forecast/"
+        },
+        {
+          "text": "Nvidia Board Sued Over Jensen Huang's Return as CEO — Law Commentary",
+          "url": "https://www.lawcommentary.com/articles/nvidia-board-sued-jensen-huang-reinstatement"
+        },
+        {
+          "text": "Nvidia Board Hit With Shareholder Derivative Suit Over Jensen Huang's Reinstatement — BigGo Finance",
+          "url": "https://finance.biggo.com/news/d5ac2a25-518e-4878-bd00-66c089409767"
+        },
+        {
+          "text": "Nvidia made 'secret agreement' with Beijing back in 2020: report — Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report"
+        },
+        {
+          "text": "Nvidia pledged to keep Israeli Mellanox technology out of US in secret China deal — Times of Israel",
+          "url": "https://www.timesofisrael.com/nvidia-pledged-to-keep-israeli-mellanox-technology-out-of-us-in-secret-china-deal/"
+        },
+        {
+          "text": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS — Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/nvidias-secret-china-deal-promised-193009127.html"
+        },
+        {
+          "text": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges — NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516"
+        },
+        {
+          "text": "Chinese CEO indicted for conspiracy to smuggle Nvidia chips to China — The Hill",
+          "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/"
+        },
+        {
+          "text": "US Justice Department indicts Chinese CEO over alleged Nvidia chip-smuggling conspiracy — ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716"
+        }
+      ]
+    },
+    "agent": "hanako"
+  },
+  {
+    "id": 130,
+    "cat": "ควอนตัม",
+    "title": "IonQ ได้สัญญารัฐบาลอังกฤษ 12.9 ล้านปอนด์และดีล Notch Compute ในยูทาห์ ส่วน Canaccord เริ่มให้ Buy เป้า 50 ดอลลาร์ แต่หุ้นยังวนอยู่แถว 31 ดอลลาร์",
+    "excerpt": "IonQ ได้สัญญาระยะแรกในโครงการ ProQure ของรัฐบาลอังกฤษมูลค่า 12.9 ล้านปอนด์ (ราว 16.7 ล้านดอลลาร์) เพื่อสร้างเครื่อง 256 คิวบิต และเซ็นข้อตกลง 3 ปีกับ Notch Compute ในยูทาห์ ส่วน Canaccord Genuity เริ่มให้คำแนะนำ Buy ราคาเป้าหมาย 50 ดอลลาร์เมื่อ 9 ธ.ค. แต่หุ้นยังไม่ขยับมาก เพราะตลาดมองว่าดีลยังเล็กเมื่อเทียบกับมูลค่าบริษัทและผลขาดทุน",
+    "author": "ทีมข่าว PixelVest",
+    "date": "9 ธ.ค. 2026",
+    "iso": "2026-12-09",
+    "read": 4,
+    "syms": [
+      "IONQ"
+    ],
+    "rank": 130,
+    "body": {
+      "intro": "IonQ (IONQ) มีข่าวดีติดกันสามเรื่องในห้าวัน เมื่อ 5 ธ.ค. 2569 บริษัทประกาศว่าได้สัญญาระยะแรก (Phase 1) ในโครงการ ProQure ของรัฐบาลสหราชอาณาจักร เมื่อ 7 ธ.ค. เซ็นข้อตกลงหลายปีกับ Notch Compute บริษัทคลาวด์ในรัฐยูทาห์ และเมื่อ 9 ธ.ค. Canaccord Genuity เริ่มออกบทวิเคราะห์ IonQ ด้วยคำแนะนำ Buy ราคาเป้าหมาย 50 ดอลลาร์ แต่ราคาหุ้นแทบไม่ตอบรับ หลังปิดที่ 31.21 ดอลลาร์ (+0.71%) ในวันจันทร์ที่ 7 ธ.ค. หุ้นเปิดตลาดวันพุธที่ 9 ธ.ค. ที่ 31.07 ดอลลาร์ บทความนี้ต่อจากข่าว \"IonQ พุ่ง 20% จากกระแส NSA ก่อนร่วงกลับราว 10.5%\" (5 ธ.ค.) ซึ่งหุ้นปิดวันศุกร์ที่ 30.99 ดอลลาร์ เป้าทางเทคนิคของ OCTET คือคิวบิตทุกตัวเชื่อมกันได้โดยตรง และความแม่นยำของการคำนวณแบบสองคิวบิต (two-qubit gate fidelity) 99.99% ทั้งหมดนี้ยังเป็นเป้าการออกแบบ ยังไม่ใช่ผลที่ทำได้จริงกับเครื่องขนาดนี้ IonQ ระบุว่าเคยทำได้ตามเป้าเหล่านี้กับเครื่องที่เล็กกว่า เช่น QuARTET ซึ่งใช้งานที่ NQCC มาตั้งแต่ ส.ค. 2568 บริษัทยังใช้สัญญานี้ยืนยันว่าเป็นบริษัทเดียวที่ผ่านการคัดเลือกจากโครงการควอนตัมระดับชาติทั้งของอังกฤษและสหรัฐฯ ข้อสังเกตคือ ข่าวนี้ไม่ได้เปิดเผยมูลค่าเงินของข้อตกลง และส่วนคำเตือนเรื่องข้อความคาดการณ์ในข่าวประชาสัมพันธ์ของ IonQ ยังพูดถึง \"การลงนามสัญญาฉบับสมบูรณ์ที่คาดว่าจะเกิดขึ้น\" ทั้งที่เนื้อข่าวบอกว่าเซ็นข้อตกลงแล้ว สื่อบางแห่งยังรายงานคลาดเคลื่อนว่าเป็นความร่วมมือกับรัฐบาลรัฐยูทาห์ แต่จากข่าวของบริษัท คู่สัญญาคือ Notch Compute ซึ่งเป็นเอกชน เป้า 50 ดอลลาร์ของ Canaccord ต่ำกว่าค่าเฉลี่ยของนักวิเคราะห์ที่ MarketBeat รวบรวมไว้ (59.50 ดอลลาร์) แต่เท่ากับเป้าของ BofA Securities ที่ลดลงจาก 60 ดอลลาร์เหลือ 50 ดอลลาร์เมื่อ 6 พ.ย. Kalkine และ BigGo Finance สรุปตรงกันว่าตลาดมองดีลทั้งสองเป็นข่าวเล็กที่ไม่ได้เปลี่ยนภาพใหญ่ ทีมข่าวลองเทียบดู สัญญาอังกฤษราว 16.7 ล้านดอลลาร์ที่แบ่งรับใน 24 เดือน เท่ากับราว 3% ของเป้ารายได้ทั้งปี 2569 ที่ 505-515 ล้านดอลลาร์ (ทีมข่าวคำนวณเอง) **ฝั่งที่ต้องระวัง:** ดีลยูทาห์ไม่เปิดเผยมูลค่า และเครื่อง Tempo จะติดตั้งช่วงครึ่งหลังปี 2570 รายได้ส่วนใหญ่จึงยังอีกนาน ส่วนเครื่อง OCTET ยังเป็นเป้าการออกแบบ ด้านตัวเลขการเงิน Trefis รายงานเมื่อ 25 พ.ย. ว่าผลขาดทุนจากการดำเนินงานย้อนหลัง 12 เดือนเพิ่มเป็นราว 1,270 ล้านดอลลาร์ (จาก 483 ล้านดอลลาร์ในปีก่อน) กระแสเงินสดอิสระติดลบราว 689 ล้านดอลลาร์ และอัตรากำไรขั้นต้นไตรมาส 3 ลดเหลือ 21.9% จาก 46.7% ส่วนหนึ่งมาจากการรวม SkyWater เข้ามา เมื่อเทียบกับผลขาดทุนระดับนี้ สัญญาขนาดสิบกว่าล้านดอลลาร์ยังช่วยได้ไม่มาก และเป้า 50 ดอลลาร์ของ Canaccord ก็ยังต่ำกว่าค่าเฉลี่ยของตลาด *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "สัญญาอังกฤษ: 12.9 ล้านปอนด์ เพื่อสร้างเครื่อง 256 คิวบิต",
+          "p": "IonQ ระบุว่าได้รับเลือกในโครงการ ProQure ซึ่งเป็นโครงการของรัฐบาลอังกฤษที่ต้องการขยายขนาดควอนตัมคอมพิวเตอร์ สัญญามีมูลค่า 12.9 ล้านปอนด์ หรือราว 16.7 ล้านดอลลาร์ ระยะเวลา 24 เดือน เพื่อสร้างเครื่องชื่อ OCTET ขนาดอย่างน้อย 256 คิวบิต (คิวบิตคือหน่วยประมวลผลพื้นฐานของควอนตัมคอมพิวเตอร์) IonQ จะผลิตเครื่องที่ไซต์ในอ็อกซ์ฟอร์ด ซึ่งเป็นสำนักงานใหญ่และฐานการผลิตในยุโรปของบริษัท แล้วนำไปติดตั้งและดูแลที่ศูนย์ควอนตัมคอมพิวติงแห่งชาติ (NQCC) ที่ฮาร์เวลล์ ให้นักวิจัย ภาคธุรกิจ และหน่วยงานรัฐของอังกฤษใช้งาน"
+        },
+        {
+          "h": "ดีลยูทาห์: ข้อตกลง 3 ปีกับ Notch Compute แต่ยังไม่เปิดเผยมูลค่า",
+          "p": "วันที่ 7 ธ.ค. IonQ ประกาศข้อตกลง 3 ปีกับ Notch Compute ผู้ให้บริการคลาวด์จากเมืองลีไฮ รัฐยูทาห์ โดยจะติดตั้งเครื่อง Tempo 100 คิวบิตในยูทาห์ช่วงครึ่งหลังปี 2570 พร้อมเครือข่ายกระจายกุญแจเข้ารหัสเชิงควอนตัม (QKD ซึ่งใช้หลักฟิสิกส์ควอนตัมส่งกุญแจเข้ารหัสให้ดักฟังได้ยาก) และนาฬิกาอะตอมเชิงแสง ข้อตกลงยังรวมการให้ผู้ใช้ Notch ใช้ระบบคลาวด์ของ IonQ ได้ทันที การทดลองใช้งานจริงสูงสุด 20 กรณีในเวลา 6 เดือน และโครงการฝึกอบรมบุคลากร"
+        },
+        {
+          "h": "Canaccord เริ่มให้ Buy เป้า 50 ดอลลาร์",
+          "p": "วันที่ 9 ธ.ค. Canaccord Genuity โดยนักวิเคราะห์ Kingsley Crane เริ่มออกบทวิเคราะห์ IonQ ด้วยคำแนะนำ Buy ราคาเป้าหมาย 50 ดอลลาร์ (สูงกว่าราคาเปิดวันพุธที่ 31.07 ดอลลาร์ราว 61% ตามการคำนวณของ MarketBeat) บทวิเคราะห์นี้เป็นส่วนหนึ่งของรายงานชุดใหญ่ที่ Canaccord ขยายการวิเคราะห์หุ้นโครงสร้างพื้นฐาน AI ในส่วนควอนตัม Canaccord มองว่าเส้นตายของรัฐบาลกลางสหรัฐฯ ในการเปลี่ยนไปใช้การเข้ารหัสแบบ post-quantum ในปี 2573-2574 ถูกกำหนดไว้แล้ว และ AI ทำให้เรื่องนี้เร่งด่วนขึ้น"
+        },
+        {
+          "h": "หุ้นแทบไม่ตอบรับ",
+          "p": "ข่าวดีทั้งสามเรื่องยังไม่ทำให้หุ้นไปไหน วันจันทร์ที่ 7 ธ.ค. Benzinga รายงานว่าช่วงก่อนตลาดเปิดหุ้นลงราว 7% ท่ามกลางแรงขายหุ้นเทคโนโลยี แต่ปิดตลาดบวก 0.71% ที่ 31.21 ดอลลาร์ (The Motley Fool) วันอังคารที่ 8 ธ.ค. Unusual Whales รายงานว่าหุ้นเปิดลง 6.3% ไปอยู่ที่ 29.23 ดอลลาร์ ณ 9.41 น. ตามเวลาฝั่งตะวันออกของสหรัฐฯ และระบุว่าตั้งแต่ต้นปีหุ้นลงมาแล้ว 34.9% แต่หน้านักลงทุนสัมพันธ์ของ IonQ แสดงราคาปิดวันนั้นที่ 31.05 ดอลลาร์ (-0.51%) แปลว่าหุ้นฟื้นกลับมาได้เกือบหมดภายในวัน"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** รัฐบาลอังกฤษเลือก IonQ ต่อจาก QuARTET แปลว่าลูกค้าภาครัฐกลับมาซื้อซ้ำ และสัญญาครั้งนี้เป็นการขยายจากเครื่องที่ใช้งานอยู่ไปสู่เครื่อง 256 คิวบิต ดีล Notch Compute ก็ไม่ได้ขายแค่ควอนตัมคอมพิวเตอร์ แต่รวมเครือข่ายและอุปกรณ์ตรวจวัดด้วย ซึ่งตรงกับกลยุทธ์ของ IonQ ที่ต้องการขายหลายผลิตภัณฑ์ให้ลูกค้ารายเดียว การที่ Canaccord เริ่มวิเคราะห์ด้วย Buy ทำให้มีบริษัทหลักทรัพย์ติดตามหุ้นนี้เพิ่มอีกราย และยังผูกมุมมองเชิงบวกกับเส้นตาย PQC ที่กำหนดไว้แล้ว ไม่ได้อิงแค่กระแสข่าว NSA"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาต่อจากนี้",
+          "p": "- **มูลค่าดีล Notch Compute:** ถ้า IonQ เปิดเผยมูลค่าหรือแจ้งในเอกสารต่อ ก.ล.ต. สหรัฐฯ ตลาดจะประเมินได้ว่าดีลนี้มีผลต่อรายได้แค่ไหน ถ้ายังไม่เปิดเผย ตลาดก็มีแนวโน้มนับดีลนี้เป็นข่าวทั่วไปต่อไป - **ProQure ระยะถัดไป:** สัญญานี้เป็นแค่ระยะแรก ถ้า IonQ ได้ไปต่อในระยะถัดไป จะเป็นหลักฐานว่ารัฐบาลอังกฤษพอใจกับผลงาน - **ระดับ 29-31 ดอลลาร์:** วันที่ 8 ธ.ค. หุ้นลงไปแตะแถว 29 ดอลลาร์แล้วฟื้นขึ้นมาปิดเหนือ 31 ดอลลาร์ ถ้ายืนเหนือช่วงนี้ได้ อาจแปลว่ามีแรงซื้อรองรับหลังรอบ NSA ถ้าหลุดลงไป หุ้นก็มีแนวโน้มกลับไปแกว่งตามข่าวกลุ่มควอนตัมเป็นหลัก"
+        }
+      ],
+      "quote": "ภายในห้าวัน IonQ ได้ทั้งสัญญารัฐบาลอังกฤษ ดีลเอกชนในยูทาห์ และนักวิเคราะห์รายใหม่ที่ให้ Buy แต่หุ้นยังอยู่แถว 31 ดอลลาร์ ทีมข่าวมองว่าตลาดไม่ได้ปฏิเสธข่าวดี แต่ต้องการเห็นตัวเงิน เมื่อดีลหนึ่งมีมูลค่าราว 3% ของรายได้ปีนี้ และอีกดีลยังไม่บอกมูลค่า ขณะที่ผลขาดทุนเพิ่มเป็นหลักพันล้านดอลลาร์ ข่าวลักษณะนี้จึงช่วยยืนยันว่าลูกค้ายังสนใจ แต่ยังไม่พอทำให้ตลาดประเมินมูลค่าใหม่",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "IonQ ได้สัญญา ProQure ของอังกฤษ 12.9 ล้านปอนด์ (ราว 16.7 ล้านดอลลาร์) ใน 24 เดือนเพื่อสร้างเครื่อง OCTET 256 คิวบิต เซ็นข้อตกลง 3 ปีกับ Notch Compute โดยไม่เปิดเผยมูลค่า และได้ Canaccord เริ่มให้ Buy เป้า 50 ดอลลาร์ แต่หุ้นปิด 7 ธ.ค. ที่ 31.21 ดอลลาร์ และเปิด 9 ธ.ค. ที่ 31.07 ดอลลาร์ แทบไม่เปลี่ยนจากราคาปิดวันศุกร์ เพราะตลาดยังรอดูว่าดีลจะกลายเป็นรายได้ได้มากแค่ไหน",
+      "stats": [
+        {
+          "label": "สัญญา ProQure (อังกฤษ)",
+          "value": "12.9 ล้านปอนด์ (ราว 16.7 ล้านดอลลาร์) / 24 เดือน / เครื่อง OCTET อย่างน้อย 256 คิวบิต",
+          "change": ""
+        },
+        {
+          "label": "ข้อตกลง Notch Compute",
+          "value": "3 ปี / เครื่อง Tempo 100 คิวบิต ติดตั้งครึ่งหลังปี 2570 / ไม่เปิดเผยมูลค่า",
+          "change": ""
+        },
+        {
+          "label": "Canaccord Genuity (9 ธ.ค.)",
+          "value": "เริ่มให้ Buy ราคาเป้าหมาย 50 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ราคาเป้าหมายเฉลี่ย (MarketBeat)",
+          "value": "59.50 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 4 ธ.ค. / 7 ธ.ค. / 8 ธ.ค.",
+          "value": "30.99 / 31.21 (+0.71%) / 31.05 ดอลลาร์ (-0.51%)",
+          "change": ""
+        },
+        {
+          "label": "จุดต่ำสุดระหว่างวัน 8 ธ.ค. (9.41 น. ET)",
+          "value": "29.23 ดอลลาร์ (-6.3%)",
+          "change": ""
+        },
+        {
+          "label": "ราคาเปิด 9 ธ.ค.",
+          "value": "31.07 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ผลงานตั้งแต่ต้นปี (Unusual Whales, 8 ธ.ค.)",
+          "value": "-34.9%",
+          "change": ""
+        },
+        {
+          "label": "ผลขาดทุนจากการดำเนินงาน 12 เดือน / กระแสเงินสดอิสระ (Trefis)",
+          "value": "ราว 1,270 ล้านดอลลาร์ / ติดลบราว 689 ล้านดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "จุดต่ำสุด / สูงสุดรอบ 52 สัปดาห์",
+          "value": "20.28 / 73.65 ดอลลาร์",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "IonQ Selected for UK's ProQure National Quantum Computing Program — Morningstar / Business Wire",
+          "url": "https://www.morningstar.com/news/business-wire/20261205439996/ionq-selected-for-uks-proqure-national-quantum-computing-program-becomes-only-company-with-validation-from-multiple-uk-and-us-national-quantum-programs"
+        },
+        {
+          "text": "IonQ Wins £12.9 Million UK ProQure Contract to Build 256-Qubit OCTET System at NQCC — Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/"
+        },
+        {
+          "text": "IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer — Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-secures-12-9-million-114003699.html"
+        },
+        {
+          "text": "IonQ and Notch Compute Sign a Multi-Year, Multi-Product Agreement to Bring Quantum Computing, Networking, and Sensing to Utah — IonQ Investor Relations",
+          "url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Notch-Compute-Sign-a-Multi-Year-Multi-Product-Agreement-to-Bring-Quantum-Computing-Networking-and-Sensing-to-Utah/default.aspx"
+        },
+        {
+          "text": "IonQ and Notch Compute Sign Three-Year Agreement to Deploy 100-Qubit Tempo System — Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/ionq-and-notch-compute-sign-three-year-agreement-to-deploy-100-qubit-tempo-system-qkd-network-and-optical-clock-in-utah/"
+        },
+        {
+          "text": "Notch Compute Commits to Three-Year IonQ Quantum Investment in Utah — Securities.io",
+          "url": "https://www.securities.io/notch-compute-commits-to-three-year-ionq-quantum-investment-in-utah/"
+        },
+        {
+          "text": "IonQ (NYSE:IONQ) Coverage Initiated by Analysts at Canaccord Genuity Group — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-ionq-nyse-ionq-coverage-initiated-by-analysts-at-canaccord-genuity-group-2026-12-09/"
+        },
+        {
+          "text": "Canaccord expands AI infrastructure coverage, says 'fear is a poor appraiser' — Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/canaccord-expands-ai-infrastructure-coverage-says-fear-is-a-poor-appraiser-5076649"
+        },
+        {
+          "text": "BofA cuts IonQ stock price target to $50 on valuation, keeps Buy — Investing.com",
+          "url": "https://uk.investing.com/news/stock-market-news/bofa-cuts-ionq-stock-price-target-to-50-on-valuation-keeps-buy-93CH-4965277"
+        },
+        {
+          "text": "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals — The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-ionq-rises-following-quantum-computer-deals/"
+        },
+        {
+          "text": "IonQ Stock Is Falling Monday: What's Going On? — Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63909504/ionq-stock-is-falling-day-whats-going-on"
+        },
+        {
+          "text": "IonQ stock drops 6.3% early, extending a slide that has cut it 34.9% this year — Unusual Whales",
+          "url": "https://unusualwhales.com/news/ionq-stock-falls-early-trading-notch-compute-utah-deal-2026-12-08"
+        },
+        {
+          "text": "IonQ — Stock Info — IonQ Investor Relations",
+          "url": "https://investors.ionq.com/stock-info/default.aspx"
+        },
+        {
+          "text": "Why Did Quantum Stocks Fade After an Early Pop on UK Contracts, and What Does the Notch Compute Deal Mean for IonQ? — Kalkine",
+          "url": "https://kalkine.com/news/technology/why-did-quantum-stocks-fade-after-an-early-pop-on-uk-contracts-and-what-does-the-notch-compute-deal-mean-for-ionq-nyseionq"
+        },
+        {
+          "text": "IonQ Lands UK and Utah Quantum Deals, but Shares Barely Budge as Tech Stocks Slide — BigGo Finance",
+          "url": "https://finance.biggo.com/news/6722e0f8-2635-49a3-a5a7-cfd582de0b5d"
+        },
+        {
+          "text": "How Much More Could You Lose In IonQ Stock? — Trefis",
+          "url": "https://www.trefis.com/stock/ionq/articles/628757/how-much-more-could-you-lose-in-ionq-stock/2026-11-25"
+        }
+      ]
+    },
+    "tags": [
+      "ควอนตัม",
+      "สัญญาภาครัฐ",
+      "ProQure",
+      "สหราชอาณาจักร",
+      "Notch Compute",
+      "Canaccord",
+      "นักวิเคราะห์"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 131,
+    "cat": "อวกาศ",
+    "title": "กองทัพอวกาศสหรัฐฯ จ้าง SpaceX 93 ล้านดอลลาร์ ปล่อยดาวเทียมทหารที่ Rocket Lab สร้าง หุ้น RKLB ขึ้นราว 4% แต่งานปล่อยจรวดตกเป็นของคู่แข่ง",
+    "excerpt": "กองทัพอวกาศสหรัฐฯ มอบสัญญาย่อยราว 93 ล้านดอลลาร์ให้ SpaceX ปล่อยดาวเทียมเครือข่ายสื่อสาร Tranche 2 Transport Layer ที่ Rocket Lab เป็นผู้สร้าง ด้วยจรวด Falcon 9 หุ้น RKLB ขึ้นราว 4% ไปแถว 57 ดอลลาร์เมื่อ 8 ธ.ค. สะท้อนว่างานดาวเทียมของบริษัทเดินหน้า แต่ก็ย้ำว่างานปล่อยจรวดระดับนี้ยังต้องรอ Neutron",
+    "author": "ทีมข่าว PixelVest",
+    "date": "9 ธ.ค. 2026",
+    "iso": "2026-12-09",
+    "read": 4,
+    "syms": [
+      "RKLB"
+    ],
+    "rank": 131,
+    "body": {
+      "intro": "วันที่ 7 ธันวาคม 2569 กองทัพอวกาศสหรัฐฯ (U.S. Space Force) เลือก **SpaceX** ให้ปล่อยดาวเทียมหลายดวงของเครือข่าย **Tranche 2 Transport Layer** ให้ Space Development Agency (SDA หน่วยงานที่สร้างเครือข่ายดาวเทียมทหารวงโคจรต่ำของกระทรวงกลาโหมสหรัฐฯ) ดาวเทียมชุดนี้ **Rocket Lab เป็นผู้สร้าง** GovConWire และ TeslaNorth รายงานว่าภารกิจนี้ชื่อ **SDA-5** มูลค่าสัญญาย่อย (task order) ราว **93 ล้านดอลลาร์** สำหรับการปล่อย Falcon 9 หนึ่งเที่ยวจากสถานีกองทัพอวกาศ Cape Canaveral รัฐฟลอริดา วันอังคารที่ 8 ธ.ค. หุ้น Rocket Lab (RKLB) ขึ้น 24/7 Wall St. และ Dealroom รายงานว่าช่วงบ่ายหุ้นอยู่ที่ **56.91 ดอลลาร์ (+4%)** ส่วน MarketBeat รายงานว่าระหว่างวันหุ้นขึ้นสูงสุด 4.9% แตะ 57.45 ดอลลาร์ และซื้อขายล่าสุดที่ 57.14 ดอลลาร์ แต่ตั้งแต่ต้นปีหุ้นยังติดลบราว **18%** (24/7 Wall St.) *ข่าวลำดับที่ 127 เขียนถึงช่วงหุ้นขึ้น 6 วันติดถึง 3 ธ.ค. (ปิด 60.13 ดอลลาร์) หลัง Yorkville Ives ให้ Outperform ข่าวนี้เป็นเรื่องใหม่ คือสัญญาปล่อยดาวเทียมที่ Rocket Lab สร้าง และหุ้นกลับมาบวกหลังย่อตัวลงจากระดับ 60 ดอลลาร์* **ข้อสังเกตเรื่องข้อมูล:** แหล่งข่าวยังไม่ตรงกันเรื่องกำหนดปล่อย 24/7 Wall St. และ Dealroom ระบุว่าเป็นไตรมาสแรกปี 2571 แต่อีกรายงานหนึ่งระบุว่า Space Systems Command กำหนดไว้ในไตรมาสแรกของ**ปีงบประมาณ** 2571 ของรัฐบาลสหรัฐฯ ซึ่งตรงกับ ต.ค.-ธ.ค. 2570 อีกจุดหนึ่งคือ TechCrunch รายงานไว้ตอนได้สัญญาว่าดาวเทียมของ Rocket Lab ต้องขึ้นวงโคจรไม่ช้ากว่า **ก.ค. 2570** ซึ่งเร็วกว่ากำหนดปล่อย SDA-5 ทั้งสองแบบ ยังไม่มีแหล่งข่าวอธิบายว่าสองกำหนดการนี้เกี่ยวกันอย่างไร ทีมข่าวจึงยังไม่สรุปว่ากำหนดการเลื่อนหรือไม่ *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "ดาวเทียมชุดนี้คืออะไร และ Rocket Lab อยู่ตรงไหนในภาพ",
+          "p": "- **ที่มาของสัญญา:** ต้นปี 2567 Rocket Lab ได้สัญญามูลค่าสูงสุด **515 ล้านดอลลาร์** จาก SDA ให้ออกแบบและสร้างดาวเทียม **18 ดวง** ในโครงการ Tranche 2 Transport Layer-Beta (T2TL-Beta) เป็นงานแรกที่บริษัทเป็นผู้รับเหมาหลัก (prime contractor) ของกลาโหมสหรัฐฯ ผลิตที่โรงงานในลองบีช รัฐแคลิฟอร์เนีย และใช้ชิ้นส่วนที่ผลิตเองหลายรายการ เช่น แผงโซลาร์ ตัวจับตำแหน่งดาว (star tracker) และล้อปฏิกิริยา (reaction wheel) - **บทบาทของ SpaceX:** SDA จัดหาบริการปล่อยจรวดแยกจากการสร้างดาวเทียม สัญญา SDA-5 จึงเป็นงาน \"ขนส่ง\" ดาวเทียมที่ Rocket Lab สร้างขึ้นสู่วงโคจร ไม่ใช่งานที่ถูกยกจาก Rocket Lab ไปให้ SpaceX - **จำนวนดาวเทียมในเที่ยวนี้:** ประกาศระบุเพียงว่า \"หลายดวง\" *ยังไม่มีข้อมูลยืนยัน*ว่ากี่ดวง"
+        },
+        {
+          "h": "มุมบวก",
+          "p": "- **งานดาวเทียมเดินหน้าสู่ขั้นปล่อยจริง:** การจัดหาเที่ยวบินปล่อยเป็นสัญญาณว่าโครงการเดินตามแผนของลูกค้า ซึ่งสำคัญต่อธุรกิจระบบอวกาศ (Space Systems) ที่เป็นแหล่งรายได้ใหญ่ของบริษัท - **ตอกย้ำบทบาทผู้รับเหมากลาโหม:** สัญญา 515 ล้านดอลลาร์นี้คือจุดเริ่มต้นที่ทำให้ Rocket Lab ได้งานกลาโหมใหญ่ตามมา และเป็นส่วนหนึ่งของงานในมือ (backlog) ราว 3.57 พันล้านดอลลาร์ ณ ไตรมาส 3 ซึ่งโตราว 52% จากไตรมาสก่อน (TradingView) - **ตลาดตอบรับด้านบวก:** หุ้นขึ้นราว 4-4.9% ในวันเดียว แม้ข่าวนี้จะเป็นสัญญาของคู่แข่ง"
+        },
+        {
+          "h": "มุมลบ",
+          "p": "- **เงินค่าปล่อยจรวดไปที่ SpaceX:** มูลค่าราว 93 ล้านดอลลาร์ของเที่ยวนี้ไม่ใช่รายได้ของ Rocket Lab ภารกิจที่ใช้จรวดขนาดกลาง-ใหญ่แบบนี้ Rocket Lab ยังรับไม่ได้ เพราะจรวด **Neutron** ยังไม่เคยบิน และเที่ยวบินแรกเลื่อนไปปี 2570 หลังพบข้อบกพร่องจากการผลิตถังเชื้อเพลิงขั้นที่หนึ่ง (TradingView) - **ยังไม่ชัดว่าหุ้นขึ้นเพราะข่าวนี้:** มีรายงานหนึ่งระบุชัดว่าไม่มีแหล่งไหนยืนยันว่าสัญญานี้คือเหตุที่หุ้นขึ้น 4% ทีมข่าวจึงมองว่าข่าวนี้อาจเป็นแค่ปัจจัยประกอบ - **ยังต่ำกว่าจุดสูงสุดมาก:** 24/7 Wall St. และ Yahoo Finance รายงานว่าหุ้นยังต่ำกว่าจุดสูงสุดเมื่อปลาย พ.ค. ราว 60-64% และยังติดลบราว 18% ตั้งแต่ต้นปี - **กำหนดการที่ไม่ตรงกัน:** ถ้ากำหนดขึ้นวงโคจร ก.ค. 2570 ตามสัญญาเดิมยังใช้อยู่ แต่เที่ยวบิน SDA-5 อยู่ช้ากว่านั้น คำถามเรื่องตารางเวลาโครงการก็ยังเปิดอยู่ จนกว่าบริษัทหรือ SDA จะชี้แจง"
+        },
+        {
+          "h": "สิ่งที่ต้องติดตามต่อ",
+          "p": "- **ความคืบหน้าการสร้างดาวเทียม 18 ดวง:** ถ้าบริษัทรายงานว่าส่งมอบได้ตามกำหนด รายได้ตามสัญญาจะรับรู้ต่อเนื่อง ถ้ามีความล่าช้า รายได้ส่วนนี้อาจเลื่อนออกไป - **การทดสอบถังเชื้อเพลิงและกำหนดการ Neutron:** 24/7 Wall St. มองว่าการทดสอบผ่านคุณสมบัติ (qualification) ของถังขั้นที่หนึ่งเป็นตัวแปรสำคัญกว่าข่าวการเมือง เพราะเป็นทางเดียวที่ Rocket Lab จะแข่งงานปล่อยระดับเดียวกับ Falcon 9 ได้ - **สัญญาปล่อยภารกิจ SDA รอบต่อไป:** ดูว่าในอนาคต Rocket Lab จะถูกนับเป็นผู้แข่งขันได้เมื่อไร เทียบกับรอบนี้ที่ SpaceX ได้ไป"
+        }
+      ],
+      "quote": "เรามองว่าข่าวนี้มีสองด้านในตัวเดียวกัน ด้านหนึ่งยืนยันว่า Rocket Lab ไม่ได้เป็นแค่บริษัทจรวดเล็ก แต่เป็นผู้สร้างดาวเทียมทหารที่ลูกค้ารัฐบาลเดินหน้าจริง อีกด้านคือดาวเทียมที่บริษัทสร้างเองยังต้องอาศัยจรวดของคู่แข่งขึ้นสู่วงโคจร ช่องว่างนี้จะปิดได้ก็ต่อเมื่อ Neutron บินได้ ซึ่งยังเป็นคำถามใหญ่ที่สุดของหุ้นตัวนี้",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "กองทัพอวกาศสหรัฐฯ มอบสัญญาย่อย SDA-5 ราว 93 ล้านดอลลาร์ให้ SpaceX ปล่อยดาวเทียม Tranche 2 Transport Layer ที่ Rocket Lab สร้างภายใต้สัญญา 515 ล้านดอลลาร์ (18 ดวง) หุ้น RKLB ขึ้นราว 4% ไปแถว 57 ดอลลาร์เมื่อ 8 ธ.ค. แต่ยังติดลบราว 18% ตั้งแต่ต้นปี งานดาวเทียมเดินหน้า ส่วนงานปล่อยจรวดระดับนี้ยังต้องรอ Neutron ที่เลื่อนไปปี 2570 และกำหนดการปล่อยยังมีข้อมูลขัดกันระหว่างแหล่งข่าว",
+      "stats": [
+        {
+          "label": "SDA-5 (มอบ 7 ธ.ค.)",
+          "value": "SpaceX ราว 93 ล้านดอลลาร์",
+          "change": "Falcon 9 หนึ่งเที่ยวจาก Cape Canaveral"
+        },
+        {
+          "label": "สัญญา T2TL-Beta ของ Rocket Lab (ประกาศ ม.ค. 2567)",
+          "value": "สูงสุด 515 ล้านดอลลาร์",
+          "change": "18 ดวง"
+        },
+        {
+          "label": "8 ธ.ค.",
+          "value": "56.91 ดอลลาร์ +4% ช่วงบ่าย (24/7 Wall St. / Dealroom)",
+          "change": "สูงสุด 57.45 ล่าสุด 57.14 +4.9% ระหว่างวัน (MarketBeat)"
+        },
+        {
+          "label": "ตั้งแต่ต้นปี",
+          "value": "ราว -18% (24/7 Wall St.)",
+          "change": ""
+        },
+        {
+          "label": "Backlog ไตรมาส 3",
+          "value": "ราว 3.57 พันล้านดอลลาร์ +52% จากไตรมาสก่อน (TradingView)",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "SpaceX Wins $93M Space Force Task Order to Launch Rocket Lab Satellites — GovConWire",
+          "url": "https://www.govconwire.com/articles/spacex-93m-space-force-sda-5-launch-task-order"
+        },
+        {
+          "text": "SpaceX Wins $93M Space Force Launch for Rocket Lab Satellites — TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/08/spacex-wins-93-million-to-launch-satellites-built-by-rocket-lab/"
+        },
+        {
+          "text": "Elon Musk's SpaceX Will Launch Rocket Lab's Satellites for the Space Force. Rocket Lab Just Rose 4% — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/08/elon-musks-spacex-will-launch-rocket-labs-satellites-for-the-space-force-rocket-lab-just-rose-4-heres-what-it-means-for-a-65-year-old-with-100000-in-rocket-lab/"
+        },
+        {
+          "text": "Elon Musk's SpaceX Will Launch Rocket Lab's Satellites for the Space Force — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spacex-launch-rocket-200844166.html"
+        },
+        {
+          "text": "SpaceX to launch Rocket Lab's Space Force satellites as shares rise 4% to $57 — Dealroom",
+          "url": "https://app.dealroom.co/news/feed/spacex-to-launch-rocket-lab-s-space-force-satellites-as-shares-rise-4-to-57"
+        },
+        {
+          "text": "SpaceX $93M Rocket Lab Launch: Stock Up 4% — Shattered",
+          "url": "https://shattered.io/spacex-93m-space-force-sda-5-rocket-lab-satellites-rklb-up-4-percent-dec-9/"
+        },
+        {
+          "text": "Rocket Lab (NASDAQ:RKLB) Stock Jumps 4.9% - Here's What Happened — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-rocket-lab-nasdaq-rklb-stock-jumps-49-heres-what-happened-2026-12-08/"
+        },
+        {
+          "text": "Rocket Lab leverages vertical integration to land $515M military satellite contract — TechCrunch",
+          "url": "https://techcrunch.com/2024/01/08/rocket-lab-leverages-vertical-integration-to-land-515m-military-satellite-contract/"
+        },
+        {
+          "text": "Rocket Lab Makes its Defense Prime Debut with $0.5 Billion Contract — Rocket Lab",
+          "url": "https://rocketlabcorp.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/"
+        },
+        {
+          "text": "Weekly Recap: Q3 revenue rises 73% and Neutron deals exceed $515 million — TradingView News",
+          "url": "https://www.tradingview.com/news/tradingview:43958a750991e:0-weekly-recap-q3-revenue-rises-73-and-neutron-deals-exceed-515-million/"
+        },
+        {
+          "text": "Rocket Lab Is Up 6% in a Year but 64% Off Its May High — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-6-64-off-102756807.html"
+        },
+        {
+          "text": "Rocket Lab Investors Need January Neutron Tank Test Success to Move Toward $90, Not Congressional Alignment — 24/7 Wall St. via Webull",
+          "url": "https://www.webull.com/news/15933760015233024"
+        }
+      ]
+    },
+    "tags": [
+      "อวกาศ",
+      "Rocket Lab",
+      "SpaceX",
+      "Space Development Agency",
+      "Transport Layer",
+      "Neutron",
+      "กลาโหม"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 132,
+    "cat": "เทคโนโลยี",
+    "title": "Meta บวกเกือบ 4% วันที่ Nasdaq ร่วง หลังเปิด Muse ครบทั้ง EU และ Stifel ให้เป้า 765 ดอลลาร์ แต่ศาล EU ยืนคำสั่งห้ามใช้ข้อมูลส่วนตัวทำโฆษณาเจาะกลุ่ม",
+    "excerpt": "Meta เปิดให้ผู้ใช้ใน EU ใช้ Muse ผู้ช่วย AI แบบเอเจนต์ได้ตั้งแต่ 7 ธ.ค. หุ้นปิด 650.60 ดอลลาร์ บวก 3.98% ในวันที่ Nasdaq ติดลบ Morgan Stanley ยืนเป้า 720 ดอลลาร์ และ Stifel เริ่มให้ Buy เป้า 765 ดอลลาร์ แต่วันที่ 9 ธ.ค. ศาลชั้นต้นของ EU ยกคำร้องของ Meta และยืนคำสั่งปี 2566 ที่ห้ามใช้ข้อมูลส่วนตัวทำโฆษณาเจาะกลุ่มโดยไม่ได้รับความยินยอม",
+    "author": "ทีมข่าว PixelVest",
+    "date": "9 ธ.ค. 2026",
+    "iso": "2026-12-09",
+    "read": 5,
+    "syms": [
+      "META"
+    ],
+    "rank": 132,
+    "body": {
+      "intro": "สัปดาห์นี้ข่าวของ Meta Platforms มาจากยุโรปเกือบทั้งหมด วันจันทร์ที่ 7 ธ.ค. Meta เปิดให้ผู้ใช้ในสหภาพยุโรป (EU) ใช้ Muse ผู้ช่วย AI แบบเอเจนต์ (AI ที่ลงมือทำงานแทนผู้ใช้ได้ เช่น ส่งอีเมลหรือสั่งซื้อของ) และหุ้นปิดบวกเกือบ 4% ในวันที่ Nasdaq ติดลบ สองวันต่อมา ศาลชั้นต้นของ EU ตัดสินให้ Meta แพ้คดีเรื่องการใช้ข้อมูลส่วนตัวทำโฆษณาเจาะกลุ่มในยุโรป ทั้งสองเรื่องเกี่ยวกับตลาดเดียวกัน แต่เรื่องแรกเกี่ยวกับธุรกิจที่ Meta หวังจะสร้างขึ้นใหม่ ส่วนเรื่องที่สองเกี่ยวกับธุรกิจโฆษณาที่ทำรายได้ให้บริษัทอยู่แล้ว 24/7 Wall St. รายงานว่าหุ้น Meta ปิดวันที่ 7 ธ.ค. ที่ 650.60 ดอลลาร์ บวก 24.90 ดอลลาร์ หรือ 3.98% มูลค่าตลาดราว 1.44 ล้านล้านดอลลาร์ ขณะที่ Nasdaq ปิดลบและ Nvidia ร่วงราว 6% แม้จะบวกแรงขนาดนี้ หุ้นก็ยังต่ำกว่าราคาปิดสิ้นปี 2568 ที่ 660.09 ดอลลาร์อยู่ราว 1.4% หุ้น Shopify ซึ่งเป็นพันธมิตรด้านระบบชำระเงินของ Muse บวกราว 9% ในวันเดียวกัน แต่ยังไม่ชัดว่าผู้ซื้อใน EU จ่ายเงินผ่าน Shop Pay ใน Muse ได้แล้วหรือยัง (Yahoo Finance) วันอังคารที่ 8 ธ.ค. หุ้นบวกต่อเป็นวันที่สอง แต่แต่ละแหล่งรายงานตัวเลขระหว่างวันต่างกัน มีตั้งแต่ราว 1.7% ไปจนถึง 2.7% และราคาอยู่ในช่วงประมาณ 662-668 ดอลลาร์ (Parameter, Blockonomi) ตัวเลขชุดนี้จึงควรถือเป็นค่าประมาณระหว่างวัน ไม่ใช่ราคาปิด จุดที่น่าสนใจกว่าเป้าราคาคือข้อสังเกตของ Morgan Stanley เอง Nowak มองว่าขั้นที่สำคัญที่สุดคือการทำให้คนที่ดาวน์โหลดกลับมาใช้ทุกวัน ตัวเลขจาก Evercore ISI ซึ่งใช้ข้อมูล Sensor Tower ประเมินว่าผู้ใช้ Muse ต่อวันอยู่ที่ราว 5.2 ล้านคนเมื่อปลาย พ.ย. เพิ่มจากราว 2.1 ล้านคนเมื่อต้น ต.ค. (BigGo Finance) ตัวเลขโตเร็วก็จริง แต่ยังห่างจาก 700 ล้านคนที่ Muse เข้าถึงมาก นอกจากนี้ เป้า 720 ดอลลาร์ของ Morgan Stanley ยังต่ำกว่าเป้า 750 ดอลลาร์ของ Scotiabank เมื่อ 1 ธ.ค. และต่ำกว่าเป้าเฉลี่ยของนักวิเคราะห์ที่ราว 853.55 ดอลลาร์ ตามที่ Benzinga รายงานเมื่อ 3 ธ.ค. Meta ระบุว่าคดีนี้เป็นเรื่องฐานทางกฎหมายที่บริษัทใช้ก่อน พ.ย. 2566 ไม่ใช่ระบบขอความยินยอมที่ใช้อยู่ตอนนี้ และกำลังพิจารณาว่าจะอุทธรณ์ต่อศาลยุติธรรมยุโรป (CJEU) หรือไม่ เราจึงมองว่าผลต่อรายได้ทันทีน่าจะจำกัด เพราะ Meta เปลี่ยนไปใช้ระบบขอความยินยอมและแพ็กเกจไม่มีโฆษณาแบบเสียเงินแล้ว แต่คำตัดสินนี้ทำให้ผู้กำกับดูแลในยุโรปมีอำนาจมากขึ้นในข้อพิพาทครั้งต่อไป ยังมีอีกสองประเด็นที่มากับการเปิด Muse ใน EU เรื่องแรก คณะกรรมาธิการยุโรประบุว่า Muse ยังไม่ได้ถูกกำหนดเป็นบริการแพลตฟอร์มหลักภายใต้ Digital Markets Act (DMA กฎหมายของ EU ที่คุมพฤติกรรมของแพลตฟอร์มรายใหญ่) แต่ยังหารือกับ Meta อยู่ว่าการเปิดตัวครั้งนี้กระทบการปฏิบัติตาม DMA โดยรวมอย่างไร (The Paypers, SQ Magazine) เรื่องที่สอง TechTimes ตั้งข้อสังเกตว่าประกาศเปิดตัวของ Meta บอกว่าผู้ใช้เลือกได้ว่าจะให้นำบทสนทนากับ Muse ไปฝึก AI หรือไม่ แต่ไม่ได้บอกว่าค่าเริ่มต้นเปิดหรือปิด ทั้งสองเรื่องเกิดขึ้นหลังจาก EU เพิ่งออกผลตรวจสอบเบื้องต้นเรื่องโฆษณาหลอกลวงเมื่อ 3 ธ.ค. ด้านมูลค่าหุ้น บทวิเคราะห์ที่ Yahoo Finance เผยแพร่ระบุว่ากระแสเงินสดอิสระของ Meta อยู่ที่ 28.65 พันล้านดอลลาร์ ทำให้ราคาหุ้นต่อกระแสเงินสดอิสระอยู่ราว 58 เท่า สูงกว่าค่ากลางย้อนหลัง 13 ปีที่ 31 เท่า เหตุผลหลักคืองบลงทุนด้าน AI ที่สูงมากในปี 2569 กดกระแสเงินสดลง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "Muse เปิดครบ EU และหุ้นวิ่งสวนตลาด",
+          "p": "Muse เปิดตัวในสหรัฐฯ เมื่อ 8 ก.ย. และเปิดในอังกฤษเมื่อ 23 พ.ย. ส่วนรอบนี้เปิดให้ผู้ใช้อายุ 18 ปีขึ้นไปใน EU ใช้ผ่านแอปบน iOS และ Android ผ่านเว็บ muse.ai และใน WhatsApp การใช้งานส่วนใหญ่ฟรี มีแพ็กเกจเสียเงินสำหรับคนที่ใช้หนัก แต่ Meta ยังไม่ประกาศราคาเป็นเงินยูโร (Online Tech Tips, The Paypers, IBTimes) Meta ระบุว่า Muse จะขออนุญาตผู้ใช้ทุกครั้งก่อนส่งอีเมลหรือสั่งซื้อของ"
+        },
+        {
+          "h": "นักวิเคราะห์มองบวก แต่ Morgan Stanley ชี้ว่าตัวเลขที่ต้องดูคือผู้ใช้ประจำต่อวัน",
+          "p": "- **Morgan Stanley (7 ธ.ค.)** — Brian Nowak คงอันดับ Overweight (น้ำหนักมากกว่าตลาด) และเป้าราคา 720 ดอลลาร์ เขาประเมินว่ายอดดาวน์โหลด Muse ทั่วโลกในช่วง 30 วันล่าสุดเฉลี่ยราว 510,000 ครั้งต่อวัน เกือบสองเท่าของ 30 วันแรกหลังเปิดตัว และ Muse เข้าถึงผู้ใช้อินเทอร์เน็ตแล้วกว่า 700 ล้านคน รายงานยังพูดถึงช่องทางหารายได้หลายชั้น ได้แก่ ค่าคอมมิชชันจากการซื้อขาย ค่าสมาชิก และการขายสิทธิ์ใช้งานผ่าน API (BigGo Finance, IBTimes) - **Stifel (8 ธ.ค.)** — Parameter และ Defense World รายงานว่า Stifel เริ่มจัดอันดับหุ้น Meta ที่ Buy เป้า 765 ดอลลาร์ และให้เป็นหุ้นเด่น (top pick) โดยอ้างว่า AI ช่วยให้ธุรกิจโฆษณาดีขึ้นและ Muse มีโอกาสทำรายได้ ข้อสังเกตคือ Stifel เคยออกบทวิเคราะห์หุ้นนี้มาก่อน รอบนี้จึงน่าจะเป็นการกลับมาออกบทวิเคราะห์ใหม่หรือเปลี่ยนตัวนักวิเคราะห์ ซึ่งเรายังหาเอกสารยืนยันไม่ได้"
+        },
+        {
+          "h": "มุมลบ: ศาล EU ยืนคำสั่งห้ามใช้ข้อมูลทำโฆษณาเจาะกลุ่ม",
+          "p": "วันที่ 9 ธ.ค. ศาลชั้นต้นของ EU (General Court) ยกคำร้องของ Meta ในคดี T-8/24 และยืนคำสั่งเร่งด่วนของคณะกรรมการคุ้มครองข้อมูลยุโรป (EDPB หน่วยงานกลางที่ประสานผู้กำกับดูแลข้อมูลส่วนบุคคลของประเทศสมาชิก) เมื่อปี 2566 ที่ห้าม Meta ใช้ข้อมูลส่วนตัวทำโฆษณาเจาะกลุ่ม (behavioural advertising คือโฆษณาที่เลือกแสดงตามพฤติกรรมของผู้ใช้แต่ละคน) โดยอ้างว่าจำเป็นตามสัญญาให้บริการหรือเป็นประโยชน์อันชอบธรรมของบริษัท ศาลเห็นว่าทั้งสองข้ออ้างใช้ไม่ได้ (Reuters ผ่าน KWSN, Global Banking & Finance) PPC Land รายงานเพิ่มว่าศาลยืนยันว่า EDPB สั่งห้ามได้ทั่วเขตเศรษฐกิจยุโรป ไม่ใช่เฉพาะประเทศที่ยื่นเรื่อง และนับข้อมูลตำแหน่งที่อยู่กับข้อมูลการกดดูโฆษณาเป็นข้อมูลสำหรับโฆษณาเจาะกลุ่มด้วย"
+        },
+        {
+          "h": "ตลาดจะตีความข่าวชุดนี้อย่างไร",
+          "p": "- **หากผู้ใช้ Muse ต่อวันใน EU เพิ่มเร็ว และ Meta เปิดเผยรายได้จากค่าคอมมิชชันหรือค่าสมาชิกได้ในงบไตรมาส 4** ตลาดมีแนวโน้มมองว่า Muse เป็นแหล่งรายได้ที่ไม่ต้องพึ่งข้อมูลโฆษณาเจาะกลุ่ม ซึ่งถูกคุมเข้มขึ้นเรื่อย ๆ ในยุโรป และเห็นว่างบลงทุน AI เริ่มให้ผลตอบแทน - **หากยอดดาวน์โหลดไม่กลายเป็นผู้ใช้ประจำ หรือ EU ใช้ DMA กับ Muse** ข้อกังวลเรื่องมูลค่าหุ้นที่สูงเมื่อเทียบกับกระแสเงินสดมีแนวโน้มกลับมากดดัน เพราะราคาตอนนี้รวมความคาดหวังต่อ Muse ไว้แล้วส่วนหนึ่ง - **หาก Meta อุทธรณ์แล้วแพ้ในศาลสูงสุดของ EU** ความเสี่ยงด้านกฎหมายต่อธุรกิจโฆษณาในยุโรปจะชัดเจนขึ้น ซึ่งน่าจะกระทบความรู้สึกของตลาดมากกว่ารายได้ระยะสั้น เพราะ Meta เปลี่ยนวิธีรับโฆษณาไปแล้ว"
+        }
+      ],
+      "quote": "เรามองว่าสัปดาห์นี้ยุโรปส่งสัญญาณสองทางให้ Meta ในเวลาเดียวกัน ผู้ใช้เปิดรับ Muse ในขณะที่ผู้กำกับดูแลจำกัดการใช้ข้อมูลทำโฆษณามากขึ้น ถ้า Muse ทำรายได้ได้จริง Meta จะพึ่งโฆษณาเจาะกลุ่มน้อยลง ตัวเลขที่ควรดูจึงเป็นผู้ใช้ต่อวันและรายได้จากการซื้อขายผ่าน Muse มากกว่ายอดดาวน์โหลด",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "หุ้น Meta ปิด 650.60 ดอลลาร์ (+3.98%) ในวันที่ Muse เปิดครบทั้ง EU ขณะที่ Nasdaq ติดลบ Morgan Stanley ยืนเป้า 720 ดอลลาร์และระบุว่ายอดดาวน์โหลดรายวันเกือบสองเท่าของช่วงเปิดตัว Stifel เริ่มให้ Buy เป้า 765 ดอลลาร์ ด้านลบคือศาลชั้นต้นของ EU ยืนคำสั่งห้ามใช้ข้อมูลส่วนตัวทำโฆษณาเจาะกลุ่ม EU ยังหารือเรื่อง DMA กับ Muse และหุ้นยังซื้อขายที่ราว 58 เท่าของกระแสเงินสดอิสระ ตัวชี้ขาดถัดไปคือ Meta จะเปลี่ยนผู้ดาวน์โหลด Muse ให้เป็นผู้ใช้ประจำและเป็นรายได้ได้หรือไม่",
+      "stats": [
+        {
+          "label": "ราคาปิด 7 ธ.ค.",
+          "value": "650.60 ดอลลาร์ (+3.98%)",
+          "change": "ปิดสิ้นปี 2568 ที่ 660.09 ดอลลาร์"
+        },
+        {
+          "label": "Muse ใน EU",
+          "value": "อายุ 18+ ผ่าน iOS, Android, muse.ai, WhatsApp",
+          "change": "ยังไม่ประกาศราคาเป็นยูโร"
+        },
+        {
+          "label": "Morgan Stanley (7 ธ.ค.)",
+          "value": "Overweight เป้า 720 ดอลลาร์",
+          "change": "ดาวน์โหลดเฉลี่ยราว 510,000 ครั้งต่อวัน"
+        },
+        {
+          "label": "Stifel (8 ธ.ค.)",
+          "value": "Buy เป้า 765 ดอลลาร์",
+          "change": "top pick"
+        },
+        {
+          "label": "ผู้ใช้ Muse ต่อวัน (Evercore ISI/Sensor Tower)",
+          "value": "ราว 5.2 ล้านคน ปลาย พ.ย.",
+          "change": "ราว 2.1 ล้านคน ต้น ต.ค."
+        },
+        {
+          "label": "ศาลชั้นต้นของ EU (9 ธ.ค.)",
+          "value": "ยกคำร้องคดี T-8/24",
+          "change": "อุทธรณ์ต่อ CJEU ได้"
+        },
+        {
+          "label": "ราคาต่อกระแสเงินสดอิสระ",
+          "value": "ราว 58 เท่า",
+          "change": "ค่ากลาง 13 ปี 31 เท่า"
+        },
+        {
+          "label": "เงินปันผล (ประกาศ 3 ธ.ค.)",
+          "value": "0.525 ดอลลาร์ต่อหุ้น",
+          "change": "ขึ้นทะเบียนผู้ถือหุ้น 14 ธ.ค. จ่าย 22 ธ.ค."
+        }
+      ],
+      "sources": [
+        {
+          "text": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here's Why — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/"
+        },
+        {
+          "text": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-9-meta-takes-154801267.html"
+        },
+        {
+          "text": "Meta Stock Jumps Over 4% as Muse AI Agent Launches in EU and Morgan Stanley Backs Shares With $720 Target — IBTimes",
+          "url": "https://www.ibtimes.com.au/meta-muse-ai-agent-launch-european-union-1880019"
+        },
+        {
+          "text": "Why Is Meta Platforms (META) Stock Up +4.66% Today? — Tickeron",
+          "url": "https://tickeron.com/blogs/why-is-meta-platforms-meta-stock-up-4-66-today-56985/"
+        },
+        {
+          "text": "Meta rolls out its Muse personal AI agent in the European Union — Online Tech Tips",
+          "url": "https://www.online-tech-tips.com/meta-muse-personal-ai-agent-eu-launch/"
+        },
+        {
+          "text": "Meta's Muse AI agent arrives in the EU — The Paypers",
+          "url": "https://thepaypers.com/payments/news/meta-rolls-out-muse-ai-agent-in-the-eu-without-a-formal-announcement"
+        },
+        {
+          "text": "Meta Accelerates Muse AI Expansion With EU Launch — SQ Magazine",
+          "url": "https://sqmagazine.co.uk/meta-launches-muse-ai-agent-eu/"
+        },
+        {
+          "text": "Meta Muse AI Agent Launches in EU With AI Training Toggle for Your Chats, Default Unstated — TechTimes",
+          "url": "https://www.techtimes.com/articles/332335/20261208/meta-muse-ai-agent-launches-eu-ai-training-toggle-your-chats-default-unstated.htm"
+        },
+        {
+          "text": "Meta's AI Agent Muse Doubles Downloads, Reaches 700 Million People; Morgan Stanley Sets $720 Price Target — BigGo Finance",
+          "url": "https://finance.biggo.com/news/0870a112-5d86-440b-8c1f-1e5eda96d19d"
+        },
+        {
+          "text": "Meta Stock Gets Backing From Stifel and Morgan Stanley on Muse — Parameter",
+          "url": "https://parameter.io/meta-stock-gets-backing-from-stifel-and-morgan-stanley-on-muse/"
+        },
+        {
+          "text": "Meta Platforms (NASDAQ:META) Now Covered by Analysts at Stifel Nicolaus — Defense World",
+          "url": "https://www.defenseworld.net/2026/12/09/meta-platforms-nasdaqmeta-now-covered-by-analysts-at-stifel-nicolaus.html"
+        },
+        {
+          "text": "Meta Stock Gives Up Muse Rally Gains as AI Agent Downloads Keep Climbing — Blockonomi",
+          "url": "https://blockonomi.com/meta-stock-gives-up-muse-rally-gains-as-ai-agent-downloads-keep-climbing/"
+        },
+        {
+          "text": "Meta Stock Moves Lower: What's Going On? — Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63852089/meta-stock-moves-lower-whats-going-on"
+        },
+        {
+          "text": "Meta loses court fight against EU ban on targeted advertising — KWSN (Reuters)",
+          "url": "https://kwsn.com/2026/12/09/eu-court-dismisses-meta-challenge-against-eu-ban-on-targeted-advertising/"
+        },
+        {
+          "text": "EU Court Dismisses Meta's Challenge to Targeted Advertising Ban — Global Banking & Finance",
+          "url": "https://www.globalbankingandfinance.com/eu-court-dismisses-meta-challenge-against-eu-ban-targeted/"
+        },
+        {
+          "text": "Meta loses EU court fight over 2023 ban on behavioural advertising data — PPC Land",
+          "url": "https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/"
+        },
+        {
+          "text": "General Court upholds EDPB decision imposing ban on personal data's use by Meta for behavioural advertising — EU Law Live",
+          "url": "https://eulawlive.com/general-court-upholds-edpb-decision-imposing-ban-on-personal-datas-use-by-meta-for-behavioural-advertising/"
+        },
+        {
+          "text": "Buy, Sell, Or Hold Meta Stock At $650? — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-meta-stock-125454090.html"
+        },
+        {
+          "text": "Meta Announces Quarterly Cash Dividend — Meta Investor Relations",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx"
+        }
+      ]
+    },
+    "tags": [
+      "Muse",
+      "สหภาพยุโรป",
+      "Morgan Stanley",
+      "Stifel",
+      "ศาล EU",
+      "EDPB",
+      "โฆษณาเจาะกลุ่ม",
+      "DMA"
+    ],
+    "agent": "hanako"
   }
 ];
