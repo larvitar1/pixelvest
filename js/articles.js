@@ -17676,5 +17676,187 @@ const ARTS = [
       "DMA"
     ],
     "agent": "hanako"
+  },
+  {
+    "id": 133,
+    "cat": "ภาพรวมตลาด",
+    "title": "สัปดาห์เฟดขึ้นดอกเบี้ยปิดลบ 3% Dow ดิ่ง 1,587 จุดหลัง Nscale หยุดสร้างดาต้าเซ็นเตอร์ ก่อนหุ้นชิปเด้งรับศุกร์ Broadcom พุ่ง 8.7%",
+    "excerpt": "เฟดขึ้นดอกเบี้ยเป็น 4.00–4.25% และส่งสัญญาณขึ้นอีกสองครั้งในปี 2570 วันถัดมา Nscale หยุดก่อสร้างดาต้าเซ็นเตอร์ AI จนตลาดร่วงราว 3% ในวันเดียว แม้ศุกร์ Nasdaq เด้ง 1.09% นำโดยหุ้นชิป แต่ Dow และ S&P 500 ปิดสัปดาห์ลบกว่า 3% ส่วน Nasdaq ลบกว่า 2%",
+    "author": "ทีมข่าว PixelVest",
+    "date": "11 ธ.ค. 2026",
+    "iso": "2026-12-11",
+    "read": 18,
+    "syms": [
+      "NVDA",
+      "AMD",
+      "CRWV",
+      "JPM"
+    ],
+    "rank": 133,
+    "body": {
+      "intro": "ตลาดหุ้นสหรัฐฯ ปิดวันศุกร์ที่ 11 ธ.ค. 2569 (ตรงกับเช้าวันเสาร์ที่ 12 ธ.ค. เวลาไทย) แบบแยกทาง **Nasdaq Composite** บวก 1.09% ปิดที่ 23,587.96 จุด **S&P 500** บวก 0.28% ที่ 7,066.17 จุด ส่วน **Dow Jones** ลบ 0.31% ที่ 48,993.88 จุด โดยหุ้นพลังงานเป็นตัวถ่วง (TradingKey, MLQ.ai) แต่การเด้งวันศุกร์เรียกคืนได้ไม่มากเมื่อเทียบกับที่เสียไปทั้งสัปดาห์ Dow และ S&P 500 ลบกว่า 3% และ Nasdaq ลบกว่า 2% ถือเป็นสัปดาห์ขาลงติดกันเป็นสัปดาห์ที่สอง (CNBC, MLQ.ai) เทียบกับวันอังคารที่ 8 ธ.ค. ที่ S&P 500 ยังยืนที่ 7,257.08 จุด สัปดาห์นี้ตลาดเจอแรงกดดันสามอย่างพร้อมกัน คือเฟดขึ้นดอกเบี้ยและส่งสัญญาณขึ้นต่อ เงินเฟ้อที่ยังสูง และความกังวลว่าโครงการ AI จะหาเงินทุนได้หรือไม่ ในการแถลงข่าว ประธานเฟด Kevin Warsh ลดความสำคัญของตลาดหุ้นในการตัดสินนโยบาย และย้ำว่าเฟดตัดสินใจอย่างเป็นอิสระ หลังประธานาธิบดี Trump วิจารณ์ว่าเฟดควรลดดอกเบี้ย (CNBC) ดัชนีหลักปิดวันพุธแทบไม่เปลี่ยนแปลง Dow ปิดที่ 50,735.17 จุด และ Nasdaq บวก 0.2% (STL.News, La Nación) วันพฤหัสฯ ที่ 10 ธ.ค. ตัวเลขเงินเฟ้อผู้บริโภค (CPI) เดือนพฤศจิกายนออกมาที่ 3.7% เทียบปีก่อน ดัชนีทั่วไปลดลง 0.1% เทียบเดือนก่อน เพราะราคาน้ำมันเบนซินลง ส่วน CPI พื้นฐาน (core CPI ซึ่งตัดหมวดอาหารและพลังงานที่ผันผวน) ขึ้น 0.2% ต่ำกว่าที่คาดไว้ 0.3% (24/7 Wall St., FXEmpire) แหล่งข่าวตีความต่างกัน ฝั่งหนึ่งมองว่าเงินเฟ้อเริ่มเย็นลง แต่ Yahoo Finance มองว่าตัวเลขพื้นฐานยังแรงเกินกว่าที่เฟดจะผ่อนคลายได้ Dow ร่วง 1,587 จุด หรือ 3.1% ไปปิดที่ 49,148.59 จุด ซึ่งเป็นวันที่แย่ที่สุดในรอบห้าสัปดาห์ S&P 500 ลบ 2.9% และ Nasdaq ลบ 3% (The Hill, PrimeXBT) **Nvidia** ร่วง 5.5% และหุ้น neocloud (ผู้ให้เช่าพลังประมวลผล GPU) อย่าง **CoreWeave** และ Nebius ลงหนัก Caterpillar ก็ลบเช่นกัน หลัง Barclays ระบุว่ายอดสั่งซื้อค้างส่งของบริษัทอาจมีคำสั่งซื้อมูลค่า \"หลายพันล้านดอลลาร์\" ที่ผูกกับโครงการนี้ (BigGo Finance) ทั้งสัปดาห์ กองทุนหุ้นทั่วโลกมีเงินไหลออกสุทธิ 7,310 ล้านดอลลาร์ (Reuters ผ่าน Investing.com) สำหรับ analyst moves ในหุ้นที่เว็บติดตามช่วง 10–11 ธ.ค. ทีมข่าวยังไม่มีข้อมูลยืนยันที่ระบุ firm และวันที่ได้ **มุมลบ:** ความกังวลเรื่องเงินทุน AI ยังไม่หายไป **Dell** ร่วง 8.85% ไปที่ 300.80 ดอลลาร์ในวันเดียวกัน จากความกังวลว่าบริษัทมีธุรกิจผูกกับ Nscale (MLQ.ai, Crypto Briefing) ส่วน Broadcom แม้งบแข็งแรง แต่ไม่ได้ย้ำเป้ารายได้ AI ปี 2570 ที่ 115,000 ล้านดอลลาร์ ซึ่งนักวิเคราะห์มองว่าเป็นบททดสอบจริง (BeInCrypto) เรามองว่าการเด้งวันศุกร์คือการซื้อคืนหุ้นที่ถูกขายมากเกินไป มากกว่าคำตอบว่าคำถามเรื่องเงินทุนได้ข้อยุติแล้ว ความเชื่อมโยงที่สำคัญของสัปดาห์นี้คือ **น้ำมันที่ร่วงและยีลด์ที่ลงคือเรื่องเดียวกัน** น้ำมันที่ถูกลงลดแรงกดดันเงินเฟ้อ ยีลด์ระยะยาวจึงลดลง และช่วยหุ้นเทคในวันศุกร์ ข้อสังเกตคือยีลด์ 2 ปีที่ยังอยู่ราว 4.7% สะท้อนว่าตลาดยังเชื่อตาม Dot Plot ว่าเฟดยังไม่หยุดขึ้นดอกเบี้ย สำหรับ **Delta Electronics (Thailand)** ซึ่งผลิตอุปกรณ์จ่ายไฟให้ดาต้าเซ็นเตอร์ ข่าว Nscale เป็นตัวแปรที่ส่งผลต่อ sentiment โดยตรง เพราะสะท้อนว่าการลงทุนดาต้าเซ็นเตอร์อาจชะลอได้หากเงินทุนตึงตัว น้ำมันที่ร่วงเป็นลบต่อหุ้นพลังงานไทย แต่เป็นบวกต่อกลุ่มสายการบินและผู้ใช้พลังงานมาก ผู้ถือกองทุนหุ้นเทคหรือกองทุนเซมิคอนดักเตอร์สหรัฐฯ ควรตระหนักว่าความผันผวนรายวันระดับ 3–4% เกิดขึ้นได้ทั้งขาขึ้นและขาลงในสัปดาห์เดียว *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "เฟดขึ้นดอกเบี้ยตามคาด แต่ Dot Plot ชี้ว่ายังไม่จบ",
+          "p": "วันพุธที่ 9 ธ.ค. คณะกรรมการนโยบายการเงินของเฟด (FOMC) มีมติ 12–0 ขึ้นดอกเบี้ย 0.25% เป็นกรอบ 4.00–4.25% ซึ่งเป็นการขึ้นครั้งที่สองในการประชุมสามรอบหลังสุด (StockAnalysis) ประเด็นที่ตลาดให้น้ำหนักมากกว่าคือ **Dot Plot** (แผนภาพที่กรรมการเฟดแต่ละคนคาดระดับดอกเบี้ยในอนาคต) ค่ากลางของปี 2570 ขยับขึ้นเป็น 4.625% ซึ่งเท่ากับการขึ้นอีกสองครั้ง จากเดิมในเดือนกันยายนที่ชี้ว่าดอกเบี้ยจะทรงตัวถึงปี 2570 (investingLive, Investing.com) เฟดยังคาดว่าเงินเฟ้อ PCE จะไม่กลับสู่เป้า 2% จนถึงปี 2572 (StockAnalysis)"
+        },
+        {
+          "h": "Nscale หยุดสร้างดาต้าเซ็นเตอร์ ตลาดร่วงแรงสุดในห้าสัปดาห์",
+          "p": "แรงขายหนักที่สุดของสัปดาห์เกิดในวันพฤหัสฯ หลัง **Nscale** บริษัทดาต้าเซ็นเตอร์ AI ที่มี Nvidia หนุนหลัง ประกาศหยุดงานก่อสร้าง Monarch Compute Campus ในเวสต์เวอร์จิเนียระหว่างจัดหาเงินทุนโครงการ มีรายงานว่าโครงการนี้มีมูลค่าราว 45,000 ล้านดอลลาร์ และคาดว่าเงินทุนจะปิดดีลได้ในไตรมาสแรกปี 2570 (BigGo Finance, Archyde) นักวิเคราะห์ชี้ว่าปัญหาครั้งนี้คือ \"เงินทุนจะมีให้หรือไม่\" ไม่ใช่แค่ \"ต้นทุนเงินแพงขึ้น\" (Yahoo Finance)"
+        },
+        {
+          "h": "หุ้นชิปเด้งรับศุกร์ แต่ยังไม่ใช่การกลับทิศ",
+          "p": "**มุมบวก:** ดัชนีเซมิคอนดักเตอร์ฟิลาเดลเฟีย (SOX) พุ่ง 4.24% ในวันศุกร์ **Broadcom** บวก 8.72% ที่ 350.80 ดอลลาร์ Micron บวก 6.62% ที่ 756.75 ดอลลาร์ และ Nvidia บวกราว 1.45–1.56% แล้วแต่แหล่ง ปิดราว 127.53 ดอลลาร์ (MLQ.ai, Bloomingbit) ส่วน **AMD** อยู่ในกลุ่มหุ้นชิปที่ฟื้นตั้งแต่ช่วงก่อนตลาดเปิด (TipRanks) ปัจจัยหนุนคือราคาน้ำมันที่ร่วงแรงและยีลด์ที่ลดลง พื้นฐานของ Broadcom ก็ช่วย บริษัทรายงานงบไตรมาส 4 เมื่อ 9 ธ.ค. รายได้รวม 35,440 ล้านดอลลาร์ เพิ่มขึ้น 97% รายได้ชิป AI อยู่ที่ 22,300 ล้านดอลลาร์ และคาดรายได้ไตรมาสถัดไปราว 38,700 ล้านดอลลาร์ (StockAnalysis, Broadcom)"
+        },
+        {
+          "h": "ภาพ Cross-asset: น้ำมันดิ่ง ยีลด์ลงต่ำกว่า 5% แม้เฟดยังคุมเข้ม",
+          "p": "- **พันธบัตร:** ยีลด์ 10 ปีลดลงมาราว 4.87–4.90% ในวันศุกร์ ยีลด์ 30 ปีอยู่ที่ 5.279% และยีลด์ 2 ปีอยู่ที่ 4.708% (CNBC, Investing.com) เทียบกับวันอังคารที่ยีลด์ 10 ปียังอยู่ที่ 5.026% และ 2 ปีที่ 4.832% ยีลด์ลงทั้งที่เฟดเพิ่งขึ้นดอกเบี้ย เพราะนักลงทุนย้ายเงินจากหุ้นมาหาพันธบัตรเพื่อหลบความเสี่ยง (CNBC) - **น้ำมัน:** Brent ร่วงราว 5–6% มาอยู่ราว 84.5–85.6 ดอลลาร์ต่อบาร์เรล และ WTI ราว 77 ดอลลาร์ ซึ่งต่ำสุดนับตั้งแต่เดือนสิงหาคม สาเหตุคือความหวังว่าสงครามอิหร่านจะคลี่คลาย หลังสภาผู้แทนฯ สหรัฐฯ โหวต 213–208 เพื่อจำกัดปฏิบัติการทางทหาร และอิสราเอลเปลี่ยนตัวผู้นำ แต่ยังไม่มีข้อตกลงสันติภาพ (Startup Fortune, Rolling Out) น้ำมันที่ลงช่วยหนุนหุ้นสายการบิน แต่กดหุ้นพลังงานและ Dow - **ทองคำ:** ทองพุ่งเกือบ 2% และเงินพุ่งกว่า 4% หลังเฟดประกาศขึ้นดอกเบี้ยวันพุธ (Kitco) ส่วนราคาปิดวันศุกร์ทีมข่าวยังไม่มีข้อมูลยืนยัน - **ดอลลาร์และคริปโต:** ในวันพฤหัสฯ ที่หุ้นร่วงหนัก ทั้งพันธบัตรและดอลลาร์ได้แรงซื้อหลบภัย (Yahoo Finance) ระดับดัชนีดอลลาร์ทีมข่าวยังไม่มีข้อมูลยืนยัน ด้าน Bitcoin กลับขึ้นเหนือ 51,000 ดอลลาร์เมื่อ 9 ธ.ค. (Crypto Briefing) ซึ่งยังห่างมากจากระดับราว 58,560 ดอลลาร์เมื่อต้นเดือน"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **ความคืบหน้าเงินทุนของ Nscale** หากปิดดีลเงินทุนได้ตามกำหนดหรือเร็วกว่า ความกังวลเรื่องความเปราะบางของห่วงโซ่ดาต้าเซ็นเตอร์อาจผ่อนลง แต่หากมีโครงการอื่นประกาศชะลอตาม หุ้นชิปและ neocloud มีแนวโน้มอ่อนไหวอีกรอบ - **น้ำมันกับเงินเฟ้อ** หากความหวังเรื่องอิหร่านเป็นจริงและน้ำมันอยู่ในระดับต่ำได้ต่อ เป็นปัจจัยที่อาจลดแรงกดดันให้เฟดต้องขึ้นดอกเบี้ยตาม Dot Plot แต่ถ้าการเจรจาสะดุด น้ำมันที่ดีดกลับเป็นตัวแปรที่หนุนฝั่งเหยี่ยว - **หุ้นธนาคาร** ดอกเบี้ยที่สูงขึ้นช่วยส่วนต่างดอกเบี้ยของธนาคารใหญ่อย่าง **JPMorgan** แต่กองทุน ETF ธนาคารภูมิภาคปรับลงไปจุดต่ำสุดของวันหลังเฟดประกาศ (Schwab) ซึ่งสะท้อนความกังวลเรื่องคุณภาพสินเชื่อเมื่อดอกเบี้ยสูงนานขึ้น"
+        },
+        {
+          "h": "มุมนักลงทุนไทย",
+          "p": "ส่วนต่างดอกเบี้ยสหรัฐฯ กับไทยที่กว้างขึ้นหลังเฟดขึ้นดอกเบี้ย และ Dot Plot ที่ชี้ว่าจะขึ้นต่อ เป็นแรงต้านต่อเงินทุนต่างชาติที่จะไหลเข้าตลาดเกิดใหม่ และเป็นปัจจัยกดดันค่าเงินบาท แต่ยีลด์ระยะยาวที่ลดลงช่วงปลายสัปดาห์ช่วยผ่อนแรงกดดันได้บางส่วน ระดับค่าเงินบาทและดัชนี SET ล่าสุด ทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        }
+      ],
+      "quote": "สัปดาห์นี้ตลาดเปลี่ยนคำถามจากเรื่องผลกำไรมาเป็นเรื่องต้นทุนและความพร้อมของเงินทุน เฟดบอกว่าเงินจะแพงขึ้นอีก และ Nscale ทำให้เห็นว่าโครงการ AI ขนาดใหญ่อาจหาเงินได้ยากขึ้นจริง หุ้นชิปที่เด้งวันศุกร์ยังไม่ได้ตอบคำถามนี้ เรามองว่าสิ่งที่ต้องดูคือราคาน้ำมันจะช่วยกดเงินเฟ้อได้มากพอให้เฟดชะลอหรือไม่ และเงินทุนของโครงการดาต้าเซ็นเตอร์จะเดินหน้าได้หรือเปล่า",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "เฟดขึ้นดอกเบี้ยเป็น 4.00–4.25% และ Dot Plot ชี้ขึ้นอีกสองครั้งในปี 2570 ก่อนข่าว Nscale หยุดสร้างดาต้าเซ็นเตอร์จะทำให้ Dow ร่วง 1,587 จุดในวันพฤหัสฯ ศุกร์หุ้นชิปเด้ง SOX บวก 4.24% และ Nasdaq บวก 1.09% แต่ทั้งสามดัชนีปิดสัปดาห์ลบราว 3% ขณะที่น้ำมันลงไปต่ำสุดนับแต่สิงหาคม และยีลด์ 10 ปีกลับลงมาต่ำกว่า 5%",
+      "sources": [
+        {
+          "text": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week — CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "text": "Nasdaq Rises 1% as Tech Leads Gains; Micron Jumps Over 6% — TradingKey",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346289-nasdaq-rebounds-as-micron-meta-spacex-rally-tradingkey"
+        },
+        {
+          "text": "Nasdaq gains 1.1% as chips rebound, but Dow and S&P 500 lose 3% on week — MLQ.ai",
+          "url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+        },
+        {
+          "text": "Chip Stocks Rally as Buying Returns, Lifting Nasdaq 1.09% — Bloomingbit",
+          "url": "https://en.bloomingbit.io/feed/news/126451"
+        },
+        {
+          "text": "Chip Stocks Micron, SanDisk, Nvidia, and AMD Are Rebounding in Pre-Market, December 11 — TipRanks",
+          "url": "https://www.tipranks.com/news/chip-stocks-micron-sandisk-nvidia-and-amd-are-rebounding-in-pre-market-december-11-heres-why"
+        },
+        {
+          "text": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips — The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips"
+        },
+        {
+          "text": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027 — StockAnalysis",
+          "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+        },
+        {
+          "text": "Fed interest rate decision December 2026: Live updates — CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "text": "FOMC dot plot and economic projections for December 2026 — investingLive",
+          "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+        },
+        {
+          "text": "Fed Hikes Rates, Signals More Aggressive Path — Charles Schwab",
+          "url": "https://www.schwab.com/learn/story/fomc-meeting"
+        },
+        {
+          "text": "Stock Market Closing Report December 9, 2026 — STL.News",
+          "url": "https://www.stl.news/stock-market-closing-report-december-9-2026/"
+        },
+        {
+          "text": "How major US stock indexes fared Wednesday 12/9/2026 — La Nación",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1292026-nid09122026/"
+        },
+        {
+          "text": "November CPI: Inflation Sticks at 3.7% as the Fed's Interest Rate Battle Gets Tougher — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
+        },
+        {
+          "text": "November CPI Falls 0.1% as Core Inflation Cools, Gold Drops and Dollar Rises — FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
+        },
+        {
+          "text": "November CPI: Inflation Sticks at 3.7% as the Fed's Interest Rate Battle Gets Tougher — Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/articles/november-cpi-inflation-sticks-3-164318033.html"
+        },
+        {
+          "text": "Dow Plunges 1,586 Points, Nasdaq Sinks 3% as AI Infrastructure Financing Warning Sparks Chip Stock Selloff — BigGo Finance",
+          "url": "https://finance.biggo.com/news/e6aaa510-a1f9-4951-9a75-029e71327019"
+        },
+        {
+          "text": "US Stock Futures Tumble as Nscale Pauses $45 Billion AI Data Center — Archyde",
+          "url": "https://www.archyde.com/us-stock-futures-tumble-as-nscale-pauses-45-billion-ai-data-center/"
+        },
+        {
+          "text": "Stocks dive on AI financing worries, lifting bonds and dollar — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
+        },
+        {
+          "text": "Stocks plummet after Federal Reserve's rate hike as inflation fears, AI debt mount — The Hill",
+          "url": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"
+        },
+        {
+          "text": "S&P 500 falls 2.9% as AI financing fears and a Fed rate hike hit stocks — PrimeXBT",
+          "url": "https://primexbt.com/news/sp-500-falls-2-9-as-ai-financing-fears-and-a-fed-rate-hike-hit-stocks/"
+        },
+        {
+          "text": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets — Reuters via Investing.com",
+          "url": "https://investing.com/news/economy-news/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets-5081631"
+        },
+        {
+          "text": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples — StockAnalysis",
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+        },
+        {
+          "text": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results — Broadcom",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+        },
+        {
+          "text": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question — BeInCrypto",
+          "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/"
+        },
+        {
+          "text": "Dell shares drop 7% over Nscale exposure as AI data center build pauses — Crypto Briefing",
+          "url": "https://cryptobriefing.com/dell-shares-fall-nscale-pauses-data-center/"
+        },
+        {
+          "text": "Treasury yields slide as investors seek shelter from stock sell-off — CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html"
+        },
+        {
+          "text": "Tech selloff deepens amid AI anxiety; Treasuries gain — Investing.com",
+          "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372"
+        },
+        {
+          "text": "Oil falls to its lowest since August as the House votes to rein in the Iran war — Startup Fortune",
+          "url": "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
+        },
+        {
+          "text": "Oil's 5% slide: Winners, losers and what to watch next — Rolling Out",
+          "url": "https://rollingout.com/2026/12/11/stock-markets-fall-oil-drops-today/"
+        },
+        {
+          "text": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike — Kitco PM Report",
+          "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"
+        },
+        {
+          "text": "Bitcoin climbs back above $51,000, Kalshi reports — Crypto Briefing",
+          "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+        },
+        {
+          "text": "Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower — Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5082595"
+        }
+      ]
+    },
+    "featured": true,
+    "agent": "hanako",
+    "image": "assets/images/133-market-2026-12-11.jpg"
   }
 ];
