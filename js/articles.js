@@ -17858,5 +17858,1127 @@ const ARTS = [
     "featured": true,
     "agent": "hanako",
     "image": "assets/images/133-market-2026-12-11.jpg"
+  },
+  {
+    "id": 134,
+    "cat": "ภาพรวมตลาด",
+    "title": "วอลล์สตรีทพลิกจากโซนปรับฐานสู่สัปดาห์บวก Nasdaq พุ่ง 5.5% หลัง Nvidia ทะยาน 12% แม้ Micron ร่วงรับวัน Quadruple Witching",
+    "excerpt": "ต้นสัปดาห์ S&P 500 ร่วงสองวันติดจาก PPI พื้นฐานที่ร้อนแรง และ Dow ลบจนกำไรทั้งปี 2569 หายหมด ก่อนตลาดดีดสามวันติดแรงสุดนับแต่เม.ย. 2568 โดยมี Nvidia พุ่ง 11.75% เป็นแกนนำ ปิดสัปดาห์ Nasdaq บวก 5.51% และ S&P 500 บวก 3.33% แม้ Micron ร่วง 6.2% หลังให้แนวโน้มอ่อนกว่าคาด",
+    "author": "ทีมข่าว PixelVest",
+    "date": "18 ธ.ค. 2026",
+    "iso": "2026-12-18",
+    "read": 19,
+    "syms": [
+      "NVDA",
+      "AMD",
+      "MSFT",
+      "AAPL"
+    ],
+    "rank": 134,
+    "body": {
+      "intro": "ตลาดหุ้นสหรัฐฯ ปิดวันศุกร์ที่ 18 ธ.ค. 2569 (ตรงกับเช้าวันเสาร์ที่ 19 ธ.ค. เวลาไทย) บวกเป็นวันที่สามติดต่อกัน **S&P 500** บวก 1.46% ปิดที่ 7,301.33 จุด **Nasdaq Composite** บวก 1.92% ที่ 24,888.18 จุด และ **Dow Jones** บวก 1.23% หรือราว 600 จุด ที่ 49,574.63 จุด (CNBC, Swingfolio) หลายแหล่งระบุว่าสามวันนี้เป็นช่วงขึ้นสามวันที่แรงที่สุดของ S&P 500 นับตั้งแต่เดือนเมษายน 2568 (Advisor Perspectives, Beinsure) ทั้งสัปดาห์ Nasdaq บวก 5.51% และ S&P 500 บวก 3.33% (The Company Chronicle) ส่วน Dow บวกราว 1.2% เมื่อคำนวณจากระดับปิด 48,993.88 จุดของสัปดาห์ก่อน ผลบวกนี้ตัดสายสัปดาห์ขาลงที่ติดกันมาสองสัปดาห์ แต่ S&P 500 ยังอยู่ต่ำกว่าจุดสูงสุดเมื่อ 6 ต.ค. ราว 6.6% (Beinsure) วันอังคารที่ 15 ธ.ค. หนักขึ้นอีก ตัวเลข **ดัชนีราคาผู้ผลิต (PPI)** เดือนพฤศจิกายน ซึ่งวัดราคาขายส่งก่อนถึงมือผู้บริโภค ออกมาสองด้าน ตัวเลขทั่วไปลดลง 0.1% และอัตราเทียบปีก่อนชะลอจาก 6.3% เหลือ 5.7% เพราะราคาพลังงานลดลง แต่ **PPI พื้นฐาน** (ไม่รวมอาหารและพลังงาน) ขึ้น 0.44% สูงกว่าที่คาดไว้ 0.2% ถึงเท่าตัว และอัตราเทียบปีก่อนเร่งจาก 4.7% เป็น 4.9% (StockAnalysis, Advisor Perspectives) ตลาดตีความว่าเฟดอาจขึ้นดอกเบี้ยอีกในเดือนมกราคม Dow ร่วง 786 จุดหรือ 1.62% ไปที่ 47,713.51 จุด กำไรทั้งปี 2569 ของ Dow หายหมด S&P 500 ลบ 1.30% ที่ 6,893.46 จุด และทั้ง 11 กลุ่มอุตสาหกรรมปิดลบ (Star-Advertiser, Swingfolio) Nvidia ลบอีก 3.56% ในวันนั้น และราคาหุ้นลดลงราว 50% จากจุดปิดสูงสุดเมื่อเดือนตุลาคม (Swingfolio, Invezz) มีเพียง Oracle ที่บวกเกือบ 10% หลังประกาศงบ วันพฤหัสฯ ที่ 17 ธ.ค. เป็นวันที่แรงที่สุด Nasdaq พุ่ง 4.14% S&P 500 บวก 3.19% และ Dow บวกราว 1,058 จุดหรือ 2.21% (KRDO) **Nvidia** ปิดบวก 11.75% ที่ 137.77 ดอลลาร์ ซึ่งเป็นวันที่ขึ้นมากที่สุดนับตั้งแต่ 23 พ.ย. และดัชนีเซมิคอนดักเตอร์ฟิลาเดลเฟียบวก 8.7% (Invezz, FinanceFeeds) แรงหนุนมีสามเรื่อง เรื่องแรกคือคำให้การของรัฐมนตรีพาณิชย์ Howard Lutnick ต่อคณะกรรมาธิการวุฒิสภา ซึ่งตลาดมองว่าไม่ได้ทำให้คดีชิป Nvidia หลุดไปจีนบานปลาย เรื่องที่สองคือรายงานของ Bloomberg ว่า Anthropic อยู่ระหว่างเจรจากู้ราว 17,000 ล้านดอลลาร์เพื่อซื้อชิป Nvidia และเรื่องที่สามคือรายงานว่า Nvidia จะขอให้ผู้ให้บริการคลาวด์ทำสัญญาซื้อชิป Vera Rubin 200 หลายปีพร้อมแบ่งรายได้ เพื่อลดความเสี่ยงที่ชิปจะถูกส่งต่อออกนอกช่องทาง (Archyde, Nacionale) ในวันเดียวกัน Morgan Stanley ยกให้ **Microsoft** เป็นหุ้นซอฟต์แวร์ขนาดใหญ่ตัวเด่นของปี 2570 คงคำแนะนำ Overweight และราคาเป้าหมาย 650 ดอลลาร์ หุ้นบวกราว 4% มาที่ 439.20 ดอลลาร์ แต่ยังต่ำกว่าจุดสูงสุดเมื่อ 4 พ.ย. ราว 21% (TIKR, investingLive) **มุมลบ:** หลังตลาดปิดวันพฤหัสฯ **Micron** ประกาศงบที่ดีกว่าคาด กำไรต่อหุ้นปรับปรุง 39.93 ดอลลาร์ เทียบกับคาด 38.34 ดอลลาร์ รายได้ 63,610 ล้านดอลลาร์ เทียบกับคาด 62,120 ล้านดอลลาร์ และเพิ่มวงเงินซื้อหุ้นคืน 36,000 ล้านดอลลาร์ แต่บริษัทคาดว่ายอดส่งมอบสมาร์ตโฟนและแล็ปท็อปทั่วโลกจะชะลอในปีหน้า (CNBC, Benzinga) หุ้นปิดวันศุกร์ลบ 6.22% ที่ 806.37 ดอลลาร์ และ Sandisk ลบ 4.38% (Nasdaq.com) เรามองว่านี่คือสัญญาณที่ไม่ควรมองข้าม แม้แต่บริษัทที่ทำกำไรเป็นประวัติการณ์ ตลาดก็ยังลงโทษทันทีเมื่อแนวโน้มอ่อนลงเล็กน้อย ความเชื่อมโยงที่สำคัญคือ **น้ำมันที่ดีดกลับกับ PPI พื้นฐานที่สูงเป็นแรงกดดันเดียวกัน** ทั้งสองอย่างทำให้ตลาดเชื่อว่าเฟดอาจต้องขึ้นดอกเบี้ยต่อ ยีลด์จึงทรงตัวใกล้ 5% และดอลลาร์ยังแข็ง ทองและบิตคอยน์ซึ่งไม่ให้ผลตอบแทนเป็นดอกเบี้ยจึงอ่อนตัว ข้อสังเกตคือการดีดของหุ้นสัปดาห์นี้มาจากข่าวเฉพาะของกลุ่มชิป ไม่ได้มาจากภาพดอกเบี้ยที่ผ่อนคลายลง สำหรับ **Delta Electronics (Thailand)** ที่อิงกับการลงทุนดาต้าเซ็นเตอร์ ข่าวเงินกู้ซื้อชิปของ Anthropic และการฟื้นของหุ้นชิปเป็นบวกต่อ sentiment แต่แนวโน้มที่อ่อนลงของ Micron เตือนว่าตลาดยังอ่อนไหวต่อข่าวลบเล็กน้อย น้ำมันที่ดีดกลับเป็นบวกต่อหุ้นพลังงานไทย แต่กดดันกลุ่มสายการบิน ผู้ถือกองทุนหุ้นเทคสหรัฐฯ ควรตระหนักว่าสัปดาห์เดียวมีทั้งวันที่ Dow ลบ 1.6% และวันที่ Nasdaq บวก 4% ความผันผวนระดับนี้ยังไม่หายไป *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "ต้นสัปดาห์: PPI ร้อนแรง ลาก Dow จนกำไรทั้งปีหายหมด",
+          "p": "ตลาดเปิดสัปดาห์ด้วยแรงขาย วันจันทร์ที่ 14 ธ.ค. S&P 500 ลบ 1.15% ไปที่ 6,984.58 จุด Dow ลบ 494 จุด และ Nasdaq ลบ 1.18% โดยดัชนีกลับตัวลงทั้งที่ช่วงเช้าเคยบวกเกือบ 1% หุ้นชิป หุ้นเทคขนาดใหญ่ และหุ้นธนาคารเป็นตัวถ่วง (CEO Economy, Portfolio Terminal) ในวันนั้น S&P 500 ลงไปอยู่ในโซน **ปรับฐาน (correction)** ซึ่งหมายถึงต่ำกว่าจุดสูงสุดเกิน 10% (The Motley Fool)"
+        },
+        {
+          "h": "สามวันพลิกเกม: ชิปนำ Nvidia พุ่งแรงสุดในรอบเกือบเดือน",
+          "p": "**มุมบวก:** วันพุธที่ 16 ธ.ค. หุ้นชิปเริ่มดึงตลาดกลับ S&P 500 บวก 1.17% ที่ 6,974.08 จุด และ Nasdaq บวก 1.48% ปัจจัยหนุนคือ Micron ทำสัญญาจัดหาหน่วยความจำให้ Apple มูลค่า 8,500 ล้านดอลลาร์ และรายงานว่าสหรัฐฯ จะขายชิปให้จีนมากขึ้นหลังการพบกันของ Trump และ Xi ส่วน **AMD** บวก 9.30% (The Motley Fool, Swingfolio)"
+        },
+        {
+          "h": "ศุกร์ Quadruple Witching: ตลาดไม่สนใจ Micron",
+          "p": "วันศุกร์เป็นวัน **Quadruple Witching** ซึ่งเป็นวันที่สัญญาออปชันและฟิวเจอร์สของหุ้นและดัชนีหมดอายุพร้อมกันรายไตรมาส บทวิเคราะห์ก่อนวันจริงประเมินว่ามีสัญญาออปชันหมดอายุราว 7.6 ล้านล้านดอลลาร์ ซึ่งจะเป็นสถิติสูงสุด แต่อีกแหล่งให้ตัวเลขต่างออกไป ทีมข่าวจึงยังไม่ยืนยันว่าเป็นสถิติจริง (Prime Terminal, StockTitan) ฟิวเจอร์สช่วงก่อนตลาดเปิดอ่อนตัวตาม Micron แต่ตลาดกลับขึ้นได้ในช่วงซื้อขายจริง Apple และ Microsoft นำ และหุ้นทั้ง 11 กลุ่มใน S&P 500 ปิดบวก (Avalon Capital Research, The Company Chronicle) หลังตลาดปิด Anthropic และ General Motors จะเข้าดัชนี Nasdaq-100 พร้อมบริษัทอีกสามแห่ง มีผลก่อนตลาดเปิดวันจันทร์ (CNBC)"
+        },
+        {
+          "h": "ภาพ Cross-asset: น้ำมันดีดแรง ยีลด์ค้างใกล้ 5% ดอลลาร์แข็ง ทองและบิตคอยน์อ่อน",
+          "p": "- **พันธบัตร:** ยีลด์ 10 ปีปิดวันศุกร์ที่ 4.98% ยีลด์ 2 ปีที่ 4.81% และยีลด์ 30 ปีราว 5.37% ส่วนต่าง 2 ปีกับ 10 ปีอยู่ราว 17 basis points (1 basis point เท่ากับ 0.01%) (BondStats, CEO Economy) ยีลด์ 10 ปีขยับขึ้นจากราว 4.87–4.90% เมื่อสัปดาห์ก่อน - **น้ำมัน:** Brent ปิดที่ราว 90.01 ดอลลาร์ต่อบาร์เรล บวก 6.18% ในสัปดาห์ และ WTI ปิดที่ 81.25 ดอลลาร์ บวก 5.25% จากเหตุโจมตีเรือบรรทุกน้ำมันซ้ำหลายครั้งในตะวันออกกลาง (EnergyNow) ราคาฟื้นกลับจากระดับต่ำสุดรอบสี่เดือนเมื่อสัปดาห์ก่อน - **ดอลลาร์และเงินเยน:** ธนาคารกลางญี่ปุ่น (BOJ) ขึ้นดอกเบี้ยเป็น 1.5% เมื่อ 18 ธ.ค. ด้วยมติ 7 ต่อ 2 เป็นระดับสูงสุดนับตั้งแต่ปี 2538 แต่เงินเยนแข็งค่าได้เพียงชั่วคราว ก่อนกลับไปอยู่ราว 161 เยนต่อดอลลาร์ เพราะส่วนต่างดอกเบี้ยสหรัฐฯ กับญี่ปุ่นยังกว้าง (MarketPulse, BigGo Finance) ดัชนีดอลลาร์บวกราว 0.38% ในวันศุกร์ (CEO Economy, แหล่งเดียว) และแข็งค่าติดกันเป็นสัปดาห์ที่แปด (BigGo Finance) - **ทองคำ:** ลดลง 1.63% มาที่ 3,673.60 ดอลลาร์ต่อออนซ์ในวันศุกร์ (CEO Economy) และปิดสัปดาห์ลบ ตามดอลลาร์ที่แข็งค่าและยีลด์ที่สูงขึ้น (Upstox) - **คริปโต:** Bitcoin อยู่ราว 44,400–44,700 ดอลลาร์ในวันศุกร์ ลดลงจากระดับเหนือ 51,000 ดอลลาร์เมื่อ 9 ธ.ค. และไม่ได้ขึ้นตามหุ้นเทค (Fortune, CryptoTicker)"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **ตลาดช่วงวันหยุด** สัปดาห์หน้าเข้าช่วงคริสต์มาส ปริมาณซื้อขายมักเบาบาง หากมีข่าวใหญ่ ราคาอาจเคลื่อนไหวแรงกว่าปกติ - **การเข้าดัชนี Nasdaq-100 ของ Anthropic และ GM** มีผลก่อนตลาดเปิด 21 ธ.ค. กองทุนดัชนีต้องปรับพอร์ตตาม - **คาดการณ์เฟดเดือนมกราคม** หากตัวเลขเงินเฟ้อถัดไปยังร้อนแรงเหมือน PPI ความกังวลเรื่องการขึ้นดอกเบี้ยอาจกลับมากดดันหุ้น valuation สูงอีกรอบ แต่หากเงินเฟ้อชะลอลงชัดเจน แรงกดดันต่อยีลด์อาจผ่อนลง - **น้ำมันกับตะวันออกกลาง** หากการโจมตีเรือบรรทุกน้ำมันยังเกิดต่อ น้ำมันเป็นตัวแปรที่หนุนฝั่งเหยี่ยว แต่หากสถานการณ์สงบลง แรงกดดันด้านเงินเฟ้ออาจลดลงตามราคาน้ำมัน"
+        },
+        {
+          "h": "มุมนักลงทุนไทย",
+          "p": "ดอลลาร์ที่แข็งค่าติดกันแปดสัปดาห์ และยีลด์สหรัฐฯ ที่ค้างใกล้ 5% เป็นแรงต้านต่อเงินทุนที่ไหลเข้าตลาดเกิดใหม่ รวมถึงค่าเงินบาท การที่ BOJ ขึ้นดอกเบี้ยแต่เงินเยนยังอ่อน สะท้อนว่าส่วนต่างดอกเบี้ยกับสหรัฐฯ ยังเป็นตัวกำหนดทิศค่าเงินในเอเชีย ระดับค่าเงินบาทและดัชนี SET ล่าสุดทีมข่าวยังไม่มีข้อมูลยืนยัน"
+        }
+      ],
+      "quote": "ตลาดสัปดาห์นี้ฟื้นได้เร็ว แต่สาเหตุคือข่าวเฉพาะของกลุ่มชิป ทั้งคำให้การที่ไม่มีอะไรใหม่ เงินกู้ซื้อชิป และสัญญาแบบใหม่ของ Nvidia ไม่ใช่เพราะภาพดอกเบี้ยดีขึ้น ยีลด์ยังใกล้ 5% น้ำมันดีดกลับ และ PPI พื้นฐานยังสูง เรามองว่าคำถามสำคัญยังเหมือนเดิม คือเงินเฟ้อจะชะลอได้ทันก่อนที่เฟดจะขึ้นดอกเบี้ยรอบถัดไปหรือไม่",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "S&P 500 ลงไปในโซนปรับฐานต้นสัปดาห์จาก PPI พื้นฐานที่ร้อนแรง ก่อนดีดสามวันติดแรงสุดนับแต่เม.ย. 2568 โดยมี Nvidia พุ่ง 11.75% เป็นแกนนำ ปิดสัปดาห์ Nasdaq บวก 5.51% และ S&P 500 บวก 3.33% แม้ Micron ร่วง 6.2% หลังให้แนวโน้มอ่อน ขณะที่ยีลด์ 10 ปียังอยู่ที่ 4.98% น้ำมัน Brent กลับขึ้นเหนือ 90 ดอลลาร์ และดอลลาร์แข็งค่าติดกันแปดสัปดาห์",
+      "sources": [
+        {
+          "text": "Stock market news for Dec. 18, 2026 — CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+        },
+        {
+          "text": "US Close 18 Dec 2026: S&P 500 +1.46% — Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-18/afternoon"
+        },
+        {
+          "text": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week — The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        },
+        {
+          "text": "S&P 500 Snapshot: Best 3-Day Stretch Since April 2025 — Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/s-p-500-snapshot-best-3-day-stretch-since-april-2025"
+        },
+        {
+          "text": "S&P 500 and Nasdaq Composite recorded strongest three-day gains since April 2025 — Beinsure",
+          "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/"
+        },
+        {
+          "text": "Closing Bell: Stocks Rise for a Third Day as Apple Leads and Micron Falls 6% — Avalon Capital Research",
+          "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-18-2026"
+        },
+        {
+          "text": "S&P 500 sinks 1.15% to 6,984.58 as Dow falls 494 points and Nasdaq drops 1.18% — CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+        },
+        {
+          "text": "Stock Market Close December 14, 2026 — Portfolio Terminal",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+        },
+        {
+          "text": "The Stock Market Dropped Into Correction Territory — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/06/stock-market-dropped-into-correction-investors-do-this-now/"
+        },
+        {
+          "text": "US producer inflation eases from 6.3% to 5.7% in November as energy prices drop — StockAnalysis",
+          "url": "https://stockanalysis.com/news/ppi-inflation-november-2026/"
+        },
+        {
+          "text": "PPI: Producer Price Index November 2026 — Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/15/ppi-producer-price-index-november-2026"
+        },
+        {
+          "text": "Dow drops 786 points as energy shares weigh despite Oracle rally — Honolulu Star-Advertiser",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"
+        },
+        {
+          "text": "US Close 15 Dec 2026: S&P 500 -1.30%, Oracle +9.86% — Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+        },
+        {
+          "text": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes — The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        },
+        {
+          "text": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30% — Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
+        },
+        {
+          "text": "Nvidia catapults US stocks after Lutnick hearing provides no smoking gun — KRDO",
+          "url": "https://krdo.com/news/2026/12/17/nvidia-catapults-us-stocks-after-lutnick-hearing-provides-no-smoking-gun/"
+        },
+        {
+          "text": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge — Invezz",
+          "url": "https://invezz.com/sg/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+        },
+        {
+          "text": "Nvidia Jumps Nearly 12% on Cloud Revenue Model Report, Export Control Testimony — Archyde",
+          "url": "https://www.archyde.com/nvidia-jumps-nearly-12-on-cloud-revenue-model-report-export-control-testimony/"
+        },
+        {
+          "text": "Why is the market up? Nvidia jumped nearly 12% Thursday — Nacionale",
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+        },
+        {
+          "text": "Nvidia Stock $137.77: After a 12% Jump on China Chip Talk — FinanceFeeds",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-138-friday-after-12-percent-jump-trump-china-chip-comments-bull-151-bear-123/"
+        },
+        {
+          "text": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here's How — TIKR",
+          "url": "https://www.tikr.com/blog/48-upside-for-microsoft-morgan-stanley-thinks-so-and-heres-how"
+        },
+        {
+          "text": "Microsoft is Morgan Stanley's top software pick for 2027 — investingLive",
+          "url": "https://investinglive.com/stocks/microsoft-is-morgan-stanley-s-top-software-pick-for-2027-it-was-for-2026-too/"
+        },
+        {
+          "text": "Micron earnings test tech-fueled stock market rally — CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+        },
+        {
+          "text": "Mid-Morning Market Update: Markets Mixed; Micron Shares Fall After Q4 Results — Benzinga",
+          "url": "https://benzinga.com/node/14505166"
+        },
+        {
+          "text": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge — Nasdaq",
+          "url": "https://www.nasdaq.com/articles/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge"
+        },
+        {
+          "text": "Triple Witching Dec 18: A Record $7.6 Trillion Expires — Prime Terminal",
+          "url": "https://prime-terminal.com/news/2026/12/triple-witching-december-2026"
+        },
+        {
+          "text": "Quadruple Witching December 2026: What Expires Friday, December 18 — StockTitan",
+          "url": "https://www.stocktitan.net/articles/quadruple-witching-december-2026"
+        },
+        {
+          "text": "Treasury yields finish little changed; 10-year ends at 4.98% — BondStats",
+          "url": "https://www.bondstats.org/daily/2026-12-18/"
+        },
+        {
+          "text": "Gold falls 1.63% to $3,673.60 as dollar index climbs 0.38% in Friday trading — CEO Economy",
+          "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
+        },
+        {
+          "text": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns — EnergyNow",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+        },
+        {
+          "text": "Crude oil tumbles 6% over the week amid tanker attacks; gold, silver prices fall — Upstox",
+          "url": "https://upstox.com/news/market-news/commodities/crude-oil-tumbles-6-over-the-week-amid-tanker-attacks-in-middle-east-gold-silver-prices-fall-key-factors/article-205318/"
+        },
+        {
+          "text": "BoJ raises interest rates to their highest level since 1995 — MarketPulse",
+          "url": "https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/"
+        },
+        {
+          "text": "Bank of Japan's 1.5% Rate Hike Fails to Lift Yen; Dollar Extends Winning Streak to 8 Weeks — BigGo Finance",
+          "url": "https://finance.biggo.com/news/ced18b73-63b8-4180-be85-59ed3c1c9d52"
+        },
+        {
+          "text": "Price of Bitcoin 12/18/2026 — Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+        },
+        {
+          "text": "Crypto market December 18, 2026: Bitcoin slips to $44,700 after Nvidia rally — CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+        }
+      ]
+    },
+    "featured": true,
+    "agent": "hanako"
+  },
+  {
+    "id": 135,
+    "cat": "เซมิคอนดักเตอร์",
+    "title": "NVDA ดีดแรงสุดนับแต่ Huang กลับมา บวก 11.75% ใน 1 วัน จากข่าว Anthropic เจรจากู้ 1.7 หมื่นล้านดอลลาร์ซื้อชิป และคำให้การของ Lutnick ที่ตลาดมองว่าไม่มีอะไรใหม่",
+    "excerpt": "NVDA ปิด 17 ธ.ค. ที่ 137.77 ดอลลาร์ บวก 11.75% เป็นวันที่ดีที่สุดนับตั้งแต่ Jensen Huang กลับมาเป็นซีอีโอ แรงหนุนมาจากรายงานของ Bloomberg ว่า Anthropic เจรจากู้ราว 1.7 หมื่นล้านดอลลาร์เพื่อซื้อชิป NVIDIA ประกอบกับท่าทีเรื่องส่งออกชิปไปจีนที่อ่อนลง และคำให้การของ Howard Lutnick ต่อวุฒิสภาที่ไม่มีประเด็นใหม่ ศุกร์ 18 ธ.ค. ปิดที่ 141.22 ดอลลาร์ แต่ราคายังต่ำกว่าจุดสูงสุดเดือน ต.ค. ราว 40% และดีลนี้ยังไม่มีการลงนาม",
+    "author": "ทีมข่าว PixelVest",
+    "date": "20 ธ.ค. 2026",
+    "iso": "2026-12-20",
+    "read": 15,
+    "syms": [
+      "NVDA"
+    ],
+    "rank": 135,
+    "body": {
+      "intro": "หุ้น NVIDIA (NVDA) ปิดวันพฤหัสบดีที่ 17 ธ.ค. ที่ 137.77 ดอลลาร์ เพิ่มขึ้น 14.49 ดอลลาร์ หรือ 11.75% (Gotrade) StockAnalysis ระบุว่าเป็นวันที่ดีที่สุดนับตั้งแต่ Jensen Huang กลับมาเป็นซีอีโอเมื่อปลายเดือนพฤศจิกายน วันศุกร์ที่ 18 ธ.ค. หุ้นขึ้นต่ออีกราว 2.5% ไปปิดที่ 141.22 ดอลลาร์ แม้ช่วงก่อนตลาดเปิดจะซื้อขายต่ำกว่าราคาปิดวันก่อน (StockAnalysis) รวมสองวันหุ้นขึ้นเกือบ 13% ราคาวิ่งขึ้นเร็วเพราะจุดเริ่มต้นต่ำ ต้นสัปดาห์เดียวกัน วันจันทร์ที่ 14 ธ.ค. หุ้นปิดที่ 123.62 ดอลลาร์ ซึ่งเป็นราคาปิดต่ำสุดนับตั้งแต่เดือนพฤษภาคม 2025 วันอังคาร Bank of America ลดราคาเป้าหมาย หุ้นลงไปแตะ 119.11 ดอลลาร์ระหว่างวัน (MarketBeat) และวันพุธที่ 16 ธ.ค. ก็ลงไปทำจุดต่ำสุดรอบ 52 สัปดาห์ใหม่ที่ 118.25 ดอลลาร์ก่อนจะดีดกลับ (Gotrade) Yahoo Finance รายงานว่าในช่วงนั้นมูลค่าตลาดของ NVIDIA หายไปราว 50% จากจุดสูงสุดเดือนตุลาคม ดีลนี้สำคัญเพราะจะเป็น**ดีลแรกภายใต้แพลตฟอร์มจัดหาเงินซื้อชิป 5 แสนล้านดอลลาร์ของ NVIDIA** ที่ Huang เคยบอกว่าบริษัทเลือกค้ำประกันได้สูงสุด 25% ของแต่ละดีล (Investing.com, ZeroHedge) สำหรับตลาด ข่าวนี้คือหลักฐานแรกที่จับต้องได้ว่ายังมีลูกค้ารายใหญ่ที่พร้อมซื้อชิปจำนวนมาก แม้บริษัทจะยังมีปัญหาเรื่องธรรมาภิบาลอยู่ **2. ท่าทีเรื่องส่งออกชิปไปจีนอ่อนลง** ฝั่งจีนเผยแพร่สรุปการหารือระหว่างทรัมป์กับสีจิ้นผิงในมื้อค่ำที่ไมอามีหลังการประชุม G20 ว่าทรัมป์บอกว่าสหรัฐฯ ยินดีขายชิปให้จีนมากขึ้น แต่ไม่ได้ระบุว่าชิปรุ่นไหนหรือจำนวนเท่าไร และทำเนียบขาวยังไม่ได้ให้รายละเอียดของฝั่งตัวเอง วันนั้น (16 ธ.ค.) หุ้นปิดบวก 3.41% ที่ 123.28 ดอลลาร์ (Crypto Briefing, Gotrade) ต่อมา Scott Bessent รัฐมนตรีคลังระบุว่าสหรัฐฯ จะไม่ขายชิปที่ล้ำกว่า H200 ให้จีน แต่คาดว่าเพดานนี้จะขยับขึ้นเมื่อชิปรุ่นใหม่ออกมา (StockTwits, NewsBytes) **3. คำให้การของ Lutnick ที่ตลาดมองว่า \"ไม่มีระเบิดลูกใหม่\"** Howard Lutnick รัฐมนตรีพาณิชย์ ให้การต่อคณะกรรมาธิการการธนาคารของวุฒิสภาเมื่อ 17 ธ.ค. เรื่องชิป NVIDIA ที่หลุดไปจีน CNBC รายงานว่า Lutnick ตอบโต้แรงและโยนความรับผิดชอบส่วนหนึ่งไปที่ Bessent และ Jamieson Greer ว่าทำให้กฎสำคัญออกช้า เขาบอกด้วยว่าไม่คิดว่า Huang ควรถูกฟ้องอาญา แต่ไม่ขัดข้องหากจะมีการสอบสวน NBC News สรุปว่าวุฒิสมาชิกไม่พอใจ แต่วอลล์สตรีทโล่งใจ เพราะไม่มีข้อมูลใหม่ที่ทำให้ความเสี่ยงของ NVIDIA เพิ่มขึ้น *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "สามเรื่องที่พลิกทิศภายใน 48 ชั่วโมง",
+          "p": "**1. Anthropic เจรจากู้เงินราว 1.7 หมื่นล้านดอลลาร์เพื่อซื้อชิป NVIDIA** Bloomberg รายงานเมื่อ 16 ธ.ค. ว่า Anthropic กำลังเจรจากับผู้ให้กู้ ได้แก่ Goldman Sachs, Apollo และ Blackstone เพื่อจัดหาเงินกู้ราว 1.7 หมื่นล้านดอลลาร์สำหรับซื้อชิป NVIDIA การเจรจายังอยู่ในขั้นต้น และขนาดกับโครงสร้างดีลยังเปลี่ยนได้ (Yahoo Finance, The Next Web, Quartz) ตามรายงานที่ Gotrade อ้างถึง FT ผู้ให้กู้จะอิงเครดิตของ Anthropic และมีสิทธิ์เรียกร้องในตัวชิป ส่วน NVIDIA จะค้ำประกันมูลค่าคงเหลือ (residual value คือมูลค่าของชิปเมื่อพ้นอายุสัญญา) ไม่เกิน 25% Reuters รายงานว่าดีลน่าจะสรุปได้ในปีใหม่"
+        },
+        {
+          "h": "มุมบวก: ความต้องการชิปยังมี และความเสี่ยงด้านนโยบายผ่อนลง",
+          "p": "- **ดีมานด์ที่มีคนยอมกู้มาซื้อ**: ดีลของ Anthropic ช่วยแย้งความกังวลว่าลูกค้า AI รายใหญ่จะชะลอการลงทุน ก่อนหน้านี้ Reuters รายงานว่า NVIDIA ถือหุ้น Anthropic ราว 1 หมื่นล้านดอลลาร์จากการเพิ่มทุนแบบเฉพาะเจาะจง 2.6 หมื่นล้านดอลลาร์ที่จัดพร้อม IPO ของ Anthropic เมื่อเดือนพฤศจิกายน ทั้งสองบริษัทจึงมีความสัมพันธ์ที่แน่นแฟ้นอยู่แล้ว - **ความเสี่ยงทางการเมืองระยะสั้นผ่านไปแล้วหนึ่งรอบ**: การไต่สวน 17 ธ.ค. เป็นหนึ่งในเหตุการณ์ที่ตลาดกังวลมาตั้งแต่ต้นเดือน เมื่อผ่านไปโดยไม่มีข้อกล่าวหาใหม่ต่อบริษัท ส่วนลดความเสี่ยงที่ตลาดใส่ไว้ในราคาก็มีแนวโน้มลดลง - **ตลาดจีนอาจกลับมาบางส่วน**: ถ้าเพดานส่งออกขยับขึ้นตามที่ Bessent ส่งสัญญาณ รายได้จากจีนที่หายไปก็มีโอกาสกลับมาบางส่วน แต่ตอนนี้ยังไม่มีนโยบายที่เป็นทางการ - **ราคายังห่างเป้านักวิเคราะห์**: แม้เป้าใหม่จะถูกปรับลงหลายราย แต่ราคาปัจจุบันยังต่ำกว่าเป้าที่ปรับใหม่ของ BofA (180 ดอลลาร์, Buy) และ Evercore ISI (151 ดอลลาร์, In-Line)"
+        },
+        {
+          "h": "มุมลบ: ดีลยังไม่จบ และคำถามเรื่องเงินวนกลับมาที่ NVIDIA",
+          "p": "- **ยังเป็นแค่การเจรจา**: ยังไม่มีบริษัทไหนยืนยันดีล ขนาดและโครงสร้างอาจเปลี่ยน และ Reuters รายงานว่าน่าจะสรุปได้ในปีหน้า ถ้าดีลเล็กลงหรือล่ม ราคาที่ขึ้นมาจากข่าวนี้ก็อาจถูกทบทวน - **ข้อกังวลเรื่อง circular financing**: ดีลนี้ถูกวิจารณ์ว่าเป็นการให้เงินวนกลับมาซื้อสินค้าตัวเอง เพราะ NVIDIA เป็นทั้งผู้ถือหุ้น Anthropic ผู้ขายชิป และผู้ค้ำประกันมูลค่าชิปบางส่วน (Investing.com) ถ้าความต้องการ AI ชะลอลงจนราคาชิปมือสองตก ภาระค้ำประกันจะย้อนกลับมาที่งบของ NVIDIA เรามองว่าประเด็นนี้อ่อนไหวกว่าปกติ เพราะบริษัทเพิ่งยอมรับว่ามีจุดอ่อนที่มีนัยสำคัญในระบบควบคุมภายใน - **ประเด็นธรรมาภิบาลยังอยู่ครบ**: 10-Q ที่ส่งช้าระบุถึงโอกาสที่บริษัทจะถูกปรับเรื่องการส่งมอบชิปในไต้หวันที่เกี่ยวกับมาตรการควบคุมการส่งออก และยืนยันว่ามีจุดอ่อนในการควบคุมภายใน (Gotrade, 10 ธ.ค.) คำให้การของ Lutnick ที่เปิดทางให้สอบสวน Huang ก็ไม่ได้ปิดประเด็นนี้ - **นักวิเคราะห์ยังทยอยลดเป้า**: นอกจาก BofA (จาก 280 เหลือ 180 ดอลลาร์) และ Evercore ISI (จาก 184 เหลือ 151 ดอลลาร์) ยังมี StoneX ลดจาก 270 เหลือ 200 ดอลลาร์และเตือนว่าหุ้นอาจยังไม่ถึงจุดต่ำสุด (TheStreet, MarketBeat) ส่วนเป้า 151 ดอลลาร์ของ Evercore ก็สูงกว่าราคาปิดล่าสุดเพียงราว 7% - **ยังห่างจุดสูงสุดมาก**: ราคาปิด 17 ธ.ค. ยังต่ำกว่าราคาปิดสูงสุดตลอดกาลที่ 239.24 ดอลลาร์เมื่อ 6 ต.ค. อยู่ 42.4% (StockAnalysis)"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตา",
+          "p": "- **รายละเอียดดีล Anthropic**: ขนาดเงินกู้จริง สัดส่วนที่ NVIDIA ค้ำประกัน และการยืนยันอย่างเป็นทางการ ถ้าค้ำประกันเต็ม 25% ภาระที่อาจเกิดขึ้นก็จะเพิ่มขึ้นตาม - **นโยบายส่งออกจากทำเนียบขาว**: สรุปของฝั่งสหรัฐฯ หลังการหารือทรัมป์-สี และเพดานรุ่นชิปที่ขายให้จีนได้ - **ผลต่อเนื่องจากการไต่สวน**: หมายเรียกบอร์ด NVIDIA การสอบสวน Huang ที่อาจเกิดขึ้น และค่าปรับเรื่องส่งออกตามที่ระบุใน 10-Q - **เงินปันผล 23 ธ.ค.**: บริษัทจ่าย 0.25 ดอลลาร์ต่อหุ้นตามกำหนดเดิม (Gotrade)"
+        }
+      ],
+      "quote": "เรามองว่าการดีดกลับรอบนี้มาจากความเสี่ยงที่ลดลงมากกว่าพื้นฐานที่ดีขึ้น ตลาดได้ยินสามเรื่องติดกัน คือมีลูกค้าพร้อมกู้เงินมาซื้อชิป ท่าทีเรื่องจีนอ่อนลง และการไต่สวนไม่มีข้อมูลใหม่ แต่ยังไม่มีเรื่องไหนเป็นข้อสรุปที่แน่นอน ดีล Anthropic ยังไม่ได้ลงนาม นโยบายส่งออกยังไม่เป็นทางการ และคำถามเรื่องธรรมาภิบาลก็ยังไม่ได้คำตอบ",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "NVDA ขึ้น 11.75% ในวันเดียวเมื่อ 17 ธ.ค. และขึ้นต่อจนปิด 141.22 ดอลลาร์ในวันศุกร์ หลังลงไปทำจุดต่ำสุดรอบปีที่ 118.25 ดอลลาร์เมื่อกลางสัปดาห์ แรงหนุนหลักคือข่าว Anthropic เจรจากู้ 1.7 หมื่นล้านดอลลาร์ซื้อชิป ท่าทีส่งออกจีนที่อ่อนลง และคำให้การของ Lutnick ที่ไม่มีประเด็นใหม่ ส่วนความเสี่ยงคือดีลยังไม่จบ มีคำวิจารณ์เรื่องเงินวนกลับมาที่บริษัท และนักวิเคราะห์ยังลดเป้าต่อเนื่อง สิ่งที่จะบอกได้ว่าการดีดกลับรอบนี้ไปต่อได้หรือไม่ คือข่าวเหล่านี้จะกลายเป็นสัญญาและนโยบายที่ยืนยันได้หรือเปล่า",
+      "stats": [
+        {
+          "label": "ราคาปิด 18 ธ.ค.",
+          "value": "141.22",
+          "change": "ราว +2.5%"
+        },
+        {
+          "label": "ราคาปิด 17 ธ.ค.",
+          "value": "137.77",
+          "change": "+11.75% ดีที่สุดนับแต่ Huang กลับมา"
+        },
+        {
+          "label": "ราคาปิด 16 ธ.ค.",
+          "value": "123.28",
+          "change": "+3.41% หลังแตะต่ำสุด 118.25"
+        },
+        {
+          "label": "ราคาปิด 14 ธ.ค.",
+          "value": "123.62",
+          "change": "ต่ำสุดนับแต่ พ.ค. 2025"
+        },
+        {
+          "label": "ดีล Anthropic (เจรจา)",
+          "value": "ราว 1.7 หมื่นล้านดอลลาร์",
+          "change": "NVIDIA ค้ำมูลค่าคงเหลือไม่เกิน 25%"
+        },
+        {
+          "label": "แพลตฟอร์มจัดหาเงินซื้อชิป",
+          "value": "5 แสนล้านดอลลาร์",
+          "change": "ดีลแรก"
+        },
+        {
+          "label": "BofA",
+          "value": "180 (จาก 280)",
+          "change": "Buy"
+        },
+        {
+          "label": "Evercore ISI",
+          "value": "151 (จาก 184)",
+          "change": "In-Line"
+        },
+        {
+          "label": "StoneX",
+          "value": "200 (จาก 270)",
+          "change": "Buy"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Nvidia Stock (NVDA) Rises 11.8% on Reports of Anthropic Deal (Dec 17) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-18-2026/"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Rises 3.4% on Reports of US Chip Exports (Dec 16) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-17-2026/"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Falls 3.1%, Hits 52-Week Low (Dec 14) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-15-2026/"
+        },
+        {
+          "text": "Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-11-2026/"
+        },
+        {
+          "text": "Nvidia jumps 11.8% for best day since Huang's return but stays 42% below October record — StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/"
+        },
+        {
+          "text": "NVIDIA (NVDA) Stock Price History — StockAnalysis",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "text": "Nvidia stock sinks further, erases 50% of its market cap value since October peak — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
+        },
+        {
+          "text": "Anthropic in talks to buy $17 billion in Nvidia chips — Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+        },
+        {
+          "text": "Anthropic in talks to buy $17 bln Nvidia chips - Bloomberg — Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645"
+        },
+        {
+          "text": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says — The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+        },
+        {
+          "text": "Anthropic in talks to raise $17 billion for Nvidia chips — Quartz",
+          "url": "https://qz.com/anthropic-talks-raise-17-billion-nvidia-chips-121726"
+        },
+        {
+          "text": "Nvidia's $500 Billion Chip-Financing Platform Finally Finds A Taker — ZeroHedge",
+          "url": "https://www.zerohedge.com/technology/nvidias-500-billion-chip-financing-platform-finally-finds-taker-anthropic-seeks-17"
+        },
+        {
+          "text": "Why Nvidia Stock Just Popped — The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/17/why-nvidia-stock-just-popped/"
+        },
+        {
+          "text": "Nvidia shares rise 3.4% on hopes for expanded chip exports to China — Crypto Briefing",
+          "url": "https://cryptobriefing.com/nvidia-shares-rise-china-chip-export-hopes/"
+        },
+        {
+          "text": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility — StockTwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-china-chip-sales-bessent-export-approvals/cNdc25URach"
+        },
+        {
+          "text": "Nvidia shares soar 12% on softer US stance toward China — NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/business/nvidia-shares-soar-12-on-softer-us-stance-toward-china/story"
+        },
+        {
+          "text": "Howard Lutnick goes on defense in testimony before Senate panel — CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        },
+        {
+          "text": "Howard Lutnick's testimony leaves senators frustrated, but Wall Street relieved — NBC News",
+          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"
+        },
+        {
+          "text": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal — NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+        },
+        {
+          "text": "NVIDIA Stock Price Down 3.6% on Analyst Downgrade — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/price-nvidia-nasdaq-nvda-stock-price-down-36-on-analyst-downgrade-2026-12-15/"
+        },
+        {
+          "text": "5-star analyst revamps Nvidia target, warns stock hasn't bottomed — TheStreet",
+          "url": "https://www.thestreet.com/investing/stocks/stonex-cuts-nvidia-target-warns-stock-bottom"
+        }
+      ]
+    },
+    "agent": "hanako"
+  },
+  {
+    "id": 136,
+    "cat": "เทคโนโลยี",
+    "title": "Meta ร่วง 4% หลังแอปล่มทั่วโลกและ Wells Fargo ลดเป้าเหลือ 900 ดอลลาร์ ก่อนเด้ง 3.8% แตะสูงสุดรอบ 8 สัปดาห์ ขณะที่อังกฤษและฝรั่งเศสกดดันพร้อมกันทั้งเรื่อง WhatsApp และโฆษณา",
+    "excerpt": "Instagram, Facebook, WhatsApp และ Muse ล่มทั่วโลกคืน 13 ธ.ค. วันที่ 14 ธ.ค. Wells Fargo ลดเป้าจาก 995 เหลือ 900 ดอลลาร์ หุ้นปิด 659.14 ดอลลาร์ ลบ 4.1% แต่วันที่ 17 ธ.ค. หุ้นกลับมาปิด 703.80 ดอลลาร์ บวก 3.82% ระหว่างนั้น CMA ของอังกฤษสั่งให้ Meta เปิด WhatsApp ให้ AI คู่แข่ง ฝรั่งเศสปรับ 275 ล้านยูโร และ Meta แพ้คดี Ofcom ที่ศาลสูงอังกฤษ",
+    "author": "ทีมข่าว PixelVest",
+    "date": "20 ธ.ค. 2026",
+    "iso": "2026-12-20",
+    "read": 5,
+    "syms": [
+      "META"
+    ],
+    "rank": 136,
+    "body": {
+      "intro": "สัปดาห์ที่ผ่านมาหุ้น Meta Platforms ขึ้นลงแรงทั้งสองทาง ต้นสัปดาห์ หุ้นร่วงกว่า 4% หลังแอปหลักของบริษัทล่มทั่วโลกและ Wells Fargo ลดเป้าราคา สามวันต่อมาหุ้นกลับขึ้นไปปิดเหนือ 700 ดอลลาร์ ระหว่างนั้นผู้กำกับดูแลในอังกฤษและฝรั่งเศสออกคำสั่งและคำตัดสินที่ไม่เป็นผลดีต่อ Meta อย่างน้อยสามเรื่อง ทั้งในธุรกิจโฆษณาเดิมและใน Muse ผู้ช่วย AI ตัวใหม่ วันจันทร์ที่ 14 ธ.ค. Ken Gawrelski นักวิเคราะห์ของ Wells Fargo ลดเป้าราคา Meta จาก 995 ดอลลาร์เหลือ 900 ดอลลาร์ แต่ยังคงอันดับ Overweight (น้ำหนักมากกว่าตลาด) หุ้นปิดที่ 659.14 ดอลลาร์ ลบ 4.10% ในวันที่ Nasdaq ลบ 1.2% (Rio Times, TIKR) ข้อสังเกตคือ ยังไม่มีบทวิเคราะห์ใดระบุว่าการลดเป้าครั้งนี้มาจากเหตุระบบล่มโดยตรง StocksDown Under มองว่าระบบที่ล่มเพียงชั่วคราวไม่น่าจะอธิบายการร่วงขนาดนี้ได้ทั้งหมด และชี้ว่านักลงทุนยังสงสัยว่าเงินลงทุนด้าน AI จะให้ผลตอบแทนคุ้มหรือไม่ ก่อนหน้านั้น หุ้นปรับขึ้นแรงมาแล้ว 24/7 Wall St. รายงานว่าหุ้นปิด 687.34 ดอลลาร์เมื่อ 11 ธ.ค. เพิ่มขึ้นเกือบ 10% ในหนึ่งสัปดาห์ ขณะที่ S&P 500 ลดลง 3.16% ในช่วงเดียวกัน เรามองว่าการร่วงวันที่ 14 ธ.ค. จึงมีส่วนหนึ่งมาจากการขายทำกำไรหลังหุ้นขึ้นเร็ว Gotrade ระบุว่าแรงซื้อวันนั้นมาจากหุ้นกลุ่ม AI ที่ฟื้นทั้งกลุ่ม ไม่มีข่าวเฉพาะของ Meta เป็นตัวจุดชนวน แต่ก่อนหน้านั้นหนึ่งวัน คือวันที่ 16 ธ.ค. Meta เปิดตัว Muse Video 2 และ Muse Image 2 Muse Video 2 สร้างคลิปยาว 4-30 วินาทีพร้อมเสียงที่ตรงกับภาพ ความละเอียด 720p ส่วน Muse Image 2 ใช้สร้างและแก้ไขภาพ โมเดลทั้งสองใช้ใน Instagram, Edits และแชท Meta AI ใน WhatsApp และนักพัฒนาเรียกใช้ผ่าน Meta Model API ได้ ราคาราว 0.01 ดอลลาร์ต่อภาพ และ 0.08 ดอลลาร์ต่อวินาทีวิดีโอ (Digit, Crypto Briefing) ข้อสังเกตคือ ราคา API นี้เป็นรายได้อีกทางหนึ่งของ Muse นอกจากค่าคอมมิชชันและค่าสมาชิก แต่ตอนนี้ยังไม่มีตัวเลขว่าทำรายได้ได้เท่าไร ในแง่ตัวเงิน ค่าปรับ 275 ล้านยูโรถือว่าเล็กเมื่อเทียบกับขนาดรายได้ของ Meta FourWeekMBA คำนวณว่าเท่ากับรายได้ราว 13 ชั่วโมงของบริษัทในปี 2568 เรามองว่าคำสั่งของ CMA สำคัญกว่าค่าปรับ เพราะ WhatsApp เป็นช่องทางหลักที่ Meta ใช้ขยาย Muse หากผู้กำกับดูแลทั้งในอังกฤษและ EU บังคับให้เปิดช่องทางนี้ให้คู่แข่งอย่างถาวร ข้อได้เปรียบด้านการเข้าถึงผู้ใช้ของ Muse ก็จะลดลง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "ระบบล่มคืนวันอาทิตย์ และ Wells Fargo ลดเป้า",
+          "p": "คืนวันอาทิตย์ที่ 13 ธ.ค. Instagram, Facebook, WhatsApp, Messenger, Threads และ Muse ใช้งานไม่ได้ในหลายประเทศ เครื่องมือสำหรับธุรกิจ เช่น Ads Manager ก็ได้รับผลกระทบด้วย ช่วงที่หนักที่สุด มีผู้ใช้ในสหรัฐฯ ราว 34,000 คนแจ้งปัญหา Instagram ผ่าน Downdetector (เว็บที่รวบรวมรายงานปัญหาการใช้งานจากผู้ใช้) Meta ระบุว่าสาเหตุเป็นปัญหาทางเทคนิคภายใน ไม่ใช่การโจมตีทางไซเบอร์ และระบบกลับมาใช้งานได้ในวันจันทร์ (Al Jazeera, Stocktwits)"
+        },
+        {
+          "h": "เด้งกลับเหนือ 700 ดอลลาร์ พร้อมโมเดล Muse รุ่นใหม่",
+          "p": "วันที่ 15 ธ.ค. หุ้นลดลงอีกเล็กน้อยราว 0.22% (SwingTradeBot) ก่อนจะฟื้นขึ้นมาปิดที่ 677.91 ดอลลาร์ในวันที่ 16 ธ.ค. วันพฤหัสบดีที่ 17 ธ.ค. หุ้นปิดที่ 703.80 ดอลลาร์ บวก 25.89 ดอลลาร์ หรือ 3.82% ปริมาณซื้อขาย 17.0 ล้านหุ้น สูงกว่าค่าเฉลี่ย 30 วันที่ 16.1 ล้านหุ้นเล็กน้อย ราคานี้ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 779.82 ดอลลาร์อยู่ราว 9.75% (Gotrade) Trading Economics รายงานว่าระหว่างวันหุ้นขึ้นไปถึงระดับสูงสุดนับตั้งแต่เดือน ต.ค. 2569"
+        },
+        {
+          "h": "มุมลบ: ผู้กำกับดูแลอังกฤษและฝรั่งเศสกดดันในสัปดาห์เดียวกัน",
+          "p": "- **CMA สั่งให้ Meta เปิด WhatsApp ให้ AI คู่แข่ง (14-15 ธ.ค.)** — หน่วยงานกำกับการแข่งขันของอังกฤษ (CMA) ออกคำสั่งชั่วคราวให้ Meta อนุญาตให้ผู้ช่วย AI ของบริษัทอื่นทำงานบน WhatsApp ได้ ภายใต้เงื่อนไขเดิมก่อนที่ CMA จะเริ่มสอบสวนเมื่อ 9 ธ.ค. CMA สงสัยว่า Meta ใช้อำนาจเหนือตลาดจำกัดคู่แข่งเพื่อให้ Muse ได้เปรียบบน WhatsApp หาก Meta ไม่ทำตาม อาจถูกปรับได้สูงสุด 5% ของรายได้ทั่วโลก แต่ CMA ยังไม่ได้วินิจฉัยว่า Meta ทำผิดกฎหมาย ฝั่ง Meta ระบุว่าผู้ใช้ยังเลือกใช้ AI ของคู่แข่งผ่านช่องทางอื่นได้ ส่วนคณะกรรมาธิการยุโรปก็กำลังสอบสวนเรื่องคล้ายกัน (GOV.UK, gHacks, TechRepublic) - **ฝรั่งเศสปรับ 275 ล้านยูโร (15 ธ.ค.)** — หน่วยงานกำกับการแข่งขันของฝรั่งเศสปรับ Meta 275 ล้านยูโร (ราว 295 ล้านดอลลาร์) ฐานใช้อำนาจเหนือตลาดโฆษณาออนไลน์ในทางมิชอบ ตามคำวินิจฉัย Meta ตั้งเงื่อนไขที่ไม่เป็นธรรมกับบริษัทตรวจสอบโฆษณาอิสระ (ad verification คือบริษัทที่ช่วยผู้ลงโฆษณาตรวจว่าโฆษณาแสดงผลจริงและแสดงในที่ที่เหมาะสม) และเลือกปฏิบัติต่อ Adloox บริษัทของฝรั่งเศส หน่วยงานระบุว่า Meta ครองตลาดโฆษณาโซเชียลมีเดียในฝรั่งเศสเกิน 60% ซึ่งตลาดนี้มีมูลค่า 4.18 พันล้านยูโรในปี 2568 Meta ระบุว่าผิดหวังและจะพิจารณาทางเลือกต่อไป (PYMNTS, Newsquawk, Stocktwits) - **แพ้คดี Ofcom ที่ศาลสูงอังกฤษ (18 ธ.ค.)** — ศาลยกคำร้องของ Meta ที่คัดค้านวิธีที่ Ofcom (หน่วยงานกำกับสื่อและการสื่อสารของอังกฤษ) คำนวณค่าธรรมเนียมและค่าปรับสูงสุดภายใต้กฎหมาย Online Safety Act จากรายได้ทั่วโลก ไม่ใช่เฉพาะรายได้ในอังกฤษ ค่าปรับสูงสุดอยู่ที่ 10% ของรายได้ทั่วโลกที่เข้าเกณฑ์ หรือ 18 ล้านปอนด์ แล้วแต่จำนวนใดสูงกว่า ทั้งนี้ Meta ยังไม่ได้ถูกปรับในเรื่องนี้ (ITV, The Next Web)"
+        },
+        {
+          "h": "ตลาดจะตีความข่าวชุดนี้อย่างไร",
+          "p": "- **หาก CMA และคณะกรรมาธิการยุโรปเปลี่ยนคำสั่งชั่วคราวเป็นคำวินิจฉัยถาวร** Muse จะต้องแข่งกับ AI ของบริษัทอื่นบน WhatsApp โดยตรง ซึ่งเป็นปัจจัยที่กดดันสมมติฐานการเติบโตของ Muse ที่นักวิเคราะห์ใช้ประเมินมูลค่าหุ้นอยู่ตอนนี้ - **หาก Meta แสดงให้เห็นในงบไตรมาส 4 ว่ารายได้จาก Muse ทั้งค่าคอมมิชชัน ค่าสมาชิก และ API เริ่มเป็นตัวเลขที่มีนัยสำคัญ** ตลาดมีแนวโน้มให้น้ำหนักกับข่าวกำกับดูแลน้อยลง และให้น้ำหนักกับผลตอบแทนจากงบลงทุน AI มากขึ้น - **หากระบบล่มเกิดซ้ำบ่อย** ความเชื่อมั่นของผู้ลงโฆษณาและผู้ใช้ Muse ในฐานะผู้ช่วยที่ทำธุรกรรมแทนผู้ใช้อาจได้รับผลกระทบ เพราะผู้ใช้ต้องพึ่งพาระบบที่พร้อมใช้งานตลอดเวลามากกว่าการใช้โซเชียลมีเดียทั่วไป"
+        }
+      ],
+      "quote": "เรามองว่าหุ้น Meta สัปดาห์นี้แกว่งตามความรู้สึกของตลาดต่อหุ้นกลุ่ม AI มากกว่าข่าวของบริษัทเอง แต่ข่าวที่น่าจะมีผลนานกว่าคือคำสั่งของ CMA เพราะเป็นครั้งแรกที่ผู้กำกับดูแลเข้ามาจำกัดการใช้ WhatsApp เป็นช่องทางขยาย Muse โดยตรง",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "หุ้น Meta ร่วง 4.1% เหลือ 659.14 ดอลลาร์เมื่อ 14 ธ.ค. หลังแอปล่มทั่วโลกและ Wells Fargo ลดเป้าจาก 995 เหลือ 900 ดอลลาร์ (ยังคง Overweight) ก่อนเด้งกลับไปปิด 703.80 ดอลลาร์ (+3.82%) เมื่อ 17 ธ.ค. ตามหุ้นกลุ่ม AI ที่ฟื้นทั้งกลุ่ม ด้านบวกคือ Meta เปิดตัว Muse Video 2 และ Muse Image 2 พร้อมขายผ่าน API ด้านลบคือ CMA สั่งให้เปิด WhatsApp ให้ AI คู่แข่ง ฝรั่งเศสปรับ 275 ล้านยูโร และ Meta แพ้คดี Ofcom ตัวชี้ขาดถัดไปคือคำสั่งเรื่อง WhatsApp จะกลายเป็นคำวินิจฉัยถาวรหรือไม่ และ Muse จะเริ่มมีรายได้ให้เห็นในงบไตรมาส 4 หรือไม่",
+      "stats": [
+        {
+          "label": "ระบบล่ม 13 ธ.ค.",
+          "value": "Instagram, Facebook, WhatsApp, Messenger, Threads, Muse, Ads Manager",
+          "change": "ผู้ใช้ในสหรัฐฯ แจ้งปัญหา Instagram ราว 34,000 รายช่วงพีก"
+        },
+        {
+          "label": "Wells Fargo (14 ธ.ค.)",
+          "value": "Overweight",
+          "change": "เป้า 995 → 900 ดอลลาร์"
+        },
+        {
+          "label": "ราคาปิด 14 ธ.ค.",
+          "value": "659.14 ดอลลาร์ (-4.10%)",
+          "change": "Nasdaq -1.2%"
+        },
+        {
+          "label": "ราคาปิด 17 ธ.ค.",
+          "value": "703.80 ดอลลาร์ (+3.82%)",
+          "change": "ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (779.82) ราว 9.75%"
+        },
+        {
+          "label": "Muse Video 2 / Image 2 (16 ธ.ค.)",
+          "value": "คลิป 4-30 วินาที 720p",
+          "change": "API 0.08 ดอลลาร์/วินาที, 0.01 ดอลลาร์/ภาพ"
+        },
+        {
+          "label": "CMA (14-15 ธ.ค.)",
+          "value": "คำสั่งชั่วคราวเปิด WhatsApp ให้ AI คู่แข่ง",
+          "change": "ไม่ทำตามอาจถูกปรับสูงสุด 5% ของรายได้ทั่วโลก"
+        },
+        {
+          "label": "ฝรั่งเศส (15 ธ.ค.)",
+          "value": "ปรับ 275 ล้านยูโร (ราว 295 ล้านดอลลาร์)",
+          "change": "ส่วนแบ่งตลาดโฆษณาโซเชียลในฝรั่งเศสเกิน 60%"
+        },
+        {
+          "label": "ศาลสูงอังกฤษ (18 ธ.ค.)",
+          "value": "ยกคำร้องของ Meta ต่อ Ofcom",
+          "change": "ค่าปรับสูงสุด 10% ของรายได้ทั่วโลกที่เข้าเกณฑ์ หรือ 18 ล้านปอนด์"
+        },
+        {
+          "label": "เงินปันผล",
+          "value": "0.525 ดอลลาร์ต่อหุ้น",
+          "change": "จ่าย 22 ธ.ค."
+        }
+      ],
+      "sources": [
+        {
+          "text": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users — Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+        },
+        {
+          "text": "Instagram, WhatsApp, and Facebook disrupted by a global Meta outage — The Next Web",
+          "url": "https://thenextweb.com/news/meta-outage-down-worldwide"
+        },
+        {
+          "text": "Meta Says WhatsApp, Instagram And Facebook Outage Was Not A Cyberattack — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-says-whats-app-instagram-and-facebook-outage-was-not-a-cyberattack-says-internal-technical-issue-resolved/cN5vDElR96O"
+        },
+        {
+          "text": "Meta shares fall after weekend app outage — Rio Times",
+          "url": "https://riotimesonline.com/meta-shares-fall-after-weekend-app-outage"
+        },
+        {
+          "text": "Meta stock falls on global outages and price target cut — StocksDown Under",
+          "url": "https://stocksdownunder.com/meta-stock-falls-global-outages-price-target/"
+        },
+        {
+          "text": "Could Meta Actually Climb 37%? Or Is Wells Fargo Totally Wrong? — TIKR",
+          "url": "https://www.tikr.com/blog/could-meta-actually-climb-37-or-is-wells-fargo-totally-wrong"
+        },
+        {
+          "text": "Meta Stock Slides After Weekend Outages, Wells Fargo Target Cut — Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64134010/meta-stock-slides-after-weekend-outages-wells-fargo-target-cut"
+        },
+        {
+          "text": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits? — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
+        },
+        {
+          "text": "META technical data, December 15 — SwingTradeBot",
+          "url": "https://swingtradebot.com/equities/META"
+        },
+        {
+          "text": "Meta Stock Rises 3.8% as Tech Stocks Rally (Dec 17) — Gotrade",
+          "url": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-18-2026/"
+        },
+        {
+          "text": "Meta Shares Hit 8-week High — Trading Economics",
+          "url": "https://tradingeconomics.com/fb:us/news/610700"
+        },
+        {
+          "text": "Meta launches Muse Image 2 and Video 2 AI models — Digit",
+          "url": "https://www.digit.in/news/general/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements.html"
+        },
+        {
+          "text": "Meta rolls out muse-image-2.0 and muse-video-2.0 models on its API — Crypto Briefing",
+          "url": "https://cryptobriefing.com/meta-muse-image-video-2-api/"
+        },
+        {
+          "text": "Muse can now create and edit longer videos — Engadget",
+          "url": "https://engadget.com/2348799/muse-can-now-create-and-edit-longer-videos"
+        },
+        {
+          "text": "CMA orders Meta to allow rival AI agents access to WhatsApp — GOV.UK",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "text": "Meta Must Let Rival AI Agents Back on WhatsApp in the UK, CMA Orders — gHacks",
+          "url": "https://www.ghacks.net/2026/12/16/whatsapp-rival-ai-agents-cma-meta-order/"
+        },
+        {
+          "text": "CMA Orders Meta to Allow Rival AI Agents on WhatsApp — TechRepublic",
+          "url": "https://techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea"
+        },
+        {
+          "text": "France fines Meta $295 million over online advertising practices — PYMNTS",
+          "url": "https://www.pymnts.com/cpi-posts/france-fines-meta-295-million-over-online-advertising-practices/"
+        },
+        {
+          "text": "French Competition Authority fines Meta EUR 275mln — Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/french-competition-authority-fines-meta-meta-eur-275mln-for-abusive-practices-against-independent-ad-verifiers"
+        },
+        {
+          "text": "Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-hit-with-275-m-french-antitrust-fine-over-ad-verification-rules-watchdog-finds-discrim-1h28tjg/cN5ybN4Rab5"
+        },
+        {
+          "text": "France Fines Meta €275M, About 13 Hours of Its 2025 Revenue — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-france-fines-meta-275m-about-13-hours-of-its-2025-revenue/"
+        },
+        {
+          "text": "Multimillion-pound penalties remain in place after Meta loses challenge to Ofcom — ITV",
+          "url": "https://www.itv.com/news/2026-12-18/multimillion-pound-penalties-remain-in-place-after-meta-loses-challenge-to-ofcom"
+        },
+        {
+          "text": "Meta loses High Court fight over how Ofcom sets online safety fines — The Next Web",
+          "url": "https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue"
+        }
+      ]
+    },
+    "tags": [
+      "ระบบล่ม",
+      "Wells Fargo",
+      "CMA",
+      "WhatsApp",
+      "Muse",
+      "ฝรั่งเศส",
+      "Ofcom",
+      "Muse Video 2",
+      "Online Safety Act"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 137,
+    "cat": "คลาวด์เอไอ",
+    "title": "CoreWeave เด้งแรงทั้งสัปดาห์ก่อนหลุด Nasdaq-100 วันจันทร์ เงินกู้ระดับลงทุน 4.3 พันล้านดอลลาร์ดอกเบี้ยราว 7.4% ช่วยคลายกังวลหนี้ แต่ Baird และ Mizuho ยังลดเป้า",
+    "excerpt": "CoreWeave (CRWV) จะถูกถอดออกจาก Nasdaq-100 ก่อนตลาดเปิดวันจันทร์ที่ 21 ธ.ค. แต่ในสัปดาห์ที่ผ่านมาหุ้นกลับดีดขึ้นติดต่อกันหลายวัน ปิดวันศุกร์ที่ 18 ธ.ค. ราว 55.63 ดอลลาร์ หลังบริษัทปิดดีลเงินกู้ระดับลงทุน (investment grade) 4.3 พันล้านดอลลาร์ ดอกเบี้ยโดยนัยราว 7.4% ขณะที่ Baird และ Mizuho ยังลดราคาเป้าหมาย",
+    "author": "ทีมข่าว PixelVest",
+    "date": "20 ธ.ค. 2026",
+    "iso": "2026-12-20",
+    "read": 4,
+    "syms": [
+      "CRWV"
+    ],
+    "rank": 137,
+    "body": {
+      "intro": "หุ้น CoreWeave, Inc. (NASDAQ: CRWV) จะถูก **ถอดออกจากดัชนี Nasdaq-100 ก่อนตลาดเปิดวันจันทร์ที่ 21 ธันวาคม 2569** ตามประกาศของ Nasdaq เมื่อวันที่ 11 ธ.ค. ทั้งที่เพิ่งเข้าดัชนีเมื่อเดือนมิถุนายน แต่ในสัปดาห์ที่กองทุนดัชนีต้องขายหุ้นออก ราคากลับขึ้นติดต่อกันหลายวัน Unusual Whales รายงานว่าหุ้นปิดวันศุกร์ที่ 18 ธ.ค. ที่ **55.63 ดอลลาร์ เพิ่มขึ้น 4.02 ดอลลาร์ หรือ 7.8%** (*TradingKey ระบุว่าบวก 8.18% ตัวเลขไม่ตรงกันเล็กน้อย*) ส่วนวันที่ 11 ธ.ค. ซึ่งเป็นวันประกาศถอดดัชนี หุ้นปิดที่ 40.75 ดอลลาร์ (24/7 Wall St., FourWeekMBA) ตลาดตอบรับข่าวเงินกู้มากกว่าข่าวถอดดัชนี เมื่อวันที่ 14 ธ.ค. CoreWeave ประกาศปิดดีล **เงินกู้ระดับลงทุน (investment grade) วงเงิน 4.3 พันล้านดอลลาร์** ที่ดอกเบี้ยต่ำกว่าหุ้นกู้เดิมของบริษัทเกือบครึ่งหนึ่ง ข่าวนี้ต่อจากบทความวันที่ 21 พ.ย. ที่เราเขียนถึงตอนหุ้นหลุดราคา IPO 40 ดอลลาร์ เพราะกังวลดอกเบี้ยจ่าย ถึงตอนนี้ต้นทุนเงินกู้ของบริษัทกลายเป็นเรื่องที่ตลาดดูมากที่สุด - **มูลค่าตลาดลดลงต่ำกว่าเกณฑ์** — 24/7 Wall St. และ FourWeekMBA รายงานว่าราคาหุ้นลดลงจาก 111.29 ดอลลาร์ (ปิดวันที่ 22 มิ.ย. ช่วงที่เข้าดัชนี) เหลือ 40.75 ดอลลาร์ในวันที่ 11 ธ.ค. หรือ **ลดลง 63.4%** ภายใน 182 วัน Nacionale ระบุว่ามูลค่าตลาด ณ วันนับ 30 พ.ย. อยู่ราว 26.7 พันล้านดอลลาร์ (*อีกแหล่งระบุ 22.66 พันล้านดอลลาร์ ตัวเลขไม่ตรงกันเพราะอาจวัดคนละวัน*) - **ใครเข้า ใครออก** — บริษัทที่เข้าดัชนีคือ Anthropic, General Motors, Hilton, Kimberly-Clark และ Medline ส่วนบริษัทที่ออกคือ Alnylam, CoreWeave, DexCom, Microchip และ Old Dominion Freight Line Anthropic เข้าตามกฎ fast entry ซึ่งให้บริษัทที่เพิ่งเข้าตลาดและมีขนาดถึงเกณฑ์เข้าดัชนีได้เร็ว (Crypto Briefing, StockAnalysis) - **Nebius ยังอยู่** — Stocktwits รายงานว่า Nebius (NBIS) ซึ่งเข้าดัชนีพร้อมกันในเดือนมิถุนายน ยังอยู่ในดัชนีต่อ และเป็นบริษัท neocloud (ผู้ให้เช่า GPU บนคลาวด์ที่เน้นงานเอไอโดยเฉพาะ) รายเดียวที่เหลืออยู่ใน Nasdaq-100 - **ไม่กระทบธุรกิจโดยตรง** — การถอดออกจากดัชนีไม่เปลี่ยนสถานะการจดทะเบียนใน Nasdaq และไม่กระทบสัญญาลูกค้า แต่กองทุนดัชนีทุกกองต้องขายหุ้นออก แหล่งข่าวหลายแห่งคาดว่ากองทุนจะทำรายการช่วงปิดตลาดวันศุกร์ที่ 18 ธ.ค. *ทีมข่าวยังไม่มีข้อมูลยืนยันปริมาณการขายจริงในวันนั้น* - **ดอกเบี้ย SOFR + 300 basis points** (SOFR คืออัตราดอกเบี้ยอ้างอิงระยะสั้นของสหรัฐฯ ส่วน 100 basis points เท่ากับ 1%) บริษัทระบุว่าคิดเป็นอัตราผลตอบแทนโดยนัยราว 7.4% และครบกำหนดเดือน ธ.ค. 2575 ตอนเปิดขาย ดอกเบี้ยที่เสนอไว้คือ SOFR + 325 การปิดดีลได้ต่ำกว่าที่เสนอไว้ตอนแรกแสดงว่ามีผู้ให้กู้สนใจมาก - **ได้อันดับเครดิตระดับลงทุน** — ตัววงเงินได้อันดับระหว่าง Baa1 ถึง A- ทั้งที่อันดับเครดิตของ CoreWeave เองยังอยู่ในระดับ junk (ต่ำกว่าระดับลงทุน) ที่ทำแบบนี้ได้เพราะเงินกู้ผูกกับสัญญาระยะยาวของลูกค้าที่มีอันดับเครดิตระดับลงทุน และเป็นเงินกู้แบบ non-recourse ที่เจ้าหนี้มีสิทธิ์เรียกคืนจากสินทรัพย์ของโครงการนั้นเท่านั้น - **ผูกกับงานของ Meta** — Bloomberg Government และ Crypto Briefing รายงานว่าเงินก้อนนี้จะใช้ซื้อ GPU Nvidia GB300 จำนวน 59,688 ตัว เพื่อให้บริการ Meta ภายใต้สัญญาแบบ take-or-pay (ลูกค้าต้องจ่ายตามสัญญาไม่ว่าจะใช้งานจริงหรือไม่) *ประกาศของบริษัทไม่ได้ระบุชื่อลูกค้า ข้อมูลเรื่อง Meta มาจากรายงานของสื่อ* - **ผู้จัดการเงินกู้** — Morgan Stanley และ MUFG เบิกได้ถึง 30 ก.ย. 2570 ข้อมูลที่ทำให้ดีลนี้สำคัญคือส่วนต่างดอกเบี้ย FourWeekMBA คำนวณว่าหุ้นกู้อัตรา 9.625% ครบกำหนดปี 2575 ของบริษัทมีอัตราผลตอบแทนราว 14.21% เมื่อวันที่ 11 พ.ย. ส่วน Unusual Whales รายงานว่าหุ้นกู้ครบกำหนดปี 2574 เคยมีอัตราผลตอบแทนราว 18% ในเดือน พ.ย. (*ทั้งสองตัวเลขเป็นการคำนวณของแต่ละแหล่ง ไม่ใช่ราคาตลาดจากแหล่งทางการ*) เทียบกับ 7.4% ของดีลนี้ เรามองว่าตลาดเห็นว่าบริษัทยังหาเงินกู้ราคาถูกได้ถ้ามีสัญญาลูกค้ารายใหญ่ค้ำ ทั้งที่ตัวบริษัทถูกมองว่าเสี่ยง ถ้าคำนวณจากราคาปิด 40.75 ดอลลาร์ (11 ธ.ค.) ถึง 55.63 ดอลลาร์ (18 ธ.ค.) หุ้นขึ้นราว 36.5% ในหนึ่งสัปดาห์ (*ทีมข่าวคำนวณเองจากตัวเลขของสองแหล่ง*) TradingKey ระบุว่าการขึ้นวันที่ 18 ธ.ค. มาจากแรงซื้อหุ้นเอไอ การซื้อคืนหุ้นของคนที่ขายชอร์ตไว้ (short covering) และหุ้นเทคโนโลยีที่แข็งแรงทั้งกลุ่ม *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "ทำไม CoreWeave ถึงหลุด Nasdaq-100 หลังเข้าได้แค่ 6 เดือน",
+          "p": "Nasdaq-100 คือดัชนีของบริษัทที่ไม่ใช่สถาบันการเงิน 100 แห่งที่มีมูลค่าตลาดสูงสุดใน Nasdaq และเป็นดัชนีที่กองทุน QQQ กับกองทุนดัชนีอีกจำนวนมากใช้อ้างอิง Nasdaq ปรับรายชื่อปีละครั้งตามมูลค่าตลาด และไม่ได้ให้เหตุผลเฉพาะของแต่ละบริษัท"
+        },
+        {
+          "h": "เงินกู้ 4.3 พันล้านดอลลาร์: ทำไมตลาดให้ความสำคัญ",
+          "p": "ดีลนี้เรียกว่า **DDTL 4.5** (DDTL หรือ delayed draw term loan คือวงเงินกู้ที่บริษัทค่อย ๆ เบิกได้ตามความคืบหน้าของโครงการ) รายละเอียดตามรายงานของ DatacenterDynamics, Unite.AI และ Crypto Briefing มีดังนี้"
+        },
+        {
+          "h": "ราคาหุ้นทั้งสัปดาห์",
+          "p": "- **15 ธ.ค. (จันทร์)** — TradingKey รายงานว่าหุ้นปิดบวก 7.43% หลังประกาศเงินกู้ - **16 ธ.ค. (พุธ)** — StocksToTrade รายงานว่าหุ้นขึ้นราว 13% ไปที่ 46.42 ดอลลาร์ระหว่างวัน *(แหล่งนี้ระบุวันที่ของบทความเป็น 16 ธ.ค. แต่ MarketBeat ระบุว่าวันประกาศลดเป้าของ Mizuho คือวันพุธ ลำดับวันที่จึงยังไม่ชัดเจน)* - **17 ธ.ค. (พฤหัส)** — Börse Express รายงานว่าหุ้นบวก 8.9% บนตลาด Tradegate และขึ้น 27% ในเจ็ดวัน - **18 ธ.ค. (ศุกร์)** — ปิด 55.63 ดอลลาร์ บวก 7.8% Unusual Whales ระบุว่ายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 138.25 ดอลลาร์อยู่ 59.8% และมูลค่าตลาดราว 24.04 พันล้านดอลลาร์"
+        },
+        {
+          "h": "มุมบวก: ต้นทุนเงินกู้ลดลง และเงินทุนสำหรับ backlog ปีหน้าเริ่มครบ",
+          "p": "- **ต้นทุนเงินกู้ต่ำกว่าที่ตลาดกลัว** — ดอกเบี้ย 7.4% อยู่ในกรอบ 7–7.5% ที่ CFO ให้ไว้ (FourWeekMBA) สิ่งที่ตลาดกังวลมาตั้งแต่เดือน พ.ย. คือดอกเบี้ยจ่ายรายไตรมาสที่ผู้บริหารคาดว่าจะเกิน 1 พันล้านดอลลาร์ ถ้าเงินกู้ก้อนใหม่ ๆ มีต้นทุนใกล้ระดับนี้ ภาระดอกเบี้ยที่เพิ่มขึ้นอาจน้อยกว่าที่ตลาดกังวล - **แผนการเงินมีหลายส่วน** — เมื่อวันที่ 7 ธ.ค. บริษัทขายหุ้นและใบสำคัญแสดงสิทธิ (warrant) ให้ Jane Street มูลค่า 3 พันล้านดอลลาร์ ที่ 60 ดอลลาร์ต่อหน่วย มีรายงานว่าราคานี้สูงกว่าราคาปิดวันก่อนหน้าราว 25% และยังมีเงินจากโครงการขายหุ้นผ่านตลาดราว 650 ล้านดอลลาร์ และเงินที่คาดว่าลูกค้าจะจ่ายล่วงหน้าอีก 1.5 พันล้านดอลลาร์ บริษัทระบุว่าเงินชุดนี้ครอบคลุม backlog ถึงสิ้นปีหน้า และยืนยันเป้ารายได้ปี 2569 ที่ 13–13.3 พันล้านดอลลาร์ (StockAnalysis, Hedgeweek) - **ทั้งปีได้วงเงิน DDTL แล้ว 18.5 พันล้านดอลลาร์** — ประกอบด้วย DDTL 4.0 (8.5 พันล้าน, มี.ค.), DDTL 5.0 (3.1 พันล้าน, พ.ค.), DDTL 5.5 (2.6 พันล้าน, ส.ค.) และก้อนล่าสุด 4.3 พันล้านดอลลาร์"
+        },
+        {
+          "h": "มุมลบ: นักวิเคราะห์ยังลดเป้า และหุ้นอาจถูกปรับเพิ่มจำนวนในอนาคต",
+          "p": "- **Baird และ Mizuho ลดเป้า** — Price-target.com รายงานว่า Baird ลดเป้าลง 25% จาก 100 เหลือ **75 ดอลลาร์** แต่ยังคงคำแนะนำเชิงบวก (*Defense World ระบุว่า Overweight ส่วน Price-target.com ระบุว่า Outperform*) และ Mizuho คงคำแนะนำ Neutral และลดเป้าจาก 60 เหลือ **50 ดอลลาร์** (MarketBeat) ซึ่งเป็นการลดครั้งที่สองในเดือนนี้ หลังลดจาก 68 เหลือ 60 ดอลลาร์เมื่อวันที่ 7 ธ.ค. เพราะดีลขายหุ้นให้ Jane Street Price-target.com ระบุว่านี่เป็นการลดเป้าครั้งที่ 6 ในช่วงนี้ ส่วนเป้าเฉลี่ยตาม MarketBeat อยู่ที่ 112.77 ดอลลาร์ - **ความเสี่ยงหุ้นถูกปรับเพิ่มจำนวน (dilution)** — StockAnalysis รายงานว่าถ้าใช้สิทธิ์ใบสำคัญแสดงสิทธิในดีล Jane Street ครบทั้งหมด จำนวนหุ้นอาจเพิ่มขึ้นสูงสุด 17.6% โดยใบสำคัญแสดงสิทธิชุดที่แยกซื้อขายได้มีราคาใช้สิทธิ 95 ดอลลาร์ ถึงปี 2574 ถ้าใช้สิทธิ์ครบจะได้เงินเพิ่ม 4.75 พันล้านดอลลาร์ - **หนี้รวมยังสูงมาก** — Trefis ประเมินหนี้ราว 66 พันล้านดอลลาร์ มากกว่ามูลค่าตลาดของบริษัทเกินสองเท่า ส่วน CNBC รายงานเมื่อวันที่ 17 ธ.ค. ว่าหนี้ของดาต้าเซ็นเตอร์เอไอโดยรวมเริ่มมีต้นทุนสูงขึ้น และผู้ให้กู้กำลังเข้มงวดเงื่อนไขมากขึ้น ดีลที่ได้ดอกเบี้ยดีจึงอาจมาจากสัญญาของ Meta มากกว่าเครดิตของ CoreWeave เอง - **ไม่มีแรงซื้อจากกองทุนดัชนีแล้ว** — หลังออกจาก Nasdaq-100 แรงซื้อหุ้นจะไม่มีกองทุนดัชนีช่วยพยุง และราคาอาจผันผวนกว่าเดิม"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาต่อ",
+          "p": "- **ราคาหลังวันที่ 21 ธ.ค.** — ถ้ากองทุนดัชนีขายออกไปหมดแล้วตั้งแต่วันที่ 18 ธ.ค. แรงขายจากเรื่องนี้ก็น่าจะจบไปแล้ว แต่ถ้ายังขายไม่หมด แรงขายอาจต่อเนื่อง - **เงินกู้ก้อนต่อไป** — ถ้าดีลถัดไปยังได้ดอกเบี้ยระดับ 7% ก็จะยืนยันว่าบริษัทหาเงินผ่านสัญญาลูกค้าได้จริง แต่ถ้าต้นทุนขยับขึ้นตามที่ CNBC รายงาน ข้อดีของดีลนี้ก็จะลดลง - **งบไตรมาส 4** — Trefis คาดว่าจะประกาศในเดือน ก.พ. 2570 ตัวเลขที่ต้องดูคือดอกเบี้ยจ่ายเทียบกับกรอบ 1.05–1.15 พันล้านดอลลาร์"
+        }
+      ],
+      "quote": "ข่าวที่ใหญ่กว่าการหลุด Nasdaq-100 คือ CoreWeave ยังกู้เงินดอกเบี้ยราว 7% ได้ ถ้ามีสัญญาลูกค้ารายใหญ่อย่าง Meta ค้ำ แม้เครดิตของตัวบริษัทยังอยู่ในระดับ junk ราคาหุ้นที่เด้งแรงทั้งสัปดาห์ที่กองทุนดัชนีต้องขายออก แสดงว่าในระยะสั้นตลาดให้น้ำหนักกับต้นทุนเงินทุนมากกว่าสถานะในดัชนี แต่นักวิเคราะห์ที่ยังลดเป้า กับหุ้นที่อาจถูกปรับเพิ่มจำนวน ก็แสดงว่าตลาดยังไม่มั่นใจในงบดุลของบริษัท",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "CRWV จะออกจาก Nasdaq-100 ก่อนตลาดเปิดวันที่ 21 ธ.ค. หลังมูลค่าตลาดลดลงกว่า 63% นับจากเข้าดัชนี แต่หุ้นดีดจาก 40.75 ดอลลาร์ (11 ธ.ค.) ไปปิด 55.63 ดอลลาร์ (18 ธ.ค.) หลังบริษัทได้เงินกู้ระดับลงทุน 4.3 พันล้านดอลลาร์ ดอกเบี้ยราว 7.4% ที่ผูกกับงานของ Meta ฝั่งลบคือ Baird ลดเป้าเหลือ 75 ดอลลาร์ Mizuho เหลือ 50 ดอลลาร์ หนี้รวมยังเกินมูลค่าตลาด และหุ้นอาจถูกปรับเพิ่มจำนวนจากใบสำคัญแสดงสิทธิของดีล Jane Street",
+      "stats": [
+        {
+          "label": "ราคาปิด 18 ธ.ค. 2569",
+          "value": "$55.63",
+          "change": "+7.8% (Unusual Whales) / +8.18% (TradingKey)"
+        },
+        {
+          "label": "ราคาปิด 11 ธ.ค. 2569 (วันประกาศถอดดัชนี)",
+          "value": "$40.75",
+          "change": ""
+        },
+        {
+          "label": "ลดลงนับจากเข้า Nasdaq-100",
+          "value": "-63.4%",
+          "change": "จาก $111.29 (22 มิ.ย.)"
+        },
+        {
+          "label": "มีผลถอดดัชนี",
+          "value": "ก่อนตลาดเปิด 21 ธ.ค. 2569",
+          "change": ""
+        },
+        {
+          "label": "มูลค่าตลาด",
+          "value": "~$24.04 พันล้าน",
+          "change": "Unusual Whales"
+        },
+        {
+          "label": "จุดสูงสุด 52 สัปดาห์",
+          "value": "$138.25",
+          "change": ""
+        },
+        {
+          "label": "เงินกู้ DDTL 4.5",
+          "value": "$4.3 พันล้าน",
+          "change": "SOFR+300, ~7.4%, ครบกำหนด ธ.ค. 2575"
+        },
+        {
+          "label": "GPU ที่จะซื้อ",
+          "value": "59,688 ตัว (GB300)",
+          "change": "ผูกกับสัญญา Meta (ตามรายงานสื่อ)"
+        },
+        {
+          "label": "วงเงิน DDTL ทั้งปี 2569",
+          "value": "$18.5 พันล้าน",
+          "change": ""
+        },
+        {
+          "label": "ดีล Jane Street (7 ธ.ค.)",
+          "value": "$3 พันล้าน ที่ $60/หน่วย",
+          "change": "warrant ราคาใช้สิทธิ $95"
+        },
+        {
+          "label": "Baird",
+          "value": "เป้า $100 → $75",
+          "change": ""
+        },
+        {
+          "label": "Mizuho (Neutral)",
+          "value": "เป้า $60 → $50",
+          "change": ""
+        },
+        {
+          "label": "เป้าเฉลี่ย",
+          "value": "$112.77",
+          "change": "MarketBeat"
+        }
+      ],
+      "sources": [
+        {
+          "text": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/"
+        },
+        {
+          "text": "CoreWeave Exits the Nasdaq-100 After 182 Days, Down 63.4% — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-coreweave-exits-the-nasdaq-100-after-182-days-down-63/"
+        },
+        {
+          "text": "Why is CoreWeave leaving the Nasdaq-100? — Nacionale",
+          "url": "https://www.nacionale.com/en/articles/why-is-coreweave-leaving-nasdaq-100-crwv-removed-december-21-anthropic-joins"
+        },
+        {
+          "text": "Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join the Nasdaq-100 — Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-gm-hilton-join-nasdaq-100/"
+        },
+        {
+          "text": "Nvidia-backed AI cloud provider CoreWeave dropped from Nasdaq-100 — StockAnalysis",
+          "url": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/"
+        },
+        {
+          "text": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL"
+        },
+        {
+          "text": "CoreWeave secures further $4.3 billion credit facility for GPU purchases — DatacenterDynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/"
+        },
+        {
+          "text": "CoreWeave closes $4.3B delayed draw term loan — Unite.AI",
+          "url": "https://unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure"
+        },
+        {
+          "text": "CoreWeave secures $4.3B loan to buy Nvidia GPUs for Meta data center — Crypto Briefing",
+          "url": "https://cryptobriefing.com/coreweave-secures-43b-loan-to-buy-nvidia-gpus-for-meta-data-center/"
+        },
+        {
+          "text": "CoreWeave's $4.3 Billion Meta-Tied Loan Revives High-Grade Goals — Bloomberg Government",
+          "url": "https://news.bgov.com/mergers-and-acquisitions/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta"
+        },
+        {
+          "text": "CoreWeave Closes $4.3B Loan at 7.4%, Inside Its CFO's Guide — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-coreweave-closes-4-3b-loan-at-7-4-inside-its-cfos-guide/"
+        },
+        {
+          "text": "CoreWeave Launches $4.3B Meta GPU Loan at SOFR Plus 3.25% — FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-coreweave-launches-4-3b-meta-gpu-loan-at-sofr-plus-3-25/"
+        },
+        {
+          "text": "CoreWeave Just Borrowed $4.3 Billion at Half Its Junk-Bond Rate — 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/"
+        },
+        {
+          "text": "CoreWeave stock rises on financing rebound (Dec 18) — Unusual Whales",
+          "url": "https://unusualwhales.com/news/coreweave-stock-rises-financing-rebound-2026-12-18"
+        },
+        {
+          "text": "CoreWeave Inc Stock (CRWV) Closed Up by 8.18% on Dec 18 — TradingKey",
+          "url": "https://www.tradingkey.com/news/market-movers/262354867-market-movers-crwv-20261218"
+        },
+        {
+          "text": "CoreWeave Inc Stock (CRWV) Moved Up by 7.43% on Dec 15 — TradingKey",
+          "url": "https://www.tradingkey.com/news/market-movers/262349968-market-movers-crwv-20261215"
+        },
+        {
+          "text": "CoreWeave (CRWV) Rebounds 6% on $4.3B Delayed Draw Term Loan Facility — GuruFocus",
+          "url": "https://www.gurufocus.com/news/9257856/coreweave-crwv-rebounds-6-on-43b-delayed-draw-term-loan-facility"
+        },
+        {
+          "text": "CoreWeave (CRWV) Shares Jump 9% as Baird Keeps Overweight Rating on Lower Target — GuruFocus",
+          "url": "https://www.gurufocus.com/news/9261880/coreweave-crwv-shares-jump-9-as-baird-keeps-overweight-rating-on-lower-target"
+        },
+        {
+          "text": "CoreWeave Aktie: Donnerstagsplus von 9 Prozent — Börse Express",
+          "url": "https://www.boerse-express.com/news/articles/coreweave-aktie-donnerstagsplus-von-9-prozent-972802"
+        },
+        {
+          "text": "CoreWeave Inc (CRWV) news 2026-12-16 — StocksToTrade",
+          "url": "https://stockstotrade.com/news/coreweave-inc-crwv-news-2026-12-16/"
+        },
+        {
+          "text": "Mizuho Lowers CoreWeave Price Target to $50 — Price-target.com",
+          "url": "https://price-target.com/2026/12/16/180874/"
+        },
+        {
+          "text": "CoreWeave Stock Price Target Lowered at Mizuho — MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-coreweave-nasdaq-crwv-stock-price-target-lowered-at-mizuho-2026-12-16/"
+        },
+        {
+          "text": "CoreWeave Stock Price Target Cut by Mizuho — Defense World",
+          "url": "https://www.defenseworld.net/2026/12/18/coreweave-nasdaqcrwv-stock-price-target-cut-by-mizuho.html"
+        },
+        {
+          "text": "Mizuho cuts CoreWeave price target to $60 after $3 billion Jane Street equity raise — Blockspace",
+          "url": "https://blockspace.media/insight/coreweave-mizuho-price-target-cut/"
+        },
+        {
+          "text": "CoreWeave raises $3B from Jane Street in stock and warrants — StockAnalysis",
+          "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/"
+        },
+        {
+          "text": "Jane Street invests further $3bn in AI cloud provider CoreWeave — Hedgeweek",
+          "url": "https://hedgeweek.com/news/jane-street-invests-further-3bn-in-ai-cloud-provider-coreweave"
+        },
+        {
+          "text": "What Just Happened To CoreWeave Stock? — Trefis",
+          "url": "https://www.trefis.com/stock/crwv/articles/630672/what-just-happened-to-coreweave-stock-2/2026-12-02"
+        },
+        {
+          "text": "CRWV: CoreWeave — CNBC",
+          "url": "https://www.cnbc.com/quotes/CRWV"
+        }
+      ]
+    },
+    "tags": [
+      "คลาวด์เอไอ",
+      "CoreWeave",
+      "Nasdaq-100",
+      "ปรับดัชนี",
+      "เงินกู้",
+      "DDTL",
+      "Meta",
+      "Jane Street",
+      "หนี้",
+      "neocloud"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 138,
+    "cat": "อวกาศ",
+    "title": "Rocket Lab ปิดดีลซื้อ Iridium 8 พันล้านดอลลาร์เร็วกว่ากำหนดราวครึ่งปี หุ้น RKLB ร่วงวันที่ FCC อนุมัติก่อนเด้งราว 4-5% วันปิดดีล",
+    "excerpt": "Rocket Lab ปิดดีลซื้อ Iridium มูลค่าราว 8 พันล้านดอลลาร์เมื่อ 17 ธ.ค. เร็วกว่าเป้ากลางปี 2570 ได้ดาวเทียม 66 ดวง คลื่น L-band และผู้ใช้กว่า 2.62 ล้านราย หุ้น RKLB ร่วงหนักวันที่ FCC อนุมัติเพราะกังวลเรื่องหุ้นเพิ่มทุนและหนี้ ก่อนเด้งราว 4-5% วันปิดดีล",
+    "author": "ทีมข่าว PixelVest",
+    "date": "20 ธ.ค. 2026",
+    "iso": "2026-12-20",
+    "read": 4,
+    "syms": [
+      "RKLB"
+    ],
+    "rank": 138,
+    "body": {
+      "intro": "วันที่ 17 ธันวาคม 2569 **Rocket Lab (RKLB)** ประกาศว่าซื้อกิจการ **Iridium Communications** เสร็จแล้ว มูลค่าดีลราว **8 พันล้านดอลลาร์** (Virginia Business, Breaking Defense) เร็วกว่าเป้าเดิมที่บริษัทตั้งไว้ว่าจะปิดดีลราวกลางปี 2570 ก่อนหน้านั้นหนึ่งวัน FCC (คณะกรรมการกำกับกิจการสื่อสารของสหรัฐฯ) อนุมัติการโอนใบอนุญาตของ Iridium ซึ่งเป็นการอนุมัติจากหน่วยงานกำกับชุดสุดท้ายที่ดีลยังรออยู่ ต่อจากนี้ Iridium จะดำเนินงานในชื่อ **\"Iridium, a Rocket Lab Company\"** และ Matt Desch ซีอีโอของ Iridium จะอยู่ช่วยงานควบรวมต่ออีกหลายเดือน แต่หุ้นตอบสนองสวนทางกับข่าวดีด้านกฎระเบียบ วันพุธที่ 16 ธ.ค. ซึ่งเป็นวันที่ FCC อนุมัติ หุ้น RKLB ร่วงหนัก Motley Fool รายงานว่าช่วงบ่ายหุ้นลง **9.9%** และหน้าข้อมูลของ Nasdaq ระบุราคาปิด **53.79 ดอลลาร์ (-5.67%)** ส่วน StockStory รายงานว่าหุ้นลง 8.9% ตัวเลขยังไม่ตรงกันระหว่างแหล่ง วันถัดมาที่ปิดดีล หุ้นเด้งกลับ TIKR รายงานว่าขึ้นราว **4%** และ StockStory รายงานว่าช่วงเช้าขึ้น **5.2%** *ข่าวลำดับที่ 48 และ 58 เขียนถึงแผนระดมทุนและการโหวตของผู้ถือหุ้น Iridium ส่วนข่าวลำดับที่ 103 เขียนถึงข้อโต้แย้งของ Globalstar ต่อ FCC ข่าวนี้เป็นเรื่องใหม่ คือ FCC อนุมัติ ดีลปิดแล้ว และหุ้นตอบสนองต่อการปิดดีล* **เงื่อนไขดีล:** ผู้ถือหุ้น Iridium ได้เงินสด **27 ดอลลาร์** บวกหุ้น Rocket Lab **0.4 หุ้น** ต่อหุ้น Iridium 1 หุ้น อัตราแลกนี้มีกรอบ (collar) อยู่ ถ้าราคาเฉลี่ยของ RKLB อยู่ที่ 67.50 ดอลลาร์หรือต่ำกว่า ผู้ถือหุ้น Iridium จะได้หุ้น 0.4 หุ้นซึ่งเป็นอัตราสูงสุด ราคา RKLB ช่วงนี้ต่ำกว่า 67.50 ดอลลาร์ จึงต้องออกหุ้นให้ในอัตราสูงสุด ส่วนเงินสดมาจากการขายหุ้นเพิ่มทุนแบบทยอยขายผ่านตลาด (at-the-market offering) ที่จบไปเมื่อ ก.ย. ได้เงินราว **1.944 พันล้านดอลลาร์** จากหุ้นใหม่ **29.3 ล้านหุ้น** (SEC 8-K) *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "Rocket Lab ได้อะไรจาก Iridium",
+          "p": "- **ดาวเทียมพร้อมใช้งาน:** ได้เครือข่ายดาวเทียมสื่อสารวงโคจรต่ำ (LEO) **66 ดวง** ที่ดาวเทียมแต่ละดวงส่งข้อมูลถึงกันได้โดยตรง (cross-linked) พร้อมสถานีภาคพื้นดิน (GPS World, รายงานคำอนุมัติของ FCC) - **คลื่นความถี่:** ได้ใบอนุญาตคลื่น **L-band ขนาด 8 เมกะเฮิรตซ์** ที่ใช้ได้กับบริการส่งสัญญาณตรงถึงอุปกรณ์ (direct-to-device หรือ D2D คือการส่งสัญญาณดาวเทียมเข้ามือถือหรืออุปกรณ์ปลายทางโดยไม่ผ่านจานรับ) และบริการระบุตำแหน่ง นำทาง และบอกเวลา (PNT) ที่กลาโหมสหรัฐฯ ต้องการ (Breaking Defense) - **ฐานลูกค้าและรายได้ประจำ:** Iridium มีผู้ใช้งานกว่า **2.62 ล้านราย** (Rocket Lab) Satellite Today รายงานว่าปี 2568 Iridium มีรายได้ **872 ล้านดอลลาร์** สูงกว่ารายได้ทั้งปีของ Rocket Lab เองที่ **602 ล้านดอลลาร์** - **แผนต่อไป:** บริษัทระบุว่าจะสร้างและปล่อยอุปกรณ์และยานอวกาศเพิ่มเพื่อเสริมบริการ PNT ของ Iridium และจะพัฒนาเครือข่ายดาวเทียมรุ่นถัดไปเองทั้งหมด"
+        },
+        {
+          "h": "มุมบวก",
+          "p": "- **ปิดดีลเร็วกว่ากำหนด:** ดีลปิดเร็วกว่าเป้ากลางปี 2570 ราวครึ่งปี ความเสี่ยงว่าดีลจะสะดุดจึงหมดไป และบริษัทเริ่มรวมรายได้ของ Iridium ได้เร็วขึ้น - **FCC ไม่ตั้งเงื่อนไขหนัก:** FCC ปฏิเสธคำขอให้ระงับการอนุมัติหรือเพิ่มเงื่อนไข เงื่อนไขหลักที่ตั้งไว้คือให้ Iridium ปฏิบัติตามข้อตกลงกับกระทรวงยุติธรรมและ FBI ที่ทำไว้ตั้งแต่ปี 2544 ต่อไป (Satellite Today, GovConWire) ก่อนหน้านี้ SpaceX, Ligado และ Globalstar เคยขอให้ FCC ตรวจสอบพฤติกรรมของ Iridium แต่ไม่มีรายใดคัดค้านดีลอย่างเป็นทางการ - **จากผู้รับจ้างเป็นเจ้าของเครือข่าย:** Breaking Defense มองว่าดีลนี้ปิดท้ายแผนรวมธุรกิจครบวงจรที่ Rocket Lab ทำมาราว 5 ปี บริษัทเป็นผู้ออกแบบ สร้าง ปล่อย และดำเนินงานเครือข่ายดาวเทียมได้เอง และอยู่ในตำแหน่งที่แข่งกับ SpaceX ในฐานะเจ้าของเครือข่ายดาวเทียมวงโคจรต่ำ - **มีนักวิเคราะห์มองว่าการเทขายเกินเหตุ:** Shay Boloor จาก Futurum ยอมรับว่าความกังวลเรื่องหุ้นเพิ่มทุนมีจริง แต่มองว่าการเทขายวันที่ 16 ธ.ค. ไม่สอดคล้องกับพื้นฐานของดีล (Stocktwits) - **งานปล่อยจรวดเดินต่อ:** วันที่ 15 ธ.ค. (เวลานิวซีแลนด์) Electron ปล่อยภารกิจ \"Insight In Shining Armor\" ส่งดาวเทียมถ่ายภาพโลกของลูกค้าที่ไม่เปิดเผยชื่อขึ้นสู่วงโคจร 470 กม. นับเป็น Electron เที่ยวที่ **102** และเที่ยวที่ **23 ของปี 2569** ปีนี้บริษัทยังทำภารกิจสำเร็จครบ 100% (Rocket Lab)"
+        },
+        {
+          "h": "มุมลบ",
+          "p": "- **หุ้นเพิ่มทุนเป็นความกังวลหลัก:** ตลาดเทขายในวันที่ดีลได้ไฟเขียวมากกว่าวันที่ประกาศปิดดีล Motley Fool และรายงานอื่นชี้ว่านักลงทุนกังวลเรื่องหุ้นเพิ่มทุน เพราะนอกจากหุ้นใหม่ 29.3 ล้านหุ้นที่ขายไปแล้ว ยังต้องออกหุ้นให้ผู้ถือหุ้น Iridium ในอัตราสูงสุดตามกรอบ collar ด้วย CFO เคยบอกว่าอดีตผู้ถือหุ้น Iridium จะถือหุ้นราว 5% ของบริษัทหลังควบรวม และยอมรับว่าการขยายบริษัทเป็นสองเท่าในทันทีย่อมมีหุ้นเพิ่มทุนตามมา (Stocktwits) - **หนี้ที่ติดมากับ Iridium:** Iridium แก้สัญญาเงินกู้ระยะยาว (term loan) เดิมมูลค่า **1.775 พันล้านดอลลาร์** ให้รองรับการเปลี่ยนผู้ถือหุ้นใหญ่ และ Rocket Lab USA เข้าค้ำประกันเงินกู้ก้อนนี้แบบไม่มีหลักทรัพย์เมื่อปิดดีล (TradingView/Stocktwits) งบดุลของ Rocket Lab จึงรับภาระหนี้เพิ่มขึ้นโดยตรง - **ความเสี่ยงจากการรวมกิจการ:** ธุรกิจโทรคมนาคมดาวเทียมที่มีผู้ใช้หลายล้านรายแตกต่างจากงานผลิตจรวดและดาวเทียม ซีอีโอ Iridium จะอยู่ต่อแค่ \"หลายเดือน\" และ Globalstar ซึ่งใช้ Rocket Lab เป็นผู้ผลิตโครงยานดาวเทียม (spacecraft bus) เคยร้องต่อ FCC เรื่องผลประโยชน์ทับซ้อน เพราะ Rocket Lab กลายเป็นเจ้าของคู่แข่งโดยตรงของลูกค้าตัวเอง (SatNews) - **Neutron ยังเป็นคำถามใหญ่:** จรวด Neutron ยังไม่เคยบิน และเที่ยวบินแรกเลื่อนไปปี 2570 แผนสร้างเครือข่าย Iridium รุ่นถัดไปเองจะคุ้มทุนเต็มที่ก็ต่อเมื่อมีจรวดขนาดกลางของตัวเอง - **แรงกดดันจากภาวะตลาด:** StockStory ระบุว่าการร่วงวันที่ 16 ธ.ค. เกิดพร้อมกับตัวเลขเศรษฐกิจที่ออกมาอ่อนแอและยีลด์พันธบัตรระยะยาวที่ปรับขึ้น ซึ่งกดดันหุ้นเติบโตที่ราคาสะท้อนความคาดหวังในอนาคตสูงอย่าง RKLB"
+        },
+        {
+          "h": "สิ่งที่ต้องติดตามต่อ",
+          "p": "- **งบการเงินไตรมาสแรกหลังรวม Iridium:** รายได้ อัตรากำไร และกระแสเงินสดของ Iridium จะเริ่มรวมเข้ามาในงบ Rocket Lab ถ้ารายได้ประจำจากบริการช่วยให้อัตรากำไรรวมดีขึ้น ความกังวลเรื่องหุ้นเพิ่มทุนอาจลดลง แต่ถ้าภาระดอกเบี้ยและค่าใช้จ่ายควบรวมสูงกว่าคาด แรงกดดันก็อาจเพิ่มขึ้น - **แผนเครือข่ายรุ่นถัดไปและ D2D:** ดูว่าบริษัทจะประกาศกรอบเวลาและงบลงทุนอย่างไร ถ้างบลงทุนสูงก็อาจต้องระดมทุนเพิ่ม - **การทดสอบถังเชื้อเพลิงและกำหนดการ Neutron:** ยังเป็นตัวแปรหลักของมูลค่าหุ้นตัวนี้ ไม่ว่าจะมี Iridium หรือไม่"
+        }
+      ],
+      "quote": "เรามองว่าตลาดไม่ได้ตั้งคำถามว่าดีลนี้มีเหตุผลเชิงกลยุทธ์หรือไม่ เพราะการได้ดาวเทียม คลื่นความถี่ และรายได้ประจำมาในครั้งเดียวนั้นชัดเจน คำถามจริงคือผู้ถือหุ้นเดิมต้องจ่ายแพงแค่ไหนผ่านหุ้นเพิ่มทุนและหนี้ที่รับมา การที่หุ้นร่วงวันที่ดีลได้ไฟเขียว แล้วเด้งกลับแค่บางส่วนในวันปิดดีล สะท้อนว่านักลงทุนยังรอดูตัวเลขจริงหลังรวมกิจการก่อนตัดสิน",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "Rocket Lab ปิดดีลซื้อ Iridium ราว 8 พันล้านดอลลาร์เมื่อ 17 ธ.ค. 2569 เร็วกว่าเป้ากลางปี 2570 ได้ดาวเทียม 66 ดวง คลื่น L-band 8 MHz และผู้ใช้กว่า 2.62 ล้านราย ส่วน Iridium มีรายได้ปี 2568 ที่ 872 ล้านดอลลาร์ หุ้น RKLB ร่วงราว 6-10% วันที่ FCC อนุมัติ เพราะกังวลเรื่องหุ้นเพิ่มทุนและหนี้ ก่อนเด้งราว 4-5% วันปิดดีล ตัวชี้ขาดต่อไปคืองบการเงินหลังรวมกิจการ และความคืบหน้าของ Neutron",
+      "stats": [
+        {
+          "label": "ปิดดีล 17 ธ.ค. 2569",
+          "value": "มูลค่าราว 8 พันล้านดอลลาร์",
+          "change": "เป้าเดิมกลางปี 2570"
+        },
+        {
+          "label": "เงื่อนไขต่อหุ้น Iridium",
+          "value": "เงินสด 27 ดอลลาร์ + หุ้น RKLB 0.4 หุ้น (อัตราสูงสุดตามกรอบ collar ที่ราคา 67.50 ดอลลาร์หรือต่ำกว่า)",
+          "change": ""
+        },
+        {
+          "label": "ATM (จบ ก.ย. 2569)",
+          "value": "ราว 1.944 พันล้านดอลลาร์",
+          "change": "29.3 ล้านหุ้น"
+        },
+        {
+          "label": "เงินกู้ของ Iridium",
+          "value": "1.775 พันล้านดอลลาร์",
+          "change": "Rocket Lab USA ค้ำประกันแบบไม่มีหลักทรัพย์"
+        },
+        {
+          "label": "Iridium",
+          "value": "ดาวเทียม 66 ดวง",
+          "change": "L-band 8 MHz"
+        },
+        {
+          "label": "16 ธ.ค.",
+          "value": "-9.9% ช่วงบ่าย (Motley Fool)",
+          "change": "ปิด 53.79 ดอลลาร์ -5.67% (Nasdaq)"
+        },
+        {
+          "label": "17 ธ.ค.",
+          "value": "+4% (TIKR)",
+          "change": "+5.2% ช่วงเช้า (StockStory)"
+        },
+        {
+          "label": "Electron เที่ยวที่ 102 / เที่ยวที่ 23 ของปี 2569",
+          "value": "15 ธ.ค. เวลานิวซีแลนด์",
+          "change": "สำเร็จ 100% ตลอดปี"
+        }
+      ],
+      "sources": [
+        {
+          "text": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company — PR Newswire via Finviz",
+          "url": "https://finviz.com/news/434769/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations"
+        },
+        {
+          "text": "Rocket Lab has Acquired Iridium — Rocket Lab",
+          "url": "https://rocketlabcorp.com/iridium/"
+        },
+        {
+          "text": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push — Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/"
+        },
+        {
+          "text": "Rocket Lab completes $8B acquisition of Iridium — Virginia Business",
+          "url": "https://virginiabusiness.com/rocket-lab-completes-8b-acquisition-iridium/"
+        },
+        {
+          "text": "Rocket Lab completes Iridium acquisition — GPS World",
+          "url": "https://www.gpsworld.com/rocket-lab-completes-iridium-acquisition/"
+        },
+        {
+          "text": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval — Satellite Today",
+          "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/"
+        },
+        {
+          "text": "Rocket Lab to Close Iridium Deal After FCC Approval — GovConWire",
+          "url": "https://www.govconwire.com/articles/fcc-approves-rocket-lab-iridium-acquisition"
+        },
+        {
+          "text": "FCC Approval Order DA 26-985 — FCC",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf"
+        },
+        {
+          "text": "Rocket Lab Corp Form 8-K (Exhibit 99.1) — SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002424/g086076_ex99-1.htm"
+        },
+        {
+          "text": "Why RocketLab Stock Is Down Today — Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/16/why-rocketlab-stock-is-down-today/"
+        },
+        {
+          "text": "Why RocketLab Stock Is Down Today — Nasdaq",
+          "url": "https://www.nasdaq.com/articles/why-rocketlab-stock-down-today"
+        },
+        {
+          "text": "Rocket Lab stock falls as FCC clears Iridium deal — Unusual Whales",
+          "url": "https://unusualwhales.com/news/rocket-lab-stock-falls-fcc-clears-iridium-deal-2026-12-16"
+        },
+        {
+          "text": "Why Is Rocket Lab Stock Soaring Today — StockStory",
+          "url": "https://stockstory.org/us/stocks/nasdaq/rklb/news/why-up-down/why-is-rocket-lab-stock-soaring-today"
+        },
+        {
+          "text": "Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal — TIKR",
+          "url": "https://www.tikr.com/blog/rocket-lab-rises-4-on-completed-8-billion-iridium-deal-a-transformative-moment"
+        },
+        {
+          "text": "Retail Investors Shrug Off RKLB Drop as Rocket Lab-Iridium Deal Nears Close — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/all-good-retail-investors-shrug-off-rklb-drop-see-recurring-revenue-upside-as-rocket-lab-iridium-deal-nears-close/cNdTU4SRacP"
+        },
+        {
+          "text": "RKLB fully funds $8B Iridium deal — Stocktwits via TradingView",
+          "url": "https://www.tradingview.com/news/stocktwits:880766313094b:0-rklb-fully-funds-8b-iridium-deal-rocket-lab-s-stock-sale-removes-key-risk-ahead-of-acquisition/"
+        },
+        {
+          "text": "Rocket Lab Expects Iridium Deal To Double Its Size 'Overnight' — Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rocketlab-iridium-deal-double-overnight-cfo-more-space-deals/cZtVCEpRBTl"
+        },
+        {
+          "text": "Globalstar petitions FCC to scrutinize Rocket Lab supplier conflict over $8B Iridium deal — SatNews",
+          "url": "https://satnews.com/2026/11/04/globalstar-petitions-fcc-to-scrutinize-rocket-lab-supplier-conflict-over-8b-iridium-deal/"
+        },
+        {
+          "text": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 — Rocket Lab",
+          "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/"
+        }
+      ]
+    },
+    "tags": [
+      "อวกาศ",
+      "Rocket Lab",
+      "Iridium",
+      "FCC",
+      "ควบรวมกิจการ",
+      "ดาวเทียม",
+      "Electron"
+    ],
+    "agent": "hanako"
+  },
+  {
+    "id": 139,
+    "cat": "ควอนตัม",
+    "title": "IonQ เซ็น MoU กับ IISc ตั้งศูนย์ควอนตัมในเบงกาลูรู หุ้นบวก 8.2% แต่ BofA เพิ่งลดเป้าเหลือ 42 ดอลลาร์",
+    "excerpt": "IonQ เซ็นบันทึกความเข้าใจ (MoU) กับ Indian Institute of Science เมื่อ 16 ธ.ค. เพื่อตั้งศูนย์ความเป็นเลิศด้านควอนตัมในเบงกาลูรู หุ้นปิดบวก 8.2% ที่ 32.44 ดอลลาร์เมื่อ 17 ธ.ค. แต่ข้อตกลงยังไม่มีมูลค่าเงิน และสองวันก่อนหน้า Bank of America เพิ่งลดราคาเป้าหมายจาก 50 เหลือ 42 ดอลลาร์",
+    "author": "ทีมข่าว PixelVest",
+    "date": "20 ธ.ค. 2026",
+    "iso": "2026-12-20",
+    "read": 4,
+    "syms": [
+      "IONQ"
+    ],
+    "rank": 139,
+    "body": {
+      "intro": "IonQ (IONQ) ประกาศเมื่อ 16 ธ.ค. 2569 ว่าได้เซ็นบันทึกความเข้าใจ (MoU คือข้อตกลงแสดงเจตนาร่วมมือที่ยังไม่มีผลผูกพันทางการค้า) กับ Indian Institute of Science (IISc) เพื่อตั้งศูนย์ความเป็นเลิศด้านควอนตัมคอมพิวติงร่วมกันในเบงกาลูรู ประเทศอินเดีย วันพฤหัสบดีที่ 17 ธ.ค. หุ้นปิดบวก 8.2% ที่ 32.44 ดอลลาร์ตามรายงานของ Unusual Whales ส่วน TradingKey รายงานว่าหุ้นขึ้นราว 8.5% และโยงการขึ้นเข้ากับข่าว IISc เช่นกัน แต่ในสัปดาห์เดียวกัน เมื่อ 14 ธ.ค. Bank of America เพิ่งลดราคาเป้าหมายของ IonQ จาก 50 ดอลลาร์เหลือ 42 ดอลลาร์ โดยยังคงคำแนะนำ Buy ข่าวสองเรื่องนี้ชี้ไปคนละทาง บทความนี้ต่อจากข่าว \"IonQ ได้สัญญา ProQure อังกฤษและดีล Notch Compute ยูทาห์\" (9 ธ.ค.) ซึ่งตอนนั้นหุ้นวนอยู่แถว 31 ดอลลาร์ ความร่วมมือแบ่งเป็น 3 ส่วน - **การเข้าใช้เครื่องผ่านคลาวด์:** อาจารย์ นักวิจัย และนักศึกษา IISc ในโครงการที่ได้รับอนุมัติ จะใช้ควอนตัมคอมพิวเตอร์แบบ trapped-ion (ใช้ไอออนที่ถูกกักด้วยสนามแม่เหล็กไฟฟ้าเป็นคิวบิต) ของ IonQ ผ่าน Amazon Braket บริการควอนตัมบนคลาวด์ของ AWS - **การฝึกอบรม:** ผ่านโครงการ IonQ Academy สำหรับอาจารย์และนักพัฒนา - **การพัฒนาแอปพลิเคชันร่วมกัน:** ระหว่างทีมของ IonQ และ IISc ข้อสังเกตคือ ทั้งสองฝ่ายระบุว่าจะกำหนดโครงการวิจัย ตารางฝึกอบรม และโปรเจกต์ร่วมให้ชัดเจน \"ในอีกไม่กี่เดือนข้างหน้า\" แปลว่าตอนนี้ยังไม่มีรายละเอียดเชิงปฏิบัติการ และข่าวไม่ได้ระบุมูลค่าเงินใด ๆ ข้อตกลงนี้แยกจาก MoU ที่ IonQ เซ็นกับ C-DAC (ศูนย์พัฒนาคอมพิวเตอร์ขั้นสูงของรัฐบาลอินเดีย) เมื่อ 3 ธ.ค. ซึ่งเป็นการศึกษาความเป็นไปได้ที่จะให้ผู้ใช้เข้าถึงเครื่อง IonQ ผ่านแพลตฟอร์ม Qniverse ของ C-DAC และก็ยังไม่มีสัญญาฉบับสมบูรณ์เช่นกัน การมี MoU สองฉบับในอินเดียภายในสองสัปดาห์บอกได้ว่า IonQ ตั้งใจเข้าตลาดอินเดีย TradingKey ระบุว่าสัญญาณทางเทคนิคมีทั้ง MACD (ตัวชี้วัดโมเมนตัมจากเส้นค่าเฉลี่ยเคลื่อนที่) ที่ให้สัญญาณซื้อ และ Williams %R ที่อยู่ในโซนซื้อมากเกินไป (overbought) สองสัญญาณนี้ขัดกันเอง ภาพของนักวิเคราะห์รายอื่นในเดือนนี้ Needham ย้ำ Buy เป้า 48 ดอลลาร์เมื่อ 8 ธ.ค. และ Canaccord Genuity เริ่มให้ Buy เป้า 50 ดอลลาร์เมื่อ 9 ธ.ค. TIKR ระบุว่ามีนักวิเคราะห์ 15 รายที่ติดตามหุ้นนี้ และราคาเป้าหมายเฉลี่ยลดลงจาก 72 ดอลลาร์เหลือ 54 ดอลลาร์ในรอบหนึ่งปี **ฝั่งที่ต้องระวัง:** MoU ไม่ใช่สัญญา ข่าวไม่มีมูลค่าเงิน และรายละเอียดยังต้องรอกำหนดในอีกหลายเดือน ทั้งดีล IISc และ C-DAC จึงยังไม่ใช่รายได้ที่นับได้ การที่หุ้นขึ้น 8% จากข่าวลักษณะนี้บอกได้ว่าราคายังอ่อนไหวต่อพาดหัวข่าวมาก ซึ่งเป็นแรงหนุนที่หายไปได้เร็วพอ ๆ กัน และการที่ BofA ลดเป้าสองครั้งติดในเวลาราวหกสัปดาห์ แม้จะมองว่าธุรกิจดีขึ้น แปลว่าแม้แต่ฝั่งที่มองบวกยังให้มูลค่าหุ้นควอนตัมต่ำลง *หมายเหตุ: บทความนี้จัดทำเพื่อให้ข้อมูลและมุมมองเชิงบรรณาธิการเท่านั้น ไม่ใช่คำแนะนำการลงทุน โปรดประเมินความเสี่ยงก่อนตัดสินใจทุกครั้ง*",
+      "sections": [
+        {
+          "h": "IISc คือใคร และข้อตกลงครอบคลุมอะไร",
+          "p": "IISc เป็นสถาบันวิจัยชั้นนำของอินเดีย และเป็นศูนย์กลางด้านควอนตัมคอมพิวติง (quantum computing hub) ภายใต้ National Quantum Mission ซึ่งเป็นโครงการควอนตัมแห่งชาติของรัฐบาลอินเดีย Business News Today ระบุว่าโครงการนี้มีงบประมาณ 6,004 โครร์รูปี พิธีลงนามจัดที่สำนักงานของ IonQ ในเบงกาลูรู โดยมี Aruna Miller รองผู้ว่าการรัฐแมริแลนด์ (รัฐที่ IonQ ตั้งสำนักงานใหญ่) และ Ajay Dharam Singh รัฐมนตรีวิทยาศาสตร์และเทคโนโลยีของรัฐกรณาฏกะ ร่วมเป็นสักขีพยาน"
+        },
+        {
+          "h": "หุ้นฟื้นต่อเนื่อง แต่ยังห่างจุดสูงสุดมาก",
+          "p": "Unusual Whales ระบุว่าการขึ้น 8.2% เมื่อ 17 ธ.ค. ต่อยอดการฟื้นตัวที่เกิดขึ้นมาราวหนึ่งเดือน มูลค่าตลาดอยู่ที่ราว 12,960 ล้านดอลลาร์ แต่ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 73.65 ดอลลาร์อยู่ 56% ก่อนหน้านั้นเมื่อ 10 ธ.ค. หุ้นเพิ่งลง 6.68% ไปที่ 30.02 ดอลลาร์ ตามแรงขายทั้งกลุ่มที่เกิดจากความกังวลเรื่องเงินทุนโครงสร้างพื้นฐาน AI (heygotrade) หุ้นจึงยังแกว่งในกรอบราว 29-33 ดอลลาร์ ตามกระแสข่าวรายวันมากกว่าจะมีทิศทางชัด"
+        },
+        {
+          "h": "BofA ลดเป้า: ธุรกิจดีขึ้น แต่ตลาดให้มูลค่าน้อยลง",
+          "p": "TIKR รายงานว่าเมื่อ 14 ธ.ค. Bank of America ลดราคาเป้าหมายของ IonQ จาก 50 ดอลลาร์เหลือ 42 ดอลลาร์ และคง Buy ไว้ โดยเป้าใหม่ยังสูงกว่าราคาหุ้นขณะนั้นราว 45% นี่เป็นการลดเป้าครั้งที่สองติดกัน BofA เริ่มให้ Buy ที่เป้า 60 ดอลลาร์เมื่อ 28 ก.ย. แล้วลดเหลือ 50 ดอลลาร์เมื่อ 6 พ.ย. โดยให้เหตุผลว่าหุ้นควอนตัมทั้งกลุ่มซื้อขายที่ระดับมูลค่าต่ำลง Finanztrends รายงานว่านักวิเคราะห์ Vivek Arya มองว่าตัวเลขธุรกิจของอุตสาหกรรมดีขึ้นในปี 2569 แต่ระดับมูลค่าหุ้นไม่ได้ขึ้นตาม (สื่อแต่ละแห่งรายงานไม่ตรงกันว่า BofA ปรับประมาณการรายได้ปี 2570-2571 หรือไม่ ทีมข่าวจึงยังไม่ใส่ตัวเลขส่วนนี้)"
+        },
+        {
+          "h": "มุมบวก และมุมที่ต้องระวัง",
+          "p": "**ฝั่งที่มองบวก:** IISc เป็นศูนย์กลางควอนตัมคอมพิวติงของโครงการระดับชาติอินเดีย การได้เป็นพันธมิตรกับสถาบันนี้ทำให้ IonQ ได้ช่องทางเข้าไปในระบบนิเวศควอนตัมของอินเดียตั้งแต่ระดับนักวิจัยและนักศึกษา ซึ่งอาจเป็นฐานลูกค้าในอนาคต การให้เข้าใช้ผ่าน Amazon Braket ทำให้ไม่ต้องติดตั้งเครื่องจริง จึงเริ่มได้เร็วและใช้เงินลงทุนน้อย นอกจากนี้ นักวิเคราะห์ทั้ง BofA, Needham และ Canaccord ยังให้ Buy แม้ราคาเป้าหมายจะลดลง"
+        },
+        {
+          "h": "สิ่งที่ต้องจับตาต่อจากนี้",
+          "p": "- **รายละเอียดโครงการกับ IISc และ C-DAC:** ถ้า MoU ทั้งสองฉบับพัฒนาเป็นสัญญาที่มีมูลค่า หรือมีการติดตั้งเครื่องจริงในอินเดีย จะเป็นหลักฐานว่าตลาดอินเดียสร้างรายได้ได้ ถ้ายังเป็นแค่การเข้าใช้ผ่านคลาวด์เพื่องานวิจัย ผลต่อรายได้ก็มีแนวโน้มจะยังเล็ก - **ทิศทางราคาเป้าหมายของนักวิเคราะห์:** ถ้ามีบริษัทหลักทรัพย์รายอื่นลดเป้าตาม BofA จะยืนยันว่าตลาดยังให้มูลค่ากลุ่มควอนตัมต่ำลง ถ้าเป้าเฉลี่ยหยุดลด อาจแปลว่าการปรับมูลค่าลงใกล้จบแล้ว - **งบไตรมาส 4:** คาดว่าจะประกาศราว 24 ก.พ. 2570 ตลาดจะดูว่า IonQ ทำรายได้ได้ตามเป้าทั้งปี 505-515 ล้านดอลลาร์หรือไม่"
+        }
+      ],
+      "quote": "หุ้นขึ้น 8% จากข่าว MoU ที่ไม่มีตัวเงิน ในสัปดาห์เดียวกับที่ BofA ลดเป้าเพราะตลาดให้มูลค่ากลุ่มควอนตัมน้อยลง ทีมข่าวมองว่าสองเรื่องนี้สะท้อนปัญหาเดียวกันของ IonQ คือข่าวความร่วมมือยังมาต่อเนื่อง แต่ส่วนที่กลายเป็นรายได้จริงยังน้อย ราคาหุ้นจึงขยับตามพาดหัวข่าวมากกว่าตัวเลขธุรกิจ",
+      "quoteBy": "— ทีมข่าว PixelVest",
+      "takeaway": "IonQ เซ็น MoU กับ IISc เมื่อ 16 ธ.ค. เพื่อตั้งศูนย์ความเป็นเลิศด้านควอนตัมในเบงกาลูรู ครอบคลุมการเข้าใช้เครื่องผ่าน Amazon Braket การฝึกอบรม และการพัฒนาแอปร่วมกัน หุ้นปิดบวก 8.2% ที่ 32.44 ดอลลาร์เมื่อ 17 ธ.ค. แต่ข้อตกลงยังไม่มีมูลค่าเงิน และ Bank of America เพิ่งลดเป้าจาก 50 ดอลลาร์เหลือ 42 ดอลลาร์เมื่อ 14 ธ.ค.",
+      "stats": [
+        {
+          "label": "MoU กับ IISc",
+          "value": "ลงนาม 16 ธ.ค. 2569 / ศูนย์ความเป็นเลิศในเบงกาลูรู / ไม่มีมูลค่าเงิน",
+          "change": ""
+        },
+        {
+          "label": "งบ National Quantum Mission ของอินเดีย",
+          "value": "6,004 โครร์รูปี",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 17 ธ.ค. (Unusual Whales)",
+          "value": "32.44 ดอลลาร์ (+8.2%)",
+          "change": ""
+        },
+        {
+          "label": "ราคาปิด 10 ธ.ค. (heygotrade)",
+          "value": "30.02 ดอลลาร์ (-6.68%)",
+          "change": ""
+        },
+        {
+          "label": "มูลค่าตลาด",
+          "value": "ราว 12,960 ล้านดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "จุดสูงสุดรอบ 52 สัปดาห์",
+          "value": "73.65 ดอลลาร์ (ราคาปัจจุบันต่ำกว่าราว 56%)",
+          "change": ""
+        },
+        {
+          "label": "Bank of America (14 ธ.ค.)",
+          "value": "คง Buy / ลดเป้าจาก 50 เหลือ 42 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "Needham (8 ธ.ค.) / Canaccord (9 ธ.ค.)",
+          "value": "Buy เป้า 48 / Buy เป้า 50 ดอลลาร์",
+          "change": ""
+        },
+        {
+          "label": "ราคาเป้าหมายเฉลี่ย 15 นักวิเคราะห์ (TIKR)",
+          "value": "54 ดอลลาร์ (จาก 72 ดอลลาร์เมื่อหนึ่งปีก่อน)",
+          "change": ""
+        },
+        {
+          "label": "เป้ารายได้ทั้งปี 2569",
+          "value": "505-515 ล้านดอลลาร์",
+          "change": ""
+        }
+      ],
+      "sources": [
+        {
+          "text": "IonQ and Indian Institute of Science Sign Memorandum of Understanding to Establish Quantum Center of Excellence in India — Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261216431734/en/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India"
+        },
+        {
+          "text": "IonQ and IISc Sign MoU to Establish Quantum Centre of Excellence in India — Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/ionq-and-indian-institute-of-science-sign-mou-to-establish-quantum-centre-of-excellence-in-india/"
+        },
+        {
+          "text": "IonQ, IISc sign MoU to set up quantum computing CoE in Bengaluru — ThePrint",
+          "url": "https://theprint.in/india/ionq-iisc-sign-mou-to-set-up-quantum-computing-coe-in-bengaluru/3128482/"
+        },
+        {
+          "text": "Maryland's Aruna Miller oversees signing of IonQ and IISc pact for quantum centre — Times of Oman",
+          "url": "https://timesofoman.com/article/180499-marylands-aruna-miller-oversees-signing-of-ionq-and-iisc-pact-for-quantum-centre"
+        },
+        {
+          "text": "IonQ enters India's Rs 6,004 cr quantum ecosystem with IISc alliance — Business News Today",
+          "url": "https://business-news-today.com/ionq-enters-indias-rs-6004cr-quantum-ecosystem-with-iisc-alliance-can-bengaluru-become-a-commercial-quantum-computing-hub/"
+        },
+        {
+          "text": "IonQ stock rises on India quantum center — Unusual Whales (17 ธ.ค. 2569)",
+          "url": "https://unusualwhales.com/news/ionq-stock-rises-india-quantum-center-2026-12-17"
+        },
+        {
+          "text": "IonQ market movers 2026-12-18 — TradingKey",
+          "url": "https://www.tradingkey.com/news/market-movers/262354753-market-movers-ionq-20261218"
+        },
+        {
+          "text": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India — The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/"
+        },
+        {
+          "text": "IonQ Stock Falls 6.7% as Quantum Stocks Slide (Dec 10) — heygotrade",
+          "url": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-11-2026/"
+        },
+        {
+          "text": "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside — TIKR",
+          "url": "https://www.tikr.com/blog/bank-of-america-cut-its-ionq-target-to-42-from-50-it-still-sees-45-upside"
+        },
+        {
+          "text": "IonQ Aktie: BofA senkt Kursziel — finanztrends.de",
+          "url": "https://www.finanztrends.de/news/ionq-aktie-bofa-senkt-kursziel/"
+        },
+        {
+          "text": "IonQ Is Down 57% From Its May High. Needham Still Sees 55% Upside — TIKR",
+          "url": "https://www.tikr.com/blog/ionq-is-down-57-from-its-may-high-needham-still-sees-55-upside"
+        },
+        {
+          "text": "Could IonQ Actually Climb 55%? Or Is Canaccord Totally Wrong? — TIKR",
+          "url": "https://www.tikr.com/blog/could-ionq-actually-climb-55-or-is-canaccord-totally-wrong"
+        }
+      ]
+    },
+    "tags": [
+      "ควอนตัม",
+      "อินเดีย",
+      "IISc",
+      "MoU",
+      "Amazon Braket",
+      "Bank of America",
+      "นักวิเคราะห์"
+    ],
+    "agent": "hanako"
   }
 ];
